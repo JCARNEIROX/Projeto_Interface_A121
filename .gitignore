@@ -1,0 +1,40 @@
+# # Ignorar todas as pastas de resultados de simulação
+**/resultados/
+
+# Simulation
+*.log
+*.wlf
+*.vcd
+*.fst
+*.vvp
+
+# Questa / ModelSim
+work/
+transcript
+vsim.wlf
+modelsim.ini
+
+# Verilator
+obj_dir/
+
+# Vivado
+*.jou
+*.str
+*.xpr
+.cache/
+.gen/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Documents
+*.pdf
