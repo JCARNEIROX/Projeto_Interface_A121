@@ -1,5 +1,9 @@
 # Controlador SPI Mestre Multi-Escravo (IP Core)
 
+> A evolução em SystemVerilog, a revisão do código original e a regressão
+> automatizada para o projeto A121 estão em [systemverilog/README.md](systemverilog/README.md).
+> O conteúdo abaixo descreve o projeto Verilog original.
+
 Projeto de um módulo SPI Mestre (IP Core) em Verilog-2001, desenvolvido com foco em robustez, modularidade e integração agnóstica de barramento. O design é altamente parametrizável, com suporte a múltiplos escravos.
 Desenvolvidos como projeto CI DIGITAL
 
