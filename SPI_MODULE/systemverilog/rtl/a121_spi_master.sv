@@ -1,32 +1,37 @@
 `timescale 1ns/1ps
 `default_nettype none
 
-// Physical link for exactly one A121: SPI mode 0, 16 bits, MSB first.
-// The controller above this module composes commands, handles IRQ timeouts,
-// calibration, program loading and interpretation of the received words.
+// Physical link for exactly one A121: SPI mode 0, words of 16 bits, MSB first.
+// SPI interface to A121 responsible for the following:
+// - Send the necessary program to initialize the A121 after power up;
+// - Send commands to the A121 and receive responses from it;
+
 module a121_spi_master #(
-    parameter integer HALF_PERIOD_CYCLES = 4,
-    parameter integer STARTUP_CYCLES = 100_000
+    parameter integer HALF_PERIOD_CYCLES = 4, // Number of clk cycles for half the SPI clock period, must be >= 1
+    parameter integer STARTUP_CYCLES = 100_000 // Number of clk cycles to wait after enabling the A121 before sending commands(2ms at 100MHz), must be >= 1
 ) (
+    // -- Inputs Pins
     input  logic        clk,
-    input  logic        rst_n,         // synchronous active-low reset
-    input  logic        enable_req,
-    output logic        a121_enable,
-    input  logic        a121_interrupt,
-    output logic        irq_level,     // synchronized, valid after startup
-    output logic        sensor_ready,
-    input  logic        tx_valid,
-    output logic        tx_ready,
-    input  logic [15:0] tx_data,
-    input  logic        tx_last,       // 0: hold SS low for another word
-    output logic        rx_valid,
-    input  logic        rx_ready,
-    output logic [15:0] rx_data,
-    output logic        a121_ss_n,
-    output logic        a121_sck,
-    output logic        a121_mosi,
-    input  logic        a121_miso
+    input  logic        rst_n, // Synchronous active low reset
+    input  logic        enable_req, // Enable the request to the A121, must be high for at least STARTUP_CYCLES
+    input  logic        a121_miso, // Data received from the A121
+    input  logic        a121_interrupt, // Interrupt from the A121, active high, must be synchronized to clk domain
+    input  logic        tx_valid, // 1: tx_data is valid, 0: ignore tx_data
+    input  logic [15:0] tx_data, // Data to be sent to the A121
+    input  logic        tx_last, // Information that this is the last word to be sent to the A121, used to deassert a121_ss_n
+    input  logic        rx_ready, // Ready to receive data from the A121, 1: rx_data will be read, 0: ignore rx_data
+    // -- Outputs Pins
+    output logic [15:0] rx_data, // Data received from the A121
+    output logic        a121_mosi, // Data sent to the A121
+    output logic        a121_enable, // 1: A121 is enabled, 0: A121 is disabled
+    output logic        irq_level, // synchronized, valid after startup
+    output logic        sensor_ready, // 1: A121 is ready to receive commands, 0: A121 is not ready
+    output logic        tx_ready, // 1: ready to send data to the A121, 0: not ready
+    output logic        rx_valid, // 1: rx_data is valid, 0: rx_data is not valid
+    output logic        a121_ss_n, // Active low chip select for the A121
+    output logic        a121_sck, // Clock for the A121
 );
+    // Example: STARTUP_CYCLES=100 gives START_W=7; HALF_PERIOD_CYCLES=4 gives HALF_W=2.
     localparam integer START_W = (STARTUP_CYCLES > 1) ? $clog2(STARTUP_CYCLES + 1) : 1;
     localparam integer HALF_W  = (HALF_PERIOD_CYCLES > 1) ? $clog2(HALF_PERIOD_CYCLES) : 1;
 

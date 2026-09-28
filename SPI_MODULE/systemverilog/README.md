@@ -3,7 +3,7 @@
 Para ligar uma FPGA a **um único A121**, use
 [rtl/a121_spi_master.sv](rtl/a121_spi_master.sv). Ele expõe um único SS, SPI modo 0
 com palavras de 16 bits, ENABLE e o nível sincronizado de INTERRUPT. A versão
-genérica de [rtl/spi_master_system_sv.sv](rtl/spi_master_system_sv.sv) permanece
+genérica de [rtl/spi_master_system_old.sv](rtl/spi_master_system_old.sv) permanece
 para estudar a evolução do módulo Verilog original e testar outros modos.
 Veja a [revisão do original](REVISAO.md).
 
