@@ -7,6 +7,9 @@ genérica de [rtl/spi_master_system_old.sv](rtl/spi_master_system_old.sv) perman
 para estudar a evolução do módulo Verilog original e testar outros modos.
 Veja a [revisão do original](REVISAO.md).
 
+O [plano de verificação](VERIFICATION_PLAN.md) relaciona os testes propostos à
+especificação do módulo e define os resultados esperados para a próxima etapa.
+
 ## Interface dedicada ao A121
 
 | Sinal | Função |

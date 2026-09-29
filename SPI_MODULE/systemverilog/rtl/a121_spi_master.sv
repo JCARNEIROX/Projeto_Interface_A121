@@ -5,10 +5,11 @@
 // SPI interface to A121 responsible for the following:
 // - Send the necessary program to initialize the A121 after power up;
 // - Send commands to the A121 and receive responses from it;
+// - Implemente SPI MODE 0 (CPOL=0, CPHA=0)
 
 module a121_spi_master #(
     parameter integer HALF_PERIOD_CYCLES = 4, // Number of clk cycles for half the SPI clock period, must be >= 1
-    parameter integer STARTUP_CYCLES = 100_000 // Number of clk cycles to wait after enabling the A121 before sending commands(2ms at 100MHz), must be >= 1
+    parameter integer STARTUP_CYCLES = 100_000 // Number of clk cycles to wait after enabling the A121 before sending commands(2ms at 50MHz), must be >= 1
 ) (
     // -- Inputs Pins
     input  logic        clk,
@@ -19,7 +20,7 @@ module a121_spi_master #(
     input  logic        tx_valid, // 1: tx_data is valid, 0: ignore tx_data
     input  logic [15:0] tx_data, // Data to be sent to the A121
     input  logic        tx_last, // Information that this is the last word to be sent to the A121, used to deassert a121_ss_n
-    input  logic        rx_ready, // Ready to receive data from the A121, 1: rx_data will be read, 0: ignore rx_data
+    input  logic        rx_ready, // Ready to receive data from the A121, 1: rx_data will be read, 0: delay reading rx_data until rx_ready is 1
     // -- Outputs Pins
     output logic [15:0] rx_data, // Data received from the A121
     output logic        a121_mosi, // Data sent to the A121
@@ -27,9 +28,9 @@ module a121_spi_master #(
     output logic        irq_level, // synchronized, valid after startup
     output logic        sensor_ready, // 1: A121 is ready to receive commands, 0: A121 is not ready
     output logic        tx_ready, // 1: ready to send data to the A121, 0: not ready
-    output logic        rx_valid, // 1: rx_data is valid, 0: rx_data is not valid
+    output logic        rx_valid, // 1: rx_data is available, 0: rx_data is not yet available
     output logic        a121_ss_n, // Active low chip select for the A121
-    output logic        a121_sck, // Clock for the A121
+    output logic        a121_sck // Clock for the A121
 );
     // Example: STARTUP_CYCLES=100 gives START_W=7; HALF_PERIOD_CYCLES=4 gives HALF_W=2.
     localparam integer START_W = (STARTUP_CYCLES > 1) ? $clog2(STARTUP_CYCLES + 1) : 1;
@@ -84,7 +85,7 @@ module a121_spi_master #(
                 end
                 SELECT_SS: begin
                     a121_ss_n <= 1'b0;
-                    a121_mosi <= tx_word[15];
+                    a121_mosi <= tx_word[15]; // MSB first
                     half_left <= HALF_W'(HALF_PERIOD_CYCLES - 1);
                     state     <= TRANSFER;
                 end
@@ -93,7 +94,7 @@ module a121_spi_master #(
                 end else begin
                     half_left <= HALF_W'(HALF_PERIOD_CYCLES - 1);
                     a121_sck <= ~a121_sck;
-                    if (!a121_sck) begin
+                    if (!a121_sck) begin // CPHA=0, sample on rising edge, shift on falling edge
                         rx_shift <= {rx_shift[14:0], a121_miso};
                     end else if (bit_index == 0) begin
                         rx_data <= rx_shift;
@@ -113,7 +114,7 @@ module a121_spi_master #(
                 default: begin
                     state <= IDLE;
                     a121_ss_n <= 1'b1;
-                    a121_sck <= 1'b0;
+                    a121_sck <= 1'b0; // CPOL=0
                 end
             endcase
         end
