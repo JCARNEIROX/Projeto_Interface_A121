@@ -45,6 +45,38 @@ Nas ondas, comece com `clk`, `rst_n`, `enable_req`, `a121_enable`, `sensor_ready
 `a121_mosi`, `a121_miso`, `rx_valid`, `rx_ready` e `rx_data`. Para o teste de IRQ,
 acrescente `a121_interrupt` e `irq_level`.
 
+### Comparar os bits do log com as ondas
+
+O TB imprime os bits por padrão. Cada chamada de `transfer()` recebe um
+`word_id`: `[TX]` indica a aceitação da palavra, `[BIT]` mostra cada subida de
+SCK, `[RX]` compara as palavras completas e `[END]` indica que a resposta foi
+consumida. Os tempos são exibidos em **ns**; o tempo de `[BIT]` corresponde à
+própria borda, sem o atraso de 1 ns usado pela checagem posterior de MOSI.
+
+Acrescente estes sinais do escopo `a121_spi_master_tb` às ondas:
+
+| Sinal | Como interpretar |
+|---|---|
+| `monitoring` | 1 durante uma transferência acompanhada pela task |
+| `word_id` | Número da palavra nos logs, começando em 1 |
+| `bit_index` | Último bit amostrado, de 15 até 0; -1 fora da amostragem |
+| `expected_tx`, `synthetic_rx` | Valores esperados de envio e recepção |
+| `observed_mosi`, `observed_miso` | Palavra reconstruída dos pinos, bit a bit; X nas posições ainda não amostradas |
+
+Use decimal com sinal para `bit_index`, binário para as palavras observadas
+durante o deslocamento e hexadecimal para comparar os valores finais.
+Na terceira palavra, por exemplo, `observed_miso` deve terminar em `0x1210`
+e coincidir com `rx_data` quando `rx_valid=1`. Esse MISO é gerado pelo TB.
+Compare MOSI com `expected_tx`: `tx_data` é invertido propositalmente após
+o handshake para verificar que o mestre guardou a palavra aceita.
+
+Os dois testes manuais de aborto/reset são identificados no console e ficam
+com `monitoring=0`; seus pinos continuam disponíveis nas ondas, mas não geram
+linhas `[BIT]`. Os valores observados permanecem da última palavra monitorada.
+Para ocultar apenas as linhas por bit, passe `+quiet_bits` ao `vvp`.
+Para gerar o VCD ao executar diretamente o simulador, passe `+waves`;
+o script `run_tests.py --waves` já faz isso para cada configuração.
+
 ## Interface dedicada ao A121
 
 | Sinal | Função |

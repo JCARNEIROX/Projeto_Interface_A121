@@ -1,3 +1,10 @@
+// Testbench do a121_spi_master: SPI modo 0, palavras de 16 bits, MSB primeiro.
+// Estimula envio de palavras, respostas sintéticas em MISO, INTERRUPT,
+// habilitação/desabilitação, reset e espera do consumidor (rx_ready).
+// Observa MOSI, SCK e SS; verifica ordem dos bits, temporização, dados recebidos,
+// handshakes, partida, sincronização de IRQ e aborto de transferências.
+// Registra bits e palavras no log e, com +waves, nas formas de onda (VCD).
+// Simula o transporte SPI; não reproduz o funcionamento interno do sensor A121.
 `timescale 1ns/1ps
 `default_nettype none
 
@@ -24,7 +31,14 @@ module a121_spi_master_tb;
     integer words = 0;
     time selected_at, previous_edge, last_edge;
 
-    task automatic check(input bit condition, input string msg);
+    // Observabilidade do TB: estes sinais tambem aparecem no VCD.
+    // word_id conta as chamadas de transfer(), nao os testes manuais de aborto.
+    integer word_id = 0;
+    integer bit_index = -1;
+    logic [15:0] observed_mosi = 0, observed_miso = 0;
+    bit log_bits = 1;
+
+    task automatic check(input bit condition, input string msg); // Utilizada para checar condições e imprimir mensagens de erro
         if (!condition) $fatal(1, "%s at t=%0t", msg, $time);
     endtask
 
@@ -51,8 +65,17 @@ module a121_spi_master_tb;
             last_edge = $time;
             check_hold = 1;
             if (a121_sck) begin
-                #1;
                 check(samples < 16, "extra rising edge");
+                bit_index = 15-samples;
+                // Captura na propria subida: tempo do log coincide com a onda.
+                // Bits ainda nao observados ficam em X, em sua posicao original.
+                observed_mosi[bit_index] = a121_mosi;
+                observed_miso[bit_index] = a121_miso;
+                if (log_bits)
+                    $display("[BIT] t=%0t word=%0d bit[%0d] MOSI=%b MISO=%b | TX=%016b RX=%016b",
+                             $time, word_id, bit_index, a121_mosi, a121_miso,
+                             observed_mosi, observed_miso);
+                #1;
                 check(a121_mosi === expected_tx[15-samples], "MOSI bit order/value");
                 samples++;
             end else begin
@@ -82,6 +105,10 @@ module a121_spi_master_tb;
         logic saved_ss;
         @(negedge clk);
         while (!tx_ready) @(negedge clk);
+        word_id++;
+        bit_index = -1;
+        observed_mosi = 'x;
+        observed_miso = 'x;
         expected_tx = tx;
         synthetic_rx = rx;
         samples = 0;
@@ -94,15 +121,21 @@ module a121_spi_master_tb;
         rx_ready = early_ready;
         @(posedge clk);
         check(tx_ready, "TX handshake");
+        $display("[TX]  t=%0t word=%0d TX=0x%04h RX_esperado=0x%04h last=%b",
+                 $time, word_id, tx, rx, last);
         @(negedge clk);
         tx_valid = 0;
         tx_data = ~tx;  // input can change immediately after handshake
         tx_last = ~last;
         wait(rx_valid);
         #1;
+        check(observed_mosi === tx, "observed MOSI word mismatch");
+        check(observed_miso === rx, "observed MISO word mismatch");
         check(rx_data === rx, "RX mismatch");
         check(edges == 32 && samples == 16, "not exactly 16 SCK cycles");
         check(a121_sck === 0 && a121_ss_n === last, "SCK/SS after word");
+        $display("[RX]  t=%0t word=%0d MOSI=0x%04h MISO=0x%04h rx_data=0x%04h SS_n=%b OK",
+                 $time, word_id, observed_mosi, observed_miso, rx_data, a121_ss_n);
         saved_edges = total_edges;
         saved_ss = a121_ss_n;
         if (!early_ready) begin
@@ -124,12 +157,19 @@ module a121_spi_master_tb;
               $sformatf("response retirement tx=%h early=%b tx_ready=%b rx_valid=%b",
                         tx, early_ready, tx_ready, rx_valid));
         words++;
+        $display("[END] t=%0t word=%0d resposta consumida\n", $time, word_id);
         monitoring = 0;
+        bit_index = -1;
     endtask
 
     integer before_ss, before_edges, k;
     logic [31:0] rng = 32'h1210abcd;
     initial begin
+        $timeformat(-9, 0, " ns", 0);
+        log_bits = !$test$plusargs("quiet_bits");
+        $display("SPI modo 0, MSB primeiro, 16 bits; half=%0d startup=%0d",
+                 HALF_PERIOD_CYCLES, STARTUP_CYCLES);
+        $display("[BIT]: subida de SCK; X = bit ainda nao observado; MISO sintetico do TB.\n");
         if ($test$plusargs("waves")) begin
             $dumpfile("a121_spi_master.vcd");
             $dumpvars(0, a121_spi_master_tb);
@@ -153,6 +193,7 @@ module a121_spi_master_tb;
         check(!irq_level, "IRQ low did not synchronize");
 
         // A121 ID fixture: 3000 0000 0000, response in third word.
+        $display("--- Leitura de ID sintetica: tres palavras com SS continuo ---");
         before_ss = ss_assertions;
         before_edges = total_edges;
         transfer(16'h3000, 0, 0, 3);
@@ -161,14 +202,17 @@ module a121_spi_master_tb;
         check(ss_assertions == before_ss+1 && total_edges == before_edges+96,
               "ID transaction SS continuity/48 clocks");
 
+        $display("--- 24 palavras pseudoaleatorias ---");
         for (k=0; k<24; k++) begin
             rng = rng*32'd1664525 + 32'd1013904223;
             transfer(rng[15:0], rng[31:16], 1, k%4);
         end
+        $display("--- Padroes extremos e consumidor pronto antecipadamente ---");
         transfer(16'hffff, 16'h0000, 1, 0, 1);
         transfer(16'h0000, 16'hffff, 1, 2);
 
         // Lower ENABLE during a held session: abort, release SS, wait on restart.
+        $display("--- Desabilitacao com SS mantido ---");
         transfer(16'h5555, 16'haaaa, 0, 0);
         @(negedge clk); enable_req = 0; check_hold = 0;
         @(negedge clk);
@@ -177,6 +221,8 @@ module a121_spi_master_tb;
         power_on();
 
         // Abort a transfer, then a stalled response, using ENABLE and reset.
+        // Estes estimulos manuais nao usam transfer(): monitoring fica em zero.
+        $display("--- Teste manual: aborto durante palavra (sem trace de bits) ---");
         @(negedge clk); tx_data = 16'h1234; tx_last=1; tx_valid=1;
         @(negedge clk); tx_valid=0;
         wait(a121_sck);
@@ -184,6 +230,7 @@ module a121_spi_master_tb;
         @(negedge clk);
         check(a121_ss_n && !a121_sck && !rx_valid, "disable mid-word");
         power_on();
+        $display("--- Teste manual: reset com resposta pendente (sem trace de bits) ---");
         @(negedge clk); tx_data=16'h9876; tx_valid=1;
         @(negedge clk); tx_valid=0;
         wait(rx_valid);
@@ -192,6 +239,7 @@ module a121_spi_master_tb;
         check(!a121_enable && a121_ss_n && !rx_valid, "reset pending response");
         rst_n=1;
         power_on();
+        $display("--- Transferencia apos recuperacao ---");
         transfer(16'hc3a5, 16'h8137, 1, 1);
 
         $display("PASS: A121 single-slave SPI half=%0d startup=%0d words=%0d",

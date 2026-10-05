@@ -43,7 +43,7 @@ module a121_spi_master #(
     logic [3:0] bit_index;
     logic [15:0] tx_word, rx_shift;
     logic last_word;
-    (* ASYNC_REG = "TRUE" *) logic irq_meta, irq_sync;
+    (* ASYNC_REG = "TRUE" *) logic irq_meta, irq_sync; // Garantir metaestabilidade do sinal de interrupção assíncrono vindo do A121
 
     assign sensor_ready = rst_n && enable_req && a121_enable && startup_left == 0;
     assign irq_level = sensor_ready && irq_sync;
@@ -55,7 +55,7 @@ module a121_spi_master #(
             a121_enable <= 1'b0;
             irq_meta    <= 1'b0;
             irq_sync    <= 1'b0;
-            startup_left <= START_W'(STARTUP_CYCLES);
+            startup_left <= START_W'(STARTUP_CYCLES); // Size cast, carrega o valor de STARTUP_CYCLES no registrador startup_left com Startup_W bits
             state       <= IDLE;
             a121_ss_n   <= 1'b1;
             a121_sck    <= 1'b0;
@@ -68,7 +68,7 @@ module a121_spi_master #(
             last_word   <= 1'b0;
         end else begin
             a121_enable <= 1'b1;
-            irq_meta <= a121_interrupt;
+            irq_meta <= a121_interrupt; // Sequência de registradores para sincronizar o sinal de interrupção assíncrono vindo do A121 com o clock clk
             irq_sync <= irq_meta;
             if (!a121_enable)
                 startup_left <= START_W'(STARTUP_CYCLES);
