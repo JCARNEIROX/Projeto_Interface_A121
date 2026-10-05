@@ -1,4 +1,4 @@
-"""Portable Icarus regression. No third-party Python dependencies."""
+"""Run A121 tests by default; --generic/--legacy opt into historical cores."""
 from pathlib import Path
 import shutil
 import subprocess
@@ -26,6 +26,8 @@ def main():
     if "--legacy" in sys.argv:
         target = OUT / "legacy_review.vvp"
         sources = sorted((ROOT.parent / "modules").glob("*/rtl/*.v"))
+        if not sources:
+            raise SystemExit("--legacy requires the original Verilog files in SPI_MODULE/modules; run without --legacy for A121.")
         run(["iverilog", "-g2012", "-Wall", "-s", "spi_legacy_review_tb",
              "-o", str(target), *map(str, sources),
              str(ROOT / "tb/spi_legacy_review_tb.sv")])
@@ -33,12 +35,13 @@ def main():
         (OUT / "legacy_review.log").write_text(output, encoding="utf-8")
         if "PASS: three legacy defects reproduced" not in output:
             raise SystemExit("Legacy reproduction did not complete.")
-    for slaves, bits in ((4, 16), (1, 16), (3, 8), (1, 1)):
+    generic_cases = ((4, 16), (1, 16), (3, 8), (1, 1)) if "--generic" in sys.argv else ()
+    for slaves, bits in generic_cases:
         target = OUT / f"spi_{slaves}_{bits}.vvp"
         run(["iverilog", "-g2012", "-Wall", "-s", "spi_master_system_tb",
              f"-Pspi_master_system_tb.N_SLAVES={slaves}",
              f"-Pspi_master_system_tb.MAX_BITS={bits}", "-o", str(target),
-             str(ROOT / "rtl/spi_master_system_sv.sv"),
+             str(ROOT / "rtl/spi_master_system_old.sv"),
              str(ROOT / "tb/spi_master_system_tb.sv")])
         output = run(["vvp", str(target)] + (["+waves"] if "--waves" in sys.argv else []))
         (OUT / f"spi_{slaves}_{bits}.log").write_text(output, encoding="utf-8")

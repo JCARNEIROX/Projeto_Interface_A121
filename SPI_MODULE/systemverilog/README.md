@@ -10,6 +10,41 @@ Veja a [revisão do original](REVISAO.md).
 O [plano de verificação](VERIFICATION_PLAN.md) relaciona os testes propostos à
 especificação do módulo e define os resultados esperados para a próxima etapa.
 
+## Qual testbench e resultado abrir
+
+**Para o módulo A121, use `tb/a121_spi_master_tb.sv` e os resultados `a121_*`.**
+
+| Testbench | Módulo exercitado | Resultados |
+|---|---|---|
+| `a121_spi_master_tb.sv` | `a121_spi_master.sv`, um A121 | `a121_*.log`, `a121_*.vcd`, `a121_*.vvp` |
+| `spi_master_system_tb.sv` | Núcleo genérico em `spi_master_system_old.sv` | `spi_*.log`, `spi_*.vcd`, `spi_*.vvp` |
+| `spi_legacy_review_tb.sv` | Verilog original da pasta `modules`, quando disponível | `legacy_review.*`; reproduz defeitos antigos |
+
+Comece por `resultados/a121_2_5.log` para ver PASS/FAIL e por
+`resultados/a121_2_5.vcd` para observar os sinais em um visualizador de formas de onda.
+O arquivo `.vvp` é o programa compilado para o simulador Icarus, não um relatório
+nem um bitstream da FPGA. O `.sv` é o código fonte do testbench.
+
+Os três conjuntos A121 são execuções do **mesmo TB** com parâmetros diferentes:
+
+| Prefixo | `HALF_PERIOD_CYCLES` | `STARTUP_CYCLES` |
+|---|---:|---:|
+| `a121_1_3` | 1 | 3 |
+| `a121_2_5` | 2 | 5 |
+| `a121_4_7` | 4 | 7 |
+
+As esperas de partida são reduzidas apenas para simulação. O TB usa `clk=100 MHz`.
+Para gerar/atualizar os logs e ondas A121, execute na raiz do repositório:
+
+```powershell
+python SPI_MODULE/systemverilog/run_tests.py --waves
+```
+
+Nas ondas, comece com `clk`, `rst_n`, `enable_req`, `a121_enable`, `sensor_ready`,
+`tx_valid`, `tx_ready`, `tx_data`, `tx_last`, `a121_ss_n`, `a121_sck`,
+`a121_mosi`, `a121_miso`, `rx_valid`, `rx_ready` e `rx_data`. Para o teste de IRQ,
+acrescente `a121_interrupt` e `irq_level`.
+
 ## Interface dedicada ao A121
 
 | Sinal | Função |
@@ -83,7 +118,7 @@ funcional da arquitetura original, não apenas troca da extensão `.v` por `.sv`
 |---|---|
 | [rtl/a121_spi_master.sv](rtl/a121_spi_master.sv) | Núcleo dedicado a um A121 |
 | [tb/a121_spi_master_tb.sv](tb/a121_spi_master_tb.sv) | Teste físico do núcleo A121, inclusive ENABLE e INTERRUPT |
-| [rtl/spi_master_system_sv.sv](rtl/spi_master_system_sv.sv) | Núcleo sintetizável, mestre full duplex |
+| [rtl/spi_master_system_old.sv](rtl/spi_master_system_old.sv) | Núcleo genérico, mestre full duplex |
 | [tb/spi_master_system_tb.sv](tb/spi_master_system_tb.sv) | Periférico comportamental e scoreboard pelos pinos |
 | [tb/spi_legacy_review_tb.sv](tb/spi_legacy_review_tb.sv) | Reprodução de três defeitos do original |
 | [run_tests.py](run_tests.py) | Compilação e regressão Icarus Verilog |
@@ -175,12 +210,14 @@ Na raiz do repositório, com Python e Icarus Verilog (`iverilog`, `vvp`) no PATH
 
 ```powershell
 python SPI_MODULE/systemverilog/run_tests.py
-python SPI_MODULE/systemverilog/run_tests.py --legacy
 python SPI_MODULE/systemverilog/run_tests.py --waves
+python SPI_MODULE/systemverilog/run_tests.py --generic
 ```
 
-`--legacy` reproduz defeitos conhecidos do original antes de executar as
-regressões genérica e dedicada. `--waves` salva VCDs individuais. Saídas ficam em `resultados/`,
+Por padrão, o script executa somente o TB do A121. `--generic` inclui o núcleo
+genérico. `--legacy` é opcional e exige os fontes Verilog originais em `SPI_MODULE/modules`;
+se a pasta foi removida, esse teste histórico não está disponível.
+`--waves` salva VCDs individuais. Saídas ficam em `resultados/`,
 já ignorado pelo `.gitignore`. Falhas usam `$fatal`, timeout global e código de
 saída diferente de zero; não dependem de leitura manual do console.
 
@@ -189,7 +226,7 @@ comparação de MOSI/MISO, contagem de bordas e checks temporais nos pinos, sem
 acessar registradores internos do DUT. Não usa UVM nem exige suporte a SVA
 concorrente: as verificações são procedurais, compatíveis com Icarus.
 
-Cobertura exercitada:
+Cobertura do núcleo genérico (`--generic`):
 
 - todos os modos e comprimentos suportados, divisores 0, 1, 2, 3, 7 e 255;
 - captura no handshake e alteração imediata dos campos externos;
