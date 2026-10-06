@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-`default_nettype none
+`default_nettype none // Evitar criação implícita de nets, que pode mascarar erros de digitação.
 
 // Physical link for exactly one A121: SPI mode 0, words of 16 bits, MSB first.
 // SPI interface to A121 responsible for the following:
@@ -127,4 +127,4 @@ module a121_spi_master #(
     end
     // synthesis translate_on
 endmodule
-`default_nettype wire
+`default_nettype wire // Restaurar o tipo de net padrão para evitar problemas em outros arquivos que não usam `default_nettype none`.
