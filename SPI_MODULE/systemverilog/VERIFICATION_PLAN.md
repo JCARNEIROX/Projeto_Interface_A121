@@ -1,6 +1,6 @@
 # 2. Verification Plan - A121 SPI Master
 
-**Versão:** 0.1, 29/09/2026. **Estado:** planejamento; resultados ainda não registrados neste plano.
+**Versão:** 0.2, 13/10/2026. **Estado:** plano com implementação UVM/SVA inicial; execução UVM e fechamento de cobertura pendentes.
 
 **Referência:** `Trabalho_Orientado-Specification_VerificationPlan.pdf`, seção 1,
 Figura 1 e Tabela 1. O módulo a verificar é [a121_spi_master.sv](rtl/a121_spi_master.sv).
@@ -43,7 +43,8 @@ requisitos adicionais já escritos no PDF. A correspondência dos outros nomes �
 
 ## 2.3 Ambiente de verificação
 
-Usar um testbench SystemVerilog simples, com testes dirigidos e comparação automática:
+A proposta inicial usa um testbench SystemVerilog simples, com testes dirigidos e comparação automática.
+A evolução para UVM solicitada em 13/10/2026 está descrita na seção 2.7:
 
 1. **Gerador de estímulos:** fornece clock, reset, pedidos de habilitação e palavras TX.
 2. **Modelo de escravo SPI:** captura MOSI nas subidas de SCK; prepara o primeiro
@@ -99,8 +100,8 @@ As configurações de bancada devem usar os valores reais de clock e espera.
 
 A cobertura será uma lista preenchida durante a execução: VP01 a VP09, todos os
 padrões de dados, os três divisores, os dois valores de partida, `tx_last` 0/1,
-resposta imediata/retida e todos os pontos de cancelamento de VP09. Não é necessário
-um ambiente UVM para esta primeira versão.
+resposta imediata/retida e todos os pontos de cancelamento de VP09. A evolução UVM adiciona cobertura funcional de dados; a lista de requisitos
+e a matriz de parâmetros continuam necessárias para o fechamento.
 
 ## 2.6 Critérios de aprovação
 
@@ -115,4 +116,23 @@ um ambiente UVM para esta primeira versão.
 O testbench existente em [tb/a121_spi_master_tb.sv](tb/a121_spi_master_tb.sv)
 pode ser reaproveitado na etapa seguinte, conferindo sua cobertura contra esta
 matriz. Resultados anteriores não marcam automaticamente estes testes como aprovados.
-Esta etapa entrega o plano; implementação e execução da verificação serão posteriores.
+A implementação UVM inicial foi acrescentada na revisão 0.2; sua execução continua pendente.
+
+## 2.7 Evolução para UVM e assertions
+
+O ambiente [uvm/README.md](uvm/README.md) implementa sequencer/driver/monitor em
+um agent, scoreboard independente, covergroup e um módulo de assertions SVA.
+A sequência relaciona estímulos a VP01–VP09, incluindo oito casos de aborto e
+comando oferecido durante ocupação. O DUT permanece a121_spi_master.
+
+**Status de execução:** classes UVM e propriedades concorrentes ainda não foram
+compiladas/simuladas. Nenhum VP é marcado aprovado por essa implementação.
+O smoke local em Icarus passou apenas nas assertions imediatas de pinos, nas
+configurações (1,1), (3,5) e (4,5), com um controle negativo de temporização
+detectado. A regressão procedural anterior também passou; ela não substitui a
+matriz de aprovação deste plano.
+
+Após executar UVM, registrar por configuração e semente: VP exercitados, falhas
+de scoreboard/assertions, cobertura funcional e de propriedades e localização
+dos logs/ondas. O percentual do covergroup de dados não é o percentual de
+conclusão deste plano.

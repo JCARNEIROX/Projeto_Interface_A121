@@ -10,6 +10,16 @@ Veja a [revisão do original](REVISAO.md).
 O [plano de verificação](VERIFICATION_PLAN.md) relaciona os testes propostos à
 especificação do módulo e define os resultados esperados para a próxima etapa.
 
+## Ambiente UVM com assertions
+
+A nova implementação está em [uvm/README.md](uvm/README.md), com driver, monitor,
+scoreboard, cobertura funcional e checker SVA para o a121_spi_master.
+O guia explica a hierarquia, os casos VP01–VP09 e a geração de dois arquivos
+para o EDA Playground. O TB procedural abaixo continua disponível.
+
+**Estado:** os fontes UVM/SVA ainda precisam ser compilados e simulados em uma
+ferramenta compatível. O smoke local valida somente as assertions imediatas.
+
 ## Qual testbench e resultado abrir
 
 **Para o módulo A121, use `tb/a121_spi_master_tb.sv` e os resultados `a121_*`.**
