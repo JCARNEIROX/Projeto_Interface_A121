@@ -20,7 +20,6 @@ module a121_spi_assertions #(
 `endif
     endfunction
 
-    // A macro abaixo existe somente para o smoke local em Icarus.
     // O ambiente UVM NAO a define: todas as propriedades ficam habilitadas.
 `ifndef A121_NO_SVA
     ap_reset: assert property (@(posedge clk)
