@@ -37,9 +37,7 @@ module a121_uvm_top;
     initial begin
         $timeformat(-9,3," ns",0);
         uvm_config_db#(virtual a121_spi_if)::set(null,"uvm_test_top.env.agent.*","vif",bus);
-        if ($test$plusargs("waves")) begin
-            $dumpfile("a121_uvm.vcd"); $dumpvars(0,a121_uvm_top);
-        end
+        $dumpfile("a121_uvm.vcd"); $dumpvars(0,a121_uvm_top);
         run_test("a121_uvm_test");
     end
     initial begin #20ms; $fatal(1,"Timeout global UVM"); end
