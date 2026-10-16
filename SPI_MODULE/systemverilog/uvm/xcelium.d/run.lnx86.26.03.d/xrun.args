@@ -1,0 +1,13 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-sv
+-uvm
+-f
+files.f
+-top
+a121_uvm_top
+-coverage
+A
++UVM_VERBOSITY=UVM_LOW

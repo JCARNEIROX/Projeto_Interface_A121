@@ -1,0 +1,9 @@
+define XMSIMRC	( /tools/cadence/XCELIUM2603/tools/xcelium/files/xmsimrc, ~/.xmsimrc )
+define AMSRC	( /tools/cadence/XCELIUM2603/tools/xcelium/files/amsrc, ~/.amsrc )
+include ./hdlrun.var
+define SNAPSHOT worklib.a121_uvm_top:sv
+DEFINE RUNMODEDEFAULT 1
+DEFINE LIB_MAP (  => worklib )
+DEFINE LIB_MAP ($LIB_MAP, + => worklib )
+define ELAB_SNAPSHOT
+define SNAPSHOT worklib.a121_uvm_top:sv

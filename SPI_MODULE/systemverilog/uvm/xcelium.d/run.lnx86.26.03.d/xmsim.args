@@ -1,0 +1,32 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-INPUT
+"@source /tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d/additions/sv/files/tcl/uvm_sim.tcl"
++UVM_VERBOSITY=UVM_LOW
++incdir+.
+-uvmhome
+/tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d
+-sv_lib
+/tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d/additions/sv/lib/libuvmpli.so
+-MESSAGES
+-RUN
+-SV_LIB
+/tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d/additions/sv/lib/libuvmdpi.so
++EMGRLOG
+xrun.log
+-XLSTIME
+1792183308
+-XLKEEP
+-XLMODE
+./xcelium.d/run.lnx86.26.03.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx86.26.03.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx86.26.03.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun	26.03-s005"

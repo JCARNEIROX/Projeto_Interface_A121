@@ -1,0 +1,36 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/run.lnx86.26.03.d
+-RUNMODE
+-UVMNOSINGLESTEP
+-define
+UVM_PLI
+-sv
+-INCDIR
+.
+../rtl/a121_spi_master.sv
+a121_spi_if.sv
+a121_uvm_pkg.sv
+a121_spi_assertions.sv
+a121_uvm_top.sv
+-CDSLIB
+./xcelium.d/run.lnx86.26.03.d/cdsrun.lib
+-HDLVAR
+./xcelium.d/run.lnx86.26.03.d/hdlrun.var
+-I_INCDIR
+/tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d/sv/src
+-DEFINE
+USE_PARAMETERIZED_WRAPPER
+-I_INCDIR
+/tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d/additions/sv
+-no_analogsolver
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/run.lnx86.26.03.d/xllibs
+-ALLOWUNBOUND
+-hastop
+-ENABLEOIGW
