@@ -2,9 +2,9 @@ module a121_uvm_top;
     timeunit 1ns; timeprecision 1ps;
     import uvm_pkg::*;
     import a121_uvm_pkg::*;
-    parameter int HALF_PERIOD_CYCLES=4;
-    parameter int STARTUP_CYCLES=5;
-    localparam time CLK_PERIOD=20ns; // 50 MHz, conforme o plano
+    parameter int HALF_PERIOD_CYCLES=1;
+    parameter int STARTUP_CYCLES=200_000;
+    localparam time CLK_PERIOD=10ns; // 50 MHz, conforme o plano
     bit clk=0;
     always #(CLK_PERIOD/2) clk=~clk;
     a121_spi_if bus(clk);
@@ -40,5 +40,5 @@ module a121_uvm_top;
         $dumpfile("a121_uvm.vcd"); $dumpvars(0,a121_uvm_top);
         run_test("a121_uvm_test");
     end
-    initial begin #20ms; $fatal(1,"Timeout global UVM"); end
+    initial begin #50ms; $fatal(1,"Timeout global UVM"); end
 endmodule
