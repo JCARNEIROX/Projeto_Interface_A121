@@ -20,6 +20,9 @@ para o EDA Playground. O TB procedural abaixo continua disponível.
 **Estado:** os fontes UVM/SVA ainda precisam ser compilados e simulados em uma
 ferramenta compatível. O smoke local valida somente as assertions imediatas.
 
+Para sintetizar o módulo no Cadence Genus e comparar bibliotecas e esforços
+de potência/timing, veja [sintese/README.md](sintese/README.md).
+
 ## Qual testbench e resultado abrir
 
 **Para o módulo A121, use `tb/a121_spi_master_tb.sv` e os resultados `a121_*`.**

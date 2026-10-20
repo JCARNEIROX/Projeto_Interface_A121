@@ -1,0 +1,71 @@
+# Síntese lógica do SPI A121 no Cadence Genus
+
+Este fluxo sintetiza apenas [a121_spi_master.sv](../rtl/a121_spi_master.sv).
+Ele repete a síntese em processos Genus independentes para comparar bibliotecas
+Liberty e esforços de otimização. Síntese lógica não executa o TB/UVM.
+É necessário usar o servidor com Genus, licença e os arquivos .lib do PDK.
+
+Antes de executar, confira os caminhos slow e fast em
+[config_a121.tcl](config_a121.tcl). Foram preservados do rascunho inicial;
+eles podem ser diferentes na instalação do laboratório. Também é possível
+definir A121_PDK_TIMING_DIR ou passar uma biblioteca pelo argumento --lib-file.
+Confira os valores iniciais do [SDC](../rtl/a121_spi_master.sdc): período 20 ns,
+atraso de entrada/saída máximo 2 ns, transition e uncertainty de 0,1 ns.
+São hipóteses iniciais para a síntese, não medições da placa.
+
+Na raiz do repositório, confira a matriz antes da execução:
+
+~~~bash
+tclsh SPI_MODULE/systemverilog/sintese/run_matrix.tcl --dry-run
+tclsh SPI_MODULE/systemverilog/sintese/run_matrix.tcl
+~~~
+
+Uma execução individual permite depurar primeiro a biblioteca lenta:
+
+~~~bash
+tclsh SPI_MODULE/systemverilog/sintese/run_matrix.tcl --libs slow --power 0 --timing 0 --output /caminho/resultados_baseline
+~~~
+
+Para uma biblioteca adicional:
+
+~~~bash
+tclsh SPI_MODULE/systemverilog/sintese/run_matrix.tcl --lib-file typ=/pdk/timing/typical.lib --libs typ --power both --timing both
+~~~
+
+Cada caso escreve em uma pasta própria sob sintese/resultados/, ignorada pelo
+Git. O resumo fica em matrix.tsv. Para repetir a matriz, escolha outra pasta
+com --output; o script não sobrescreve resultados existentes.
+
+| Parâmetro | Padrão | Significado |
+|---|---:|---|
+| --libs | slow,fast | Uma Liberty por execução Genus |
+| --power | both | 0: esforço padrão; 1: design_power_effort high |
+| --timing | both | 0: generic/map médios; 1: esforços altos e syn_opt |
+| --clock-ns | 20.0 | Período do clock de entrada |
+| --half | 4 | HALF_PERIOD_CYCLES do RTL |
+| --startup | 100000 | STARTUP_CYCLES do RTL |
+| --input-max-ns, --output-max-ns | 2.0 | Atrasos externos máximos provisórios |
+
+O padrão produz oito sínteses: duas bibliotecas vezes duas opções de potência
+vezes duas de timing. A opção --power 0 não desliga as otimizações normais do
+Genus; --timing 0 ainda usa o clock do SDC. A frequência de SCK vale
+f_clk/(2*HALF_PERIOD_CYCLES); o runner recusa configurações acima de 50 MHz,
+segundo o plano de verificação.
+
+Os cantos slow_vdd1v0 e fast_vdd1v2 têm tensões distintas. Para medir o efeito
+das opções de esforço, compare os casos dentro da mesma biblioteca. A potência
+reportada sem uma atividade SAIF/VCD representativa é uma estimativa inicial.
+
+Cada pasta contém manifest.txt, genus.log, console.log, qor.rpt, area.rpt,
+timing.rpt, power.rpt, cells.rpt, a121_spi_master_mapped.v e a SDC exportada.
+Comece por matrix.tsv; confira o slack e as mensagens de Genus antes de
+comparar área e potência.
+
+O a121_interrupt é assíncrono e recebe set_false_path no SDC. O atraso de
+retorno físico SCK → sensor → MISO depende do A121 e da placa; os 2 ns de entrada
+aqui não substituem os dados elétricos reais. Este fluxo não usa LEF, floorplan
+ou parasitas de roteamento. Os relatórios não são fechamento de timing físico.
+
+O Genus não estava disponível na máquina local onde estes arquivos foram
+preparados. Foi validado o Tcl da matriz e a correspondência das portas do
+SDC com o RTL; os resultados da síntese dependem da execução no servidor.
