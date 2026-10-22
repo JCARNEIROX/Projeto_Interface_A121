@@ -54,6 +54,11 @@ report_power  > [file join $run_dir power.rpt]
 report_gates  > [file join $run_dir cells.rpt]
 write_hdl     > [file join $run_dir ${top}_mapped.v]
 write_sdc     > [file join $run_dir ${top}_mapped.sdc]
+# Exportar depois da ultima etapa de sintese para corresponder a netlist acima.
+# Atrasos pre-layout: nao incluem parasitas extraidos do roteamento.
+set sdf_file [file join $run_dir ${top}_mapped.sdf]
+write_sdf -nonegchecks -edges check_edge -timescale ns \
+    -recrem split -setuphold split > $sdf_file
 
 set manifest [open [file join $run_dir manifest.txt] w]
 foreach key {A121_RUN_NAME A121_LIB_FILE A121_POWER_OPT A121_TIMING_OPT A121_CLOCK_PERIOD_NS A121_HALF_PERIOD_CYCLES A121_STARTUP_CYCLES A121_INPUT_MAX_NS A121_OUTPUT_MAX_NS} {
@@ -61,5 +66,7 @@ foreach key {A121_RUN_NAME A121_LIB_FILE A121_POWER_OPT A121_TIMING_OPT A121_CLO
 }
 puts $manifest "RTL=$rtl_file"
 puts $manifest "SDC=$sdc_file"
+puts $manifest "SDF=$sdf_file"
+puts $manifest "SDF_OPTIONS=-nonegchecks -edges check_edge -timescale ns -recrem split -setuphold split"
 close $manifest
 puts "A121_SINT: relatorios e netlist em $run_dir"

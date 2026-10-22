@@ -64,9 +64,56 @@ das opções de esforço, compare os casos dentro da mesma biblioteca. A potênc
 reportada sem uma atividade SAIF/VCD representativa é uma estimativa inicial.
 
 Cada pasta contém manifest.txt, genus.log, console.log, qor.rpt, area.rpt,
-timing.rpt, power.rpt, cells.rpt, a121_spi_master_mapped.v e a SDC exportada.
+timing.rpt, power.rpt, cells.rpt, a121_spi_master_mapped.v, a SDC exportada
+e a121_spi_master_mapped.sdf. A matriz considera o caso falho se um arquivo
+esperado estiver ausente ou vazio.
 Comece por matrix.tsv; confira o slack e as mensagens de Genus antes de
 comparar área e potência.
+
+## Exportação de SDF e biblioteca basicCells
+
+O script exporta o SDF depois de syn_map e, quando habilitado, syn_opt,
+na mesma pasta da netlist de cada combinação:
+
+~~~tcl
+set sdf_file [file join $run_dir ${top}_mapped.sdf]
+write_sdf -nonegchecks -edges check_edge -timescale ns \
+    -recrem split -setuphold split > $sdf_file
+~~~
+
+Assim, cada um dos oito casos recebe o próprio SDF. O manifest.txt registra
+seu caminho e as opções de exportação. Os atrasos são de pós-síntese lógica,
+antes do layout; não incluem parasitas extraídos do roteamento.
+
+Resultados anteriores à inclusão desse comando precisam ser gerados novamente
+no Genus. Para preservar os oito casos atuais, execute na raiz do repositório:
+
+~~~bash
+tclsh SPI_MODULE/systemverilog/sintese/run_matrix.tcl --output SPI_MODULE/systemverilog/sintese/resultados_com_sdf
+~~~
+
+O conjunto de arquivos para a simulação gate level com atrasos é:
+
+| Arquivo | Papel |
+|---|---|
+| a121_spi_master_mapped.v | Netlist do caso selecionado |
+| a121_spi_master_mapped.sdf | Atrasos correspondentes à mesma netlist e biblioteca |
+| basicCells em Verilog (.v) | Modelos das células instanciadas, incluindo seus checks de timing |
+| TB ou ambiente UVM adaptado | Estímulos, observação e anotação do SDF na instância DUT |
+
+As bibliotecas slow_vdd1v0_basicCells.lib e fast_vdd1v2_basicCells.lib,
+configuradas em config_a121.tcl, caracterizam as células para o Genus. Já o
+arquivo [slow_vdd1v0_basicCells.v](resultados/slow_vdd1v0_basicCells.v),
+presente nos resultados locais, contém os módulos Verilog e blocos specify
+para o simulador. Para os casos fast, obtenha do PDK o modelo de simulação
+compatível com esse canto, ou a indicação do fornecedor de um modelo comum
+suportado com anotação SDF. Confira avisos de células não encontradas e de
+timing checks não anotados na execução Xcelium.
+
+Nas netlists atuais, o nome do módulo elaborado é
+a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000. O top do TB precisa
+instanciar esse nome, sem passar novamente os parâmetros, e usar o SDF daquele
+caso. A exportação de SDF por si só não faz a anotação na simulação.
 
 Para consolidar os oito casos em uma planilha, execute na raiz do repositório:
 

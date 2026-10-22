@@ -155,13 +155,16 @@ foreach item $cases {
         puts stderr "FALHA $tag: $message; veja [file join $run_dir console.log]"
     } else {
         set missing {}
-        foreach artifact {manifest.txt qor.rpt area.rpt timing.rpt power.rpt cells.rpt a121_spi_master_mapped.v a121_spi_master_mapped.sdc} {
-            if {![file isfile [file join $run_dir $artifact]]} {lappend missing $artifact}
+        foreach artifact {manifest.txt qor.rpt area.rpt timing.rpt power.rpt cells.rpt a121_spi_master_mapped.v a121_spi_master_mapped.sdc a121_spi_master_mapped.sdf} {
+            set artifact_path [file join $run_dir $artifact]
+            if {![file isfile $artifact_path] || [file size $artifact_path] == 0} {
+                lappend missing $artifact
+            }
         }
         if {[llength $missing] > 0} {
             incr failures
             set status FAIL
-            puts stderr "FALHA $tag: Genus terminou sem arquivos esperados: $missing"
+            puts stderr "FALHA $tag: arquivos ausentes ou vazios: $missing"
         } else {
             set status PASS
             puts "PASS $tag"
