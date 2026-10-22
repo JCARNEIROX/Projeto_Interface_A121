@@ -1,0 +1,9 @@
+caso	biblioteca	potencia	timing	status	pasta
+slow_p0_t0_clk20p0_h4_s100000	a121_spi_master_mapped.sdc	0	0	PASS	/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/slow_p0_t0_clk20p0_h4_s100000
+slow_p0_t1_clk20p0_h4_s100000	a121_spi_master_mapped.sdc	0	1	PASS	/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/slow_p0_t1_clk20p0_h4_s100000
+slow_p1_t0_clk20p0_h4_s100000	a121_spi_master_mapped.sdc	1	0	PASS	/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/slow_p1_t0_clk20p0_h4_s100000
+slow_p1_t1_clk20p0_h4_s100000	a121_spi_master_mapped.sdc	1	1	PASS	/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/slow_p1_t1_clk20p0_h4_s100000
+fast_p0_t0_clk20p0_h4_s100000	a121_spi_master_mapped.sdc	0	0	PASS	/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/fast_p0_t0_clk20p0_h4_s100000
+fast_p0_t1_clk20p0_h4_s100000	a121_spi_master_mapped.sdc	0	1	PASS	/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/fast_p0_t1_clk20p0_h4_s100000
+fast_p1_t0_clk20p0_h4_s100000	a121_spi_master_mapped.sdc	1	0	PASS	/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/fast_p1_t0_clk20p0_h4_s100000
+fast_p1_t1_clk20p0_h4_s100000	a121_spi_master_mapped.sdc	1	1	PASS	/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/fast_p1_t1_clk20p0_h4_s100000

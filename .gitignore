@@ -1,6 +1,3 @@
-# # Ignorar todas as pastas de resultados de simulação
-**/resultados/
-
 # Simulation
 *.log
 *.wlf
