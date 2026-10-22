@@ -4,6 +4,13 @@ Este fluxo sintetiza apenas [a121_spi_master.sv](../rtl/a121_spi_master.sv).
 Ele repete a síntese em processos Genus independentes para comparar bibliotecas
 Liberty e esforços de otimização. Síntese lógica não executa o TB/UVM.
 É necessário usar o servidor com Genus, licença e os arquivos .lib do PDK.
+O programa `run_matrix.tcl` também precisa do interpretador Tcl (`tclsh`),
+que é separado do Genus. Confira com `command -v tclsh`. Se o comando não
+existir no servidor Rocky Linux, peça ao administrador para instalar o pacote
+`tcl` (por exemplo, `sudo dnf install tcl`) ou carregar um módulo Tcl já
+disponível. Depois, confirme com `tclsh <<< 'puts [info patchlevel]'`.
+Não use `genus -files run_matrix.tcl`: a matriz usa `exec` para iniciar
+processos Genus separados.
 
 Antes de executar, confira os caminhos slow e fast em
 [config_a121.tcl](config_a121.tcl). Foram preservados do rascunho inicial;
