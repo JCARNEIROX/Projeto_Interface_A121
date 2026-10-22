@@ -155,8 +155,8 @@ foreach item $cases {
         puts stderr "FALHA $tag: $message; veja [file join $run_dir console.log]"
     } else {
         set missing {}
-        foreach name {manifest.txt qor.rpt area.rpt timing.rpt power.rpt cells.rpt a121_spi_master_mapped.v a121_spi_master_mapped.sdc} {
-            if {![file isfile [file join $run_dir $name]]} {lappend missing $name}
+        foreach artifact {manifest.txt qor.rpt area.rpt timing.rpt power.rpt cells.rpt a121_spi_master_mapped.v a121_spi_master_mapped.sdc} {
+            if {![file isfile [file join $run_dir $artifact]]} {lappend missing $artifact}
         }
         if {[llength $missing] > 0} {
             incr failures

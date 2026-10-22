@@ -68,6 +68,19 @@ timing.rpt, power.rpt, cells.rpt, a121_spi_master_mapped.v e a SDC exportada.
 Comece por matrix.tsv; confira o slack e as mensagens de Genus antes de
 comparar área e potência.
 
+Para consolidar os oito casos em uma planilha, execute na raiz do repositório:
+
+~~~bash
+python3 SPI_MODULE/systemverilog/sintese/compare_reports.py --output SPI_MODULE/systemverilog/sintese/comparacao.tsv
+~~~
+
+O arquivo [comparacao.tsv](comparacao.tsv) contém uma linha por caso, com
+biblioteca, opções de síntese, área, slack, TNS, potência estimada e número de
+células. Abra o TSV em uma planilha. Primeiro descarte casos com TNS negativo
+ou slack negativo no canto slow; depois compare área e potência dentro da
+mesma biblioteca. Os cantos slow e fast têm tensões diferentes, portanto a
+potência entre eles não mede apenas o efeito das opções de síntese.
+
 O a121_interrupt é assíncrono e recebe set_false_path no SDC. O atraso de
 retorno físico SCK → sensor → MISO depende do A121 e da placa; os 2 ns de entrada
 aqui não substituem os dados elétricos reais. Este fluxo não usa LEF, floorplan
