@@ -9,3 +9,5 @@ A121_INPUT_MAX_NS=2.0
 A121_OUTPUT_MAX_NS=2.0
 RTL=./SPI_MODULE/systemverilog/sintese/../rtl/a121_spi_master.sv
 SDC=./SPI_MODULE/systemverilog/sintese/../rtl/a121_spi_master.sdc
+SDF=/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/fast_p1_t0_clk20p0_h4_s100000/a121_spi_master_mapped.sdf
+SDF_OPTIONS=-nonegchecks -edges check_edge -timescale ns -recrem split -setuphold split

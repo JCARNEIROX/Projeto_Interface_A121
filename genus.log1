@@ -223,3 +223,312 @@ PASS fast_p1_t1_clk20p0_h4_s100000
 Concluido: 8 casos, 0 falha(s). Resumo: /prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/matrix.tsv
 @file(run_matrix.tcl) 175: if {$failures > 0} {exit 1}
 #@ End verbose source ./SPI_MODULE/systemverilog/sintese/run_matrix.tcl
+@genus:root: 3> source SPI_MODULE/systemverilog/sintese/run_matrix.tcl
+Sourcing './SPI_MODULE/systemverilog/sintese/run_matrix.tcl' (Thu Oct 22 20:57:45 -03 2026)...
+#@ Begin verbose source ./SPI_MODULE/systemverilog/sintese/run_matrix.tcl
+@file(run_matrix.tcl) 3: set script_dir [file dirname [info script]]
+@file(run_matrix.tcl) 4: source [file join $script_dir config_a121.tcl]
+Sourcing './SPI_MODULE/systemverilog/sintese/config_a121.tcl' (Thu Oct 22 20:57:45 -03 2026)...
+#@ Begin verbose source ./SPI_MODULE/systemverilog/sintese/config_a121.tcl
+@file(config_a121.tcl) 3: if {[info exists ::env(A121_PDK_TIMING_DIR)]} {
+    set timing_dir $::env(A121_PDK_TIMING_DIR)
+} else {
+    set timing_dir /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing
+}
+@file(config_a121.tcl) 8: set a121_libraries [dict create \
+    slow [file join $timing_dir slow_vdd1v0_basicCells.lib] \
+    fast [file join $timing_dir fast_vdd1v2_basicCells.lib]]
+#@ End verbose source ./SPI_MODULE/systemverilog/sintese/config_a121.tcl
+@file(run_matrix.tcl) 5: set setup [file join $script_dir setup_a121_spi_master.tcl]
+@file(run_matrix.tcl) 6: set rtl [file join $script_dir .. rtl a121_spi_master.sv]
+@file(run_matrix.tcl) 7: set sdc [file join $script_dir .. rtl a121_spi_master.sdc]
+@file(run_matrix.tcl) 9: proc usage ...
+@file(run_matrix.tcl) 14: proc positive_real ...
+@file(run_matrix.tcl) 19: proc nonnegative_real ...
+@file(run_matrix.tcl) 24: proc mode_values ...
+@file(run_matrix.tcl) 30: set selected_libs {slow fast}
+@file(run_matrix.tcl) 31: set power_choice both
+@file(run_matrix.tcl) 32: set timing_choice both
+@file(run_matrix.tcl) 33: set clock_ns 20.0
+@file(run_matrix.tcl) 34: set half 4
+@file(run_matrix.tcl) 35: set startup 100000
+@file(run_matrix.tcl) 36: set input_max_ns 2.0
+@file(run_matrix.tcl) 37: set output_max_ns 2.0
+@file(run_matrix.tcl) 38: set output_root [file join $script_dir resultados]
+@file(run_matrix.tcl) 39: set genus_bin genus
+@file(run_matrix.tcl) 40: set dry_run 0
+@file(run_matrix.tcl) 42: while {[llength $argv] > 0} {
+    set flag [lindex $argv 0]
+    set argv [lrange $argv 1 end]
+    if {$flag eq "--help"} {usage; exit 0}
+    if {$flag eq "--dry-run"} {set dry_run 1; continue}
+    if {[llength $argv] == 0} {error "Falta valor para $flag"}
+    set value [lindex $argv 0]
+    set argv [lrange $argv 1 end]
+    switch -- $flag {
+        --libs {set selected_libs [split $value ,]}
+        --lib-file {
+            set sep [string first = $value]
+            if {$sep < 1} {error "--lib-file requer nome=/caminho/celulas.lib"}
+            set name [string range $value 0 [expr {$sep - 1}]]
+            set path [string range $value [expr {$sep + 1}] end]
+            if {![regexp {^[A-Za-z0-9_-]+$} $name] || $path eq ""} {
+                error "Nome ou caminho invalido em --lib-file"
+            }
+            dict set a121_libraries $name $path
+        }
+        --power {set power_choice $value}
+        --timing {set timing_choice $value}
+        --clock-ns {set clock_ns $value}
+        --half {set half $value}
+        --startup {set startup $value}
+        --input-max-ns {set input_max_ns $value}
+        --output-max-ns {set output_max_ns $value}
+        --output {set output_root $value}
+        --genus {set genus_bin $value}
+        default {error "Opcao desconhecida: $flag"}
+    }
+}
+@file(run_matrix.tcl) 75: positive_real --clock-ns $clock_ns
+@file(run_matrix.tcl) 76: nonnegative_real --input-max-ns $input_max_ns
+@file(run_matrix.tcl) 77: nonnegative_real --output-max-ns $output_max_ns
+@file(run_matrix.tcl) 78: foreach {name value} [list --half $half --startup $startup] {
+    if {![string is integer -strict $value] || $value < 1} {
+        error "$name deve ser um inteiro >= 1"
+    }
+}
+@file(run_matrix.tcl) 84: if {$clock_ns * $half < 10.0} {
+    error "SCK excederia 50 MHz: half=$half e clock=$clock_ns ns"
+}
+@file(run_matrix.tcl) 87: set powers [mode_values --power $power_choice]
+@file(run_matrix.tcl) 88: set timings [mode_values --timing $timing_choice]
+@file(run_matrix.tcl) 89: if {[llength $selected_libs] == 0} {error "Selecione pelo menos uma biblioteca"}
+@file(run_matrix.tcl) 90: foreach name $selected_libs {
+    if {![dict exists $a121_libraries $name]} {
+        error "Biblioteca desconhecida: $name. Opcoes: [dict keys $a121_libraries]"
+    }
+    if {![regexp {^[A-Za-z0-9_-]+$} $name]} {error "Nome de biblioteca invalido: $name"}
+    if {!$dry_run && ![file isfile [dict get $a121_libraries $name]]} {
+        error "Liberty nao encontrada para $name: [dict get $a121_libraries $name]"
+    }
+}
+@file(run_matrix.tcl) 99: foreach path [list $setup $rtl $sdc] {
+    if {![file isfile $path]} {error "Arquivo de entrada nao encontrado: $path"}
+}
+@file(run_matrix.tcl) 102: if {!$dry_run && [auto_execok $genus_bin] eq ""} {
+    error "Genus nao encontrado: $genus_bin. Carregue o ambiente Cadence ou use --genus."
+}
+@file(run_matrix.tcl) 105: if {[file pathtype $output_root] eq "relative"} {
+    set output_root [file join [pwd] $output_root]
+}
+@file(run_matrix.tcl) 108: set clock_tag [string map {. p} $clock_ns]
+@file(run_matrix.tcl) 109: set cases {}
+@file(run_matrix.tcl) 110: foreach name $selected_libs {
+    foreach power $powers {
+        foreach timing $timings {
+            set tag "${name}_p${power}_t${timing}_clk${clock_tag}_h${half}_s${startup}"
+            set run_dir [file join $output_root $tag]
+            if {!$dry_run && [file exists $run_dir]} {
+                error "Saida ja existe: $run_dir. Use outra pasta --output para preservar os relatorios."
+            }
+            lappend cases [list $name [dict get $a121_libraries $name] $power $timing $tag $run_dir]
+        }
+    }
+}
+#@ End verbose source ./SPI_MODULE/systemverilog/sintese/run_matrix.tcl
+Saida ja existe: /prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/slow_p0_t0_clk20p0_h4_s100000. Use outra pasta --output para preservar os relatorios.
+@genus:root: 4> source SPI_MODULE/systemverilog/sintese/run_matrix.tcl
+Sourcing './SPI_MODULE/systemverilog/sintese/run_matrix.tcl' (Thu Oct 22 20:58:12 -03 2026)...
+#@ Begin verbose source ./SPI_MODULE/systemverilog/sintese/run_matrix.tcl
+@file(run_matrix.tcl) 3: set script_dir [file dirname [info script]]
+@file(run_matrix.tcl) 4: source [file join $script_dir config_a121.tcl]
+Sourcing './SPI_MODULE/systemverilog/sintese/config_a121.tcl' (Thu Oct 22 20:58:12 -03 2026)...
+#@ Begin verbose source ./SPI_MODULE/systemverilog/sintese/config_a121.tcl
+@file(config_a121.tcl) 3: if {[info exists ::env(A121_PDK_TIMING_DIR)]} {
+    set timing_dir $::env(A121_PDK_TIMING_DIR)
+} else {
+    set timing_dir /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing
+}
+@file(config_a121.tcl) 8: set a121_libraries [dict create \
+    slow [file join $timing_dir slow_vdd1v0_basicCells.lib] \
+    fast [file join $timing_dir fast_vdd1v2_basicCells.lib]]
+#@ End verbose source ./SPI_MODULE/systemverilog/sintese/config_a121.tcl
+@file(run_matrix.tcl) 5: set setup [file join $script_dir setup_a121_spi_master.tcl]
+@file(run_matrix.tcl) 6: set rtl [file join $script_dir .. rtl a121_spi_master.sv]
+@file(run_matrix.tcl) 7: set sdc [file join $script_dir .. rtl a121_spi_master.sdc]
+@file(run_matrix.tcl) 9: proc usage ...
+@file(run_matrix.tcl) 14: proc positive_real ...
+@file(run_matrix.tcl) 19: proc nonnegative_real ...
+@file(run_matrix.tcl) 24: proc mode_values ...
+@file(run_matrix.tcl) 30: set selected_libs {slow fast}
+@file(run_matrix.tcl) 31: set power_choice both
+@file(run_matrix.tcl) 32: set timing_choice both
+@file(run_matrix.tcl) 33: set clock_ns 20.0
+@file(run_matrix.tcl) 34: set half 4
+@file(run_matrix.tcl) 35: set startup 100000
+@file(run_matrix.tcl) 36: set input_max_ns 2.0
+@file(run_matrix.tcl) 37: set output_max_ns 2.0
+@file(run_matrix.tcl) 38: set output_root [file join $script_dir resultados]
+@file(run_matrix.tcl) 39: set genus_bin genus
+@file(run_matrix.tcl) 40: set dry_run 0
+@file(run_matrix.tcl) 42: while {[llength $argv] > 0} {
+    set flag [lindex $argv 0]
+    set argv [lrange $argv 1 end]
+    if {$flag eq "--help"} {usage; exit 0}
+    if {$flag eq "--dry-run"} {set dry_run 1; continue}
+    if {[llength $argv] == 0} {error "Falta valor para $flag"}
+    set value [lindex $argv 0]
+    set argv [lrange $argv 1 end]
+    switch -- $flag {
+        --libs {set selected_libs [split $value ,]}
+        --lib-file {
+            set sep [string first = $value]
+            if {$sep < 1} {error "--lib-file requer nome=/caminho/celulas.lib"}
+            set name [string range $value 0 [expr {$sep - 1}]]
+            set path [string range $value [expr {$sep + 1}] end]
+            if {![regexp {^[A-Za-z0-9_-]+$} $name] || $path eq ""} {
+                error "Nome ou caminho invalido em --lib-file"
+            }
+            dict set a121_libraries $name $path
+        }
+        --power {set power_choice $value}
+        --timing {set timing_choice $value}
+        --clock-ns {set clock_ns $value}
+        --half {set half $value}
+        --startup {set startup $value}
+        --input-max-ns {set input_max_ns $value}
+        --output-max-ns {set output_max_ns $value}
+        --output {set output_root $value}
+        --genus {set genus_bin $value}
+        default {error "Opcao desconhecida: $flag"}
+    }
+}
+@file(run_matrix.tcl) 75: positive_real --clock-ns $clock_ns
+@file(run_matrix.tcl) 76: nonnegative_real --input-max-ns $input_max_ns
+@file(run_matrix.tcl) 77: nonnegative_real --output-max-ns $output_max_ns
+@file(run_matrix.tcl) 78: foreach {name value} [list --half $half --startup $startup] {
+    if {![string is integer -strict $value] || $value < 1} {
+        error "$name deve ser um inteiro >= 1"
+    }
+}
+@file(run_matrix.tcl) 84: if {$clock_ns * $half < 10.0} {
+    error "SCK excederia 50 MHz: half=$half e clock=$clock_ns ns"
+}
+@file(run_matrix.tcl) 87: set powers [mode_values --power $power_choice]
+@file(run_matrix.tcl) 88: set timings [mode_values --timing $timing_choice]
+@file(run_matrix.tcl) 89: if {[llength $selected_libs] == 0} {error "Selecione pelo menos uma biblioteca"}
+@file(run_matrix.tcl) 90: foreach name $selected_libs {
+    if {![dict exists $a121_libraries $name]} {
+        error "Biblioteca desconhecida: $name. Opcoes: [dict keys $a121_libraries]"
+    }
+    if {![regexp {^[A-Za-z0-9_-]+$} $name]} {error "Nome de biblioteca invalido: $name"}
+    if {!$dry_run && ![file isfile [dict get $a121_libraries $name]]} {
+        error "Liberty nao encontrada para $name: [dict get $a121_libraries $name]"
+    }
+}
+@file(run_matrix.tcl) 99: foreach path [list $setup $rtl $sdc] {
+    if {![file isfile $path]} {error "Arquivo de entrada nao encontrado: $path"}
+}
+@file(run_matrix.tcl) 102: if {!$dry_run && [auto_execok $genus_bin] eq ""} {
+    error "Genus nao encontrado: $genus_bin. Carregue o ambiente Cadence ou use --genus."
+}
+@file(run_matrix.tcl) 105: if {[file pathtype $output_root] eq "relative"} {
+    set output_root [file join [pwd] $output_root]
+}
+@file(run_matrix.tcl) 108: set clock_tag [string map {. p} $clock_ns]
+@file(run_matrix.tcl) 109: set cases {}
+@file(run_matrix.tcl) 110: foreach name $selected_libs {
+    foreach power $powers {
+        foreach timing $timings {
+            set tag "${name}_p${power}_t${timing}_clk${clock_tag}_h${half}_s${startup}"
+            set run_dir [file join $output_root $tag]
+            if {!$dry_run && [file exists $run_dir]} {
+                error "Saida ja existe: $run_dir. Use outra pasta --output para preservar os relatorios."
+            }
+            lappend cases [list $name [dict get $a121_libraries $name] $power $timing $tag $run_dir]
+        }
+    }
+}
+@file(run_matrix.tcl) 122: puts "Matriz A121: [llength $cases] sinteses; clock=$clock_ns ns; half=$half; startup=$startup"
+Matriz A121: 8 sinteses; clock=20.0 ns; half=4; startup=100000
+@file(run_matrix.tcl) 123: foreach item $cases {
+    lassign $item name lib power timing tag run_dir
+    puts "$tag -> $lib"
+}
+slow_p0_t0_clk20p0_h4_s100000 -> /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing/slow_vdd1v0_basicCells.lib
+slow_p0_t1_clk20p0_h4_s100000 -> /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing/slow_vdd1v0_basicCells.lib
+slow_p1_t0_clk20p0_h4_s100000 -> /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing/slow_vdd1v0_basicCells.lib
+slow_p1_t1_clk20p0_h4_s100000 -> /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing/slow_vdd1v0_basicCells.lib
+fast_p0_t0_clk20p0_h4_s100000 -> /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing/fast_vdd1v2_basicCells.lib
+fast_p0_t1_clk20p0_h4_s100000 -> /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing/fast_vdd1v2_basicCells.lib
+fast_p1_t0_clk20p0_h4_s100000 -> /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing/fast_vdd1v2_basicCells.lib
+fast_p1_t1_clk20p0_h4_s100000 -> /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing/fast_vdd1v2_basicCells.lib
+@file(run_matrix.tcl) 127: if {$dry_run} {
+    puts "DRY RUN: nenhum Genus foi iniciado e nenhum relatorio foi criado."
+    exit 0
+}
+@file(run_matrix.tcl) 132: file mkdir $output_root
+@file(run_matrix.tcl) 133: set summary [open [file join $output_root matrix.tsv] w]
+@file(run_matrix.tcl) 134: puts $summary "caso\tbiblioteca\tpotencia\ttiming\tstatus\tpasta"
+@file(run_matrix.tcl) 135: set failures 0
+@file(run_matrix.tcl) 136: foreach item $cases {
+    lassign $item name lib power timing tag run_dir
+    file mkdir $run_dir
+    set ::env(A121_LIB_FILE) $lib
+    set ::env(A121_OUTPUT_DIR) $run_dir
+    set ::env(A121_RUN_NAME) $tag
+    set ::env(A121_POWER_OPT) $power
+    set ::env(A121_TIMING_OPT) $timing
+    set ::env(A121_CLOCK_PERIOD_NS) $clock_ns
+    set ::env(A121_HALF_PERIOD_CYCLES) $half
+    set ::env(A121_STARTUP_CYCLES) $startup
+    set ::env(A121_INPUT_MAX_NS) $input_max_ns
+    set ::env(A121_OUTPUT_MAX_NS) $output_max_ns
+    puts "Executando $tag"
+    set cmd [list $genus_bin -no_gui -batch -abort_on_error \
+        -log [file join $run_dir genus] -files $setup]
+    if {[catch {exec -- {*}$cmd > [file join $run_dir console.log] 2>@1} message]} {
+        incr failures
+        set status FAIL
+        puts stderr "FALHA $tag: $message; veja [file join $run_dir console.log]"
+    } else {
+        set missing {}
+        foreach artifact {manifest.txt qor.rpt area.rpt timing.rpt power.rpt cells.rpt a121_spi_master_mapped.v a121_spi_master_mapped.sdc a121_spi_master_mapped.sdf} {
+            set artifact_path [file join $run_dir $artifact]
+            if {![file isfile $artifact_path] || [file size $artifact_path] == 0} {
+                lappend missing $artifact
+            }
+        }
+        if {[llength $missing] > 0} {
+            incr failures
+            set status FAIL
+            puts stderr "FALHA $tag: arquivos ausentes ou vazios: $missing"
+        } else {
+            set status PASS
+            puts "PASS $tag"
+        }
+    }
+    puts $summary "$tag\t$name\t$power\t$timing\t$status\t$run_dir"
+    flush $summary
+}
+Executando slow_p0_t0_clk20p0_h4_s100000
+PASS slow_p0_t0_clk20p0_h4_s100000
+Executando slow_p0_t1_clk20p0_h4_s100000
+PASS slow_p0_t1_clk20p0_h4_s100000
+Executando slow_p1_t0_clk20p0_h4_s100000
+PASS slow_p1_t0_clk20p0_h4_s100000
+Executando slow_p1_t1_clk20p0_h4_s100000
+PASS slow_p1_t1_clk20p0_h4_s100000
+Executando fast_p0_t0_clk20p0_h4_s100000
+PASS fast_p0_t0_clk20p0_h4_s100000
+Executando fast_p0_t1_clk20p0_h4_s100000
+PASS fast_p0_t1_clk20p0_h4_s100000
+Executando fast_p1_t0_clk20p0_h4_s100000
+PASS fast_p1_t0_clk20p0_h4_s100000
+Executando fast_p1_t1_clk20p0_h4_s100000
+PASS fast_p1_t1_clk20p0_h4_s100000
+@file(run_matrix.tcl) 176: close $summary
+@file(run_matrix.tcl) 177: puts "Concluido: [llength $cases] casos, $failures falha(s). Resumo: [file join $output_root matrix.tsv]"
+Concluido: 8 casos, 0 falha(s). Resumo: /prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/./SPI_MODULE/systemverilog/sintese/resultados/matrix.tsv
+@file(run_matrix.tcl) 178: if {$failures > 0} {exit 1}
+#@ End verbose source ./SPI_MODULE/systemverilog/sintese/run_matrix.tcl

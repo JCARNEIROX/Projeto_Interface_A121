@@ -6,3 +6,5 @@
 
 source ../sintese/run_matrix.tcl
 source SPI_MODULE/systemverilog/sintese/run_matrix.tcl
+source SPI_MODULE/systemverilog/sintese/run_matrix.tcl
+source SPI_MODULE/systemverilog/sintese/run_matrix.tcl

@@ -645,20 +645,20 @@
 "object":"/designs/a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000/instances_seq/a121_enable_reg",
 "type":"instance"},
 {"index": "1", 
- "date": "Thu Oct 22 21:46:35 UTC 2026",
- "seconds": 1792705595.791056,
+ "date": "Fri Oct 23 00:02:51 UTC 2026",
+ "seconds": 1792713771.235019,
  "netlist": "fv/a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000/fv_map.v.gz", 
  "netlist_exists": "1", 
  "netlist_normalize": "/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/fv/a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000/fv_map.v.gz", 
- "netlist_mtime": "1792705594", 
- "netlist_timestamp": "Thu Oct 22 21:46:34 UTC 2026", 
- "netlist_size": "5016", 
- "netlist_cksum": "342706625", 
+ "netlist_mtime": "1792713769", 
+ "netlist_timestamp": "Fri Oct 23 00:02:49 UTC 2026", 
+ "netlist_size": "5021", 
+ "netlist_cksum": "644029419", 
  "design_name": "a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000", 
  "synth_workdir": "/prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121", 
  "synthesis_command":"",
  "current_label": "fv_map", 
  "previous_label": "rtl", 
- "write_verif_file_runtime": 1.679927 
+ "write_verif_file_runtime": 1.5839779999999999 
  }
 ]
