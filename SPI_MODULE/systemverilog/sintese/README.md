@@ -115,6 +115,9 @@ a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000. O top do TB precisa
 instanciar esse nome, sem passar novamente os parâmetros, e usar o SDF daquele
 caso. A exportação de SDF por si só não faz a anotação na simulação.
 
+Para executar especificamente slow_p1_t0 no Xcelium, com uma lista de arquivos
+e comandos diretos, veja [gate_level/README.md](../gate_level/README.md).
+
 Para consolidar os oito casos em uma planilha, execute na raiz do repositório:
 
 ~~~bash
