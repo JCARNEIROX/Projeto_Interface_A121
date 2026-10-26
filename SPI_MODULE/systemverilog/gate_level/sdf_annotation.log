@@ -1,0 +1,13 @@
+======================================================================
+
+Annotating SDF timing data:
+  Compiled SDF file:     a121_spi_master_mapped.sdf.X
+  Log file:              sdf_annotation.log
+  Backannotation scope:  a121_gate_level_tb.dut
+  Configuration file:    
+  MTM control:           MAXIMUM
+  Scale factors:         
+  Scale type:            
+
+Time units: 1ns
+
