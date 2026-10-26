@@ -1,0 +1,1501 @@
+xrun(64): 23.03-s013: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.03-s013: Started on Oct 26, 2026 at 13:39:26 -03
+xrun
+	-64bit
+	-sv
+	-f slow_p1_t0.f
+		+incdir+config/slow_p1_t0
+		../sintese/resultados/slow_vdd1v0_basicCells.v
+		../sintese/resultados/slow_p1_t0_clk20p0_h4_s100000/a121_spi_master_mapped.v
+		a121_gate_level_tb.sv
+	-top a121_gate_level_tb
+	-access +rwc
+	+define+GLS_FUNCTIONAL
+	+waves
+	+bits
+	-l slow_p1_t0_functional.log
+
+   User defined plus("+") options:
+	+waves
+	+bits
+
+file: ../sintese/resultados/slow_vdd1v0_basicCells.v
+	module worklib.ACHCONX2:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX1:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX2:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHX4:v
+		errors: 0, warnings: 0
+	module worklib.ADDFHXL:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX1:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX2:v
+		errors: 0, warnings: 0
+	module worklib.ADDFX4:v
+		errors: 0, warnings: 0
+	module worklib.ADDFXL:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX1:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX2:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX4:v
+		errors: 0, warnings: 0
+	module worklib.ADDHXL:v
+		errors: 0, warnings: 0
+	module worklib.AND2X1:v
+		errors: 0, warnings: 0
+	module worklib.AND2X2:v
+		errors: 0, warnings: 0
+	module worklib.AND2X4:v
+		errors: 0, warnings: 0
+	module worklib.AND2X6:v
+		errors: 0, warnings: 0
+	module worklib.AND2X8:v
+		errors: 0, warnings: 0
+	module worklib.AND2XL:v
+		errors: 0, warnings: 0
+	module worklib.AND3X1:v
+		errors: 0, warnings: 0
+	module worklib.AND3X2:v
+		errors: 0, warnings: 0
+	module worklib.AND3X4:v
+		errors: 0, warnings: 0
+	module worklib.AND3X6:v
+		errors: 0, warnings: 0
+	module worklib.AND3X8:v
+		errors: 0, warnings: 0
+	module worklib.AND3XL:v
+		errors: 0, warnings: 0
+	module worklib.AND4X1:v
+		errors: 0, warnings: 0
+	module worklib.AND4X2:v
+		errors: 0, warnings: 0
+	module worklib.AND4X4:v
+		errors: 0, warnings: 0
+	module worklib.AND4X6:v
+		errors: 0, warnings: 0
+	module worklib.AND4X8:v
+		errors: 0, warnings: 0
+	module worklib.AND4XL:v
+		errors: 0, warnings: 0
+	module worklib.ANTENNA:v
+		errors: 0, warnings: 0
+	module worklib.AO21X1:v
+		errors: 0, warnings: 0
+	module worklib.AO21X2:v
+		errors: 0, warnings: 0
+	module worklib.AO21X4:v
+		errors: 0, warnings: 0
+	module worklib.AO21XL:v
+		errors: 0, warnings: 0
+	module worklib.AO22X1:v
+		errors: 0, warnings: 0
+	module worklib.AO22X2:v
+		errors: 0, warnings: 0
+	module worklib.AO22X4:v
+		errors: 0, warnings: 0
+	module worklib.AO22XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI211XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI21XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI221XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI222XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI22XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB1XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI2BB2XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI31X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI31XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI32X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI32XL:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI33X4:v
+		errors: 0, warnings: 0
+	module worklib.AOI33XL:v
+		errors: 0, warnings: 0
+	module worklib.BMXIX2:v
+		errors: 0, warnings: 0
+	module worklib.BMXIX4:v
+		errors: 0, warnings: 0
+	module worklib.BUFX12:v
+		errors: 0, warnings: 0
+	module worklib.BUFX16:v
+		errors: 0, warnings: 0
+	module worklib.BUFX2:v
+		errors: 0, warnings: 0
+	module worklib.BUFX20:v
+		errors: 0, warnings: 0
+	module worklib.BUFX3:v
+		errors: 0, warnings: 0
+	module worklib.BUFX4:v
+		errors: 0, warnings: 0
+	module worklib.BUFX6:v
+		errors: 0, warnings: 0
+	module worklib.BUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X12:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X3:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X4:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X6:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X8:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX12:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX16:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX20:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX3:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX6:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX1:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX12:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX16:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX20:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX3:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX6:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X12:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X3:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X4:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X6:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X8:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X8:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFNSRXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFQXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFRHQX8:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFRXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSHQX8:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRHQX8:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFTRXL:v
+		errors: 0, warnings: 0
+	module worklib.DFFX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFX2:v
+		errors: 0, warnings: 0
+	module worklib.DFFX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFXL:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY3X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY3X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X4:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.EDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX1:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX2:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRX4:v
+		errors: 0, warnings: 0
+	module worklib.EDFFTRXL:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX1:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX2:v
+		errors: 0, warnings: 0
+	module worklib.EDFFX4:v
+		errors: 0, warnings: 0
+	module worklib.EDFFXL:v
+		errors: 0, warnings: 0
+	module worklib.HOLDX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX12:v
+		errors: 0, warnings: 0
+	module worklib.INVX16:v
+		errors: 0, warnings: 0
+	module worklib.INVX2:v
+		errors: 0, warnings: 0
+	module worklib.INVX20:v
+		errors: 0, warnings: 0
+	module worklib.INVX3:v
+		errors: 0, warnings: 0
+	module worklib.INVX4:v
+		errors: 0, warnings: 0
+	module worklib.INVX6:v
+		errors: 0, warnings: 0
+	module worklib.INVX8:v
+		errors: 0, warnings: 0
+	module worklib.INVXL:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.MDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.MX2X1:v
+		errors: 0, warnings: 0
+	module worklib.MX2X2:v
+		errors: 0, warnings: 0
+	module worklib.MX2X4:v
+		errors: 0, warnings: 0
+	module worklib.MX2X6:v
+		errors: 0, warnings: 0
+	module worklib.MX2X8:v
+		errors: 0, warnings: 0
+	module worklib.MX2XL:v
+		errors: 0, warnings: 0
+	module worklib.MX3X1:v
+		errors: 0, warnings: 0
+	module worklib.MX3X2:v
+		errors: 0, warnings: 0
+	module worklib.MX3X4:v
+		errors: 0, warnings: 0
+	module worklib.MX3XL:v
+		errors: 0, warnings: 0
+	module worklib.MX4X1:v
+		errors: 0, warnings: 0
+	module worklib.MX4X2:v
+		errors: 0, warnings: 0
+	module worklib.MX4X4:v
+		errors: 0, warnings: 0
+	module worklib.MX4XL:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X1:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X2:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X4:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X6:v
+		errors: 0, warnings: 0
+	module worklib.MXI2X8:v
+		errors: 0, warnings: 0
+	module worklib.MXI2XL:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X1:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X2:v
+		errors: 0, warnings: 0
+	module worklib.MXI3X4:v
+		errors: 0, warnings: 0
+	module worklib.MXI3XL:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X1:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X2:v
+		errors: 0, warnings: 0
+	module worklib.MXI4X4:v
+		errors: 0, warnings: 0
+	module worklib.MXI4XL:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX1:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX2:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BX4:v
+		errors: 0, warnings: 0
+	module worklib.NAND2BXL:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X6:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X8:v
+		errors: 0, warnings: 0
+	module worklib.NAND2XL:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX1:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX2:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BX4:v
+		errors: 0, warnings: 0
+	module worklib.NAND3BXL:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X6:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X8:v
+		errors: 0, warnings: 0
+	module worklib.NAND3XL:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX1:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX2:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBX4:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BBXL:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX1:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX2:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BX4:v
+		errors: 0, warnings: 0
+	module worklib.NAND4BXL:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X6:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X8:v
+		errors: 0, warnings: 0
+	module worklib.NAND4XL:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX1:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX2:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BX4:v
+		errors: 0, warnings: 0
+	module worklib.NOR2BXL:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X6:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X8:v
+		errors: 0, warnings: 0
+	module worklib.NOR2XL:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX1:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX2:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BX4:v
+		errors: 0, warnings: 0
+	module worklib.NOR3BXL:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X6:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X8:v
+		errors: 0, warnings: 0
+	module worklib.NOR3XL:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX1:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX2:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBX4:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BBXL:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX1:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX2:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BX4:v
+		errors: 0, warnings: 0
+	module worklib.NOR4BXL:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X6:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X8:v
+		errors: 0, warnings: 0
+	module worklib.NOR4XL:v
+		errors: 0, warnings: 0
+	module worklib.OA21X1:v
+		errors: 0, warnings: 0
+	module worklib.OA21X2:v
+		errors: 0, warnings: 0
+	module worklib.OA21X4:v
+		errors: 0, warnings: 0
+	module worklib.OA21XL:v
+		errors: 0, warnings: 0
+	module worklib.OA22X1:v
+		errors: 0, warnings: 0
+	module worklib.OA22X2:v
+		errors: 0, warnings: 0
+	module worklib.OA22X4:v
+		errors: 0, warnings: 0
+	module worklib.OA22XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI211XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI21XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI221XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI222XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI22XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB1XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI2BB2XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI31X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI31XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI32X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI32XL:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI33X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI33XL:v
+		errors: 0, warnings: 0
+	module worklib.OR2X1:v
+		errors: 0, warnings: 0
+	module worklib.OR2X2:v
+		errors: 0, warnings: 0
+	module worklib.OR2X4:v
+		errors: 0, warnings: 0
+	module worklib.OR2X6:v
+		errors: 0, warnings: 0
+	module worklib.OR2X8:v
+		errors: 0, warnings: 0
+	module worklib.OR2XL:v
+		errors: 0, warnings: 0
+	module worklib.OR3X1:v
+		errors: 0, warnings: 0
+	module worklib.OR3X2:v
+		errors: 0, warnings: 0
+	module worklib.OR3X4:v
+		errors: 0, warnings: 0
+	module worklib.OR3X6:v
+		errors: 0, warnings: 0
+	module worklib.OR3X8:v
+		errors: 0, warnings: 0
+	module worklib.OR3XL:v
+		errors: 0, warnings: 0
+	module worklib.OR4X1:v
+		errors: 0, warnings: 0
+	module worklib.OR4X2:v
+		errors: 0, warnings: 0
+	module worklib.OR4X4:v
+		errors: 0, warnings: 0
+	module worklib.OR4X6:v
+		errors: 0, warnings: 0
+	module worklib.OR4X8:v
+		errors: 0, warnings: 0
+	module worklib.OR4XL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFNSRXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFQXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFTRXL:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFXL:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX1:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX2:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRX4:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFTRXL:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX1:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX2:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFX4:v
+		errors: 0, warnings: 0
+	module worklib.SEDFFXL:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX1:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX2:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX4:v
+		errors: 0, warnings: 0
+	module worklib.SMDFFHQX8:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX1:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX12:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX16:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX2:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX20:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX3:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX6:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.TBUFXL:v
+		errors: 0, warnings: 0
+	module worklib.TIEHI:v
+		errors: 0, warnings: 0
+	module worklib.TIELO:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX12:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX16:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX20:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX3:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX6:v
+		errors: 0, warnings: 0
+	module worklib.TLATNCAX8:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATNSRXL:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX12:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX16:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX20:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX3:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX6:v
+		errors: 0, warnings: 0
+	module worklib.TLATNTSCAX8:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATNX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATNXL:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRXL:v
+		errors: 0, warnings: 0
+	module worklib.TLATX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATX2:v
+		errors: 0, warnings: 0
+	module worklib.TLATX4:v
+		errors: 0, warnings: 0
+	module worklib.TLATXL:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2XL:v
+		errors: 0, warnings: 0
+	module worklib.XNOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR3XL:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.XOR2XL:v
+		errors: 0, warnings: 0
+	module worklib.XOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.XOR3XL:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_1:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_1:v
+		errors: 0, warnings: 0
+file: ../sintese/resultados/slow_p1_t0_clk20p0_h4_s100000/a121_spi_master_mapped.v
+	module worklib.a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000:v
+		errors: 0, warnings: 0
+file: a121_gate_level_tb.sv
+	module worklib.a121_gate_level_tb:sv
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		a121_gate_level_tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.DFFQXL:v <0x4b5f54e5>
+			streams:   0, words:     0
+		worklib.DFFQXL:v <0x66a26891>
+			streams:   0, words:     0
+		worklib.DFFQXL:v <0x5f81e69d>
+			streams:   0, words:     0
+		worklib.a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000:v <0x728e449e>
+			streams:   1, words:   231
+		worklib.a121_gate_level_tb:sv <0x4d7aaa18>
+			streams:  33, words: 30559
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                   Instances  Unique
+		Modules:                 355      29
+		UDPs:                    162       2
+		Primitives:              745       4
+		Timing outputs:          353      32
+		Registers:               117      39
+		Scalar wires:            444       -
+		Expanded wires:           16       1
+		Always blocks:             3       3
+		Initial blocks:           18      18
+		Pseudo assignments:       10       -
+		Timing checks:           486       -
+		Delayed tcheck signals:  162      82
+		Simulation timescale:    1ps
+	Writing initial simulation snapshot: worklib.a121_gate_level_tb:sv
+Loading snapshot worklib.a121_gate_level_tb:sv .................... Done
+xcelium> source /usr/cadence/XCELIUM2303/tools/xcelium/files/xmsimrc
+xcelium> run
+GLS_FUNCTIONAL: netlist sem anotacao de SDF
+[BIT] t=2000430.000 ns word=1 bit[15] MOSI=0 MISO=0
+[BIT] t=2000590.000 ns word=1 bit[14] MOSI=0 MISO=0
+[BIT] t=2000750.000 ns word=1 bit[13] MOSI=1 MISO=0
+[BIT] t=2000910.000 ns word=1 bit[12] MOSI=1 MISO=0
+[BIT] t=2001070.000 ns word=1 bit[11] MOSI=0 MISO=0
+[BIT] t=2001230.000 ns word=1 bit[10] MOSI=0 MISO=0
+[BIT] t=2001390.000 ns word=1 bit[9] MOSI=0 MISO=0
+[BIT] t=2001550.000 ns word=1 bit[8] MOSI=0 MISO=0
+[BIT] t=2001710.000 ns word=1 bit[7] MOSI=0 MISO=0
+[BIT] t=2001870.000 ns word=1 bit[6] MOSI=0 MISO=0
+[BIT] t=2002030.000 ns word=1 bit[5] MOSI=0 MISO=0
+[BIT] t=2002190.000 ns word=1 bit[4] MOSI=0 MISO=0
+[BIT] t=2002350.000 ns word=1 bit[3] MOSI=0 MISO=0
+[BIT] t=2002510.000 ns word=1 bit[2] MOSI=0 MISO=0
+[BIT] t=2002670.000 ns word=1 bit[1] MOSI=0 MISO=0
+[BIT] t=2002830.000 ns word=1 bit[0] MOSI=0 MISO=0
+[WORD] t=2003082.000 ns word=1 TX=3000 RX=0000 last=0 OK
+[BIT] t=2003210.000 ns word=2 bit[15] MOSI=0 MISO=0
+[BIT] t=2003370.000 ns word=2 bit[14] MOSI=0 MISO=0
+[BIT] t=2003530.000 ns word=2 bit[13] MOSI=0 MISO=0
+[BIT] t=2003690.000 ns word=2 bit[12] MOSI=0 MISO=0
+[BIT] t=2003850.000 ns word=2 bit[11] MOSI=0 MISO=0
+[BIT] t=2004010.000 ns word=2 bit[10] MOSI=0 MISO=0
+[BIT] t=2004170.000 ns word=2 bit[9] MOSI=0 MISO=0
+[BIT] t=2004330.000 ns word=2 bit[8] MOSI=0 MISO=0
+[BIT] t=2004490.000 ns word=2 bit[7] MOSI=0 MISO=0
+[BIT] t=2004650.000 ns word=2 bit[6] MOSI=0 MISO=0
+[BIT] t=2004810.000 ns word=2 bit[5] MOSI=0 MISO=0
+[BIT] t=2004970.000 ns word=2 bit[4] MOSI=0 MISO=0
+[BIT] t=2005130.000 ns word=2 bit[3] MOSI=0 MISO=0
+[BIT] t=2005290.000 ns word=2 bit[2] MOSI=0 MISO=0
+[BIT] t=2005450.000 ns word=2 bit[1] MOSI=0 MISO=0
+[BIT] t=2005610.000 ns word=2 bit[0] MOSI=0 MISO=0
+[WORD] t=2005902.000 ns word=2 TX=0000 RX=0000 last=0 OK
+[BIT] t=2006030.000 ns word=3 bit[15] MOSI=0 MISO=0
+[BIT] t=2006190.000 ns word=3 bit[14] MOSI=0 MISO=0
+[BIT] t=2006350.000 ns word=3 bit[13] MOSI=0 MISO=0
+[BIT] t=2006510.000 ns word=3 bit[12] MOSI=0 MISO=1
+[BIT] t=2006670.000 ns word=3 bit[11] MOSI=0 MISO=0
+[BIT] t=2006830.000 ns word=3 bit[10] MOSI=0 MISO=0
+[BIT] t=2006990.000 ns word=3 bit[9] MOSI=0 MISO=1
+[BIT] t=2007150.000 ns word=3 bit[8] MOSI=0 MISO=0
+[BIT] t=2007310.000 ns word=3 bit[7] MOSI=0 MISO=0
+[BIT] t=2007470.000 ns word=3 bit[6] MOSI=0 MISO=0
+[BIT] t=2007630.000 ns word=3 bit[5] MOSI=0 MISO=0
+[BIT] t=2007790.000 ns word=3 bit[4] MOSI=0 MISO=1
+[BIT] t=2007950.000 ns word=3 bit[3] MOSI=0 MISO=0
+[BIT] t=2008110.000 ns word=3 bit[2] MOSI=0 MISO=0
+[BIT] t=2008270.000 ns word=3 bit[1] MOSI=0 MISO=0
+[BIT] t=2008430.000 ns word=3 bit[0] MOSI=0 MISO=0
+[WORD] t=2008662.000 ns word=3 TX=0000 RX=1210 last=1 OK
+[BIT] t=2008790.000 ns word=4 bit[15] MOSI=0 MISO=1
+[BIT] t=2008950.000 ns word=4 bit[14] MOSI=0 MISO=1
+[BIT] t=2009110.000 ns word=4 bit[13] MOSI=0 MISO=1
+[BIT] t=2009270.000 ns word=4 bit[12] MOSI=0 MISO=1
+[BIT] t=2009430.000 ns word=4 bit[11] MOSI=0 MISO=1
+[BIT] t=2009590.000 ns word=4 bit[10] MOSI=0 MISO=1
+[BIT] t=2009750.000 ns word=4 bit[9] MOSI=0 MISO=1
+[BIT] t=2009910.000 ns word=4 bit[8] MOSI=0 MISO=1
+[BIT] t=2010070.000 ns word=4 bit[7] MOSI=0 MISO=1
+[BIT] t=2010230.000 ns word=4 bit[6] MOSI=0 MISO=1
+[BIT] t=2010390.000 ns word=4 bit[5] MOSI=0 MISO=1
+[BIT] t=2010550.000 ns word=4 bit[4] MOSI=0 MISO=1
+[BIT] t=2010710.000 ns word=4 bit[3] MOSI=0 MISO=1
+[BIT] t=2010870.000 ns word=4 bit[2] MOSI=0 MISO=1
+[BIT] t=2011030.000 ns word=4 bit[1] MOSI=0 MISO=1
+[BIT] t=2011190.000 ns word=4 bit[0] MOSI=0 MISO=1
+[WORD] t=2011382.000 ns word=4 TX=0000 RX=ffff last=1 OK
+[BIT] t=2011510.000 ns word=5 bit[15] MOSI=1 MISO=1
+[BIT] t=2011670.000 ns word=5 bit[14] MOSI=1 MISO=0
+[BIT] t=2011830.000 ns word=5 bit[13] MOSI=1 MISO=1
+[BIT] t=2011990.000 ns word=5 bit[12] MOSI=1 MISO=0
+[BIT] t=2012150.000 ns word=5 bit[11] MOSI=1 MISO=1
+[BIT] t=2012310.000 ns word=5 bit[10] MOSI=1 MISO=0
+[BIT] t=2012470.000 ns word=5 bit[9] MOSI=1 MISO=1
+[BIT] t=2012630.000 ns word=5 bit[8] MOSI=1 MISO=0
+[BIT] t=2012790.000 ns word=5 bit[7] MOSI=1 MISO=1
+[BIT] t=2012950.000 ns word=5 bit[6] MOSI=1 MISO=0
+[BIT] t=2013110.000 ns word=5 bit[5] MOSI=1 MISO=1
+[BIT] t=2013270.000 ns word=5 bit[4] MOSI=1 MISO=0
+[BIT] t=2013430.000 ns word=5 bit[3] MOSI=1 MISO=1
+[BIT] t=2013590.000 ns word=5 bit[2] MOSI=1 MISO=0
+[BIT] t=2013750.000 ns word=5 bit[1] MOSI=1 MISO=1
+[BIT] t=2013910.000 ns word=5 bit[0] MOSI=1 MISO=0
+[WORD] t=2014122.000 ns word=5 TX=ffff RX=aaaa last=1 OK
+[BIT] t=2014250.000 ns word=6 bit[15] MOSI=1 MISO=0
+[BIT] t=2014410.000 ns word=6 bit[14] MOSI=0 MISO=1
+[BIT] t=2014570.000 ns word=6 bit[13] MOSI=1 MISO=0
+[BIT] t=2014730.000 ns word=6 bit[12] MOSI=0 MISO=1
+[BIT] t=2014890.000 ns word=6 bit[11] MOSI=1 MISO=0
+[BIT] t=2015050.000 ns word=6 bit[10] MOSI=0 MISO=1
+[BIT] t=2015210.000 ns word=6 bit[9] MOSI=1 MISO=0
+[BIT] t=2015370.000 ns word=6 bit[8] MOSI=0 MISO=1
+[BIT] t=2015530.000 ns word=6 bit[7] MOSI=1 MISO=0
+[BIT] t=2015690.000 ns word=6 bit[6] MOSI=0 MISO=1
+[BIT] t=2015850.000 ns word=6 bit[5] MOSI=1 MISO=0
+[BIT] t=2016010.000 ns word=6 bit[4] MOSI=0 MISO=1
+[BIT] t=2016170.000 ns word=6 bit[3] MOSI=1 MISO=0
+[BIT] t=2016330.000 ns word=6 bit[2] MOSI=0 MISO=1
+[BIT] t=2016490.000 ns word=6 bit[1] MOSI=1 MISO=0
+[BIT] t=2016650.000 ns word=6 bit[0] MOSI=0 MISO=1
+[WORD] t=2016882.000 ns word=6 TX=aaaa RX=5555 last=1 OK
+[BIT] t=2017010.000 ns word=7 bit[15] MOSI=0 MISO=1
+[BIT] t=2017170.000 ns word=7 bit[14] MOSI=1 MISO=0
+[BIT] t=2017330.000 ns word=7 bit[13] MOSI=0 MISO=0
+[BIT] t=2017490.000 ns word=7 bit[12] MOSI=1 MISO=0
+[BIT] t=2017650.000 ns word=7 bit[11] MOSI=0 MISO=0
+[BIT] t=2017810.000 ns word=7 bit[10] MOSI=1 MISO=0
+[BIT] t=2017970.000 ns word=7 bit[9] MOSI=0 MISO=0
+[BIT] t=2018130.000 ns word=7 bit[8] MOSI=1 MISO=0
+[BIT] t=2018290.000 ns word=7 bit[7] MOSI=0 MISO=0
+[BIT] t=2018450.000 ns word=7 bit[6] MOSI=1 MISO=0
+[BIT] t=2018610.000 ns word=7 bit[5] MOSI=0 MISO=0
+[BIT] t=2018770.000 ns word=7 bit[4] MOSI=1 MISO=0
+[BIT] t=2018930.000 ns word=7 bit[3] MOSI=0 MISO=0
+[BIT] t=2019090.000 ns word=7 bit[2] MOSI=1 MISO=0
+[BIT] t=2019250.000 ns word=7 bit[1] MOSI=0 MISO=0
+[BIT] t=2019410.000 ns word=7 bit[0] MOSI=1 MISO=1
+[WORD] t=2019662.000 ns word=7 TX=5555 RX=8001 last=1 OK
+[BIT] t=2019790.000 ns word=8 bit[15] MOSI=1 MISO=0
+[BIT] t=2019950.000 ns word=8 bit[14] MOSI=0 MISO=0
+[BIT] t=2020110.000 ns word=8 bit[13] MOSI=0 MISO=0
+[BIT] t=2020270.000 ns word=8 bit[12] MOSI=0 MISO=1
+[BIT] t=2020430.000 ns word=8 bit[11] MOSI=0 MISO=0
+[BIT] t=2020590.000 ns word=8 bit[10] MOSI=0 MISO=0
+[BIT] t=2020750.000 ns word=8 bit[9] MOSI=0 MISO=1
+[BIT] t=2020910.000 ns word=8 bit[8] MOSI=0 MISO=0
+[BIT] t=2021070.000 ns word=8 bit[7] MOSI=0 MISO=0
+[BIT] t=2021230.000 ns word=8 bit[6] MOSI=0 MISO=0
+[BIT] t=2021390.000 ns word=8 bit[5] MOSI=0 MISO=1
+[BIT] t=2021550.000 ns word=8 bit[4] MOSI=0 MISO=1
+[BIT] t=2021710.000 ns word=8 bit[3] MOSI=0 MISO=0
+[BIT] t=2021870.000 ns word=8 bit[2] MOSI=0 MISO=1
+[BIT] t=2022030.000 ns word=8 bit[1] MOSI=0 MISO=0
+[BIT] t=2022190.000 ns word=8 bit[0] MOSI=1 MISO=0
+[WORD] t=2022462.000 ns word=8 TX=8001 RX=1234 last=1 OK
+[BIT] t=2022590.000 ns word=9 bit[15] MOSI=0 MISO=0
+[BIT] t=2022750.000 ns word=9 bit[14] MOSI=0 MISO=0
+[BIT] t=2022910.000 ns word=9 bit[13] MOSI=0 MISO=0
+[BIT] t=2023070.000 ns word=9 bit[12] MOSI=1 MISO=0
+[BIT] t=2023230.000 ns word=9 bit[11] MOSI=0 MISO=0
+[BIT] t=2023390.000 ns word=9 bit[10] MOSI=0 MISO=0
+[BIT] t=2023550.000 ns word=9 bit[9] MOSI=1 MISO=0
+[BIT] t=2023710.000 ns word=9 bit[8] MOSI=0 MISO=0
+[BIT] t=2023870.000 ns word=9 bit[7] MOSI=0 MISO=0
+[BIT] t=2024030.000 ns word=9 bit[6] MOSI=0 MISO=0
+[BIT] t=2024190.000 ns word=9 bit[5] MOSI=1 MISO=0
+[BIT] t=2024350.000 ns word=9 bit[4] MOSI=1 MISO=0
+[BIT] t=2024510.000 ns word=9 bit[3] MOSI=0 MISO=0
+[BIT] t=2024670.000 ns word=9 bit[2] MOSI=1 MISO=0
+[BIT] t=2024830.000 ns word=9 bit[1] MOSI=0 MISO=0
+[BIT] t=2024990.000 ns word=9 bit[0] MOSI=0 MISO=0
+[WORD] t=2025282.000 ns word=9 TX=1234 RX=0000 last=1 OK
+[BIT] t=2025410.000 ns word=10 bit[15] MOSI=0 MISO=1
+[BIT] t=2025570.000 ns word=10 bit[14] MOSI=1 MISO=0
+[BIT] t=2025730.000 ns word=10 bit[13] MOSI=0 MISO=0
+[BIT] t=2025890.000 ns word=10 bit[12] MOSI=1 MISO=1
+[BIT] t=2026050.000 ns word=10 bit[11] MOSI=1 MISO=0
+[BIT] t=2026210.000 ns word=10 bit[10] MOSI=0 MISO=0
+[BIT] t=2026370.000 ns word=10 bit[9] MOSI=1 MISO=1
+[BIT] t=2026530.000 ns word=10 bit[8] MOSI=0 MISO=0
+[BIT] t=2026690.000 ns word=10 bit[7] MOSI=1 MISO=1
+[BIT] t=2026850.000 ns word=10 bit[6] MOSI=1 MISO=1
+[BIT] t=2027010.000 ns word=10 bit[5] MOSI=0 MISO=0
+[BIT] t=2027170.000 ns word=10 bit[4] MOSI=0 MISO=0
+[BIT] t=2027330.000 ns word=10 bit[3] MOSI=1 MISO=0
+[BIT] t=2027490.000 ns word=10 bit[2] MOSI=0 MISO=0
+[BIT] t=2027650.000 ns word=10 bit[1] MOSI=0 MISO=0
+[BIT] t=2027810.000 ns word=10 bit[0] MOSI=0 MISO=0
+[WORD] t=2028002.000 ns word=10 TX=5ac8 RX=92c0 last=1 OK
+[BIT] t=2028130.000 ns word=11 bit[15] MOSI=0 MISO=0
+[BIT] t=2028290.000 ns word=11 bit[14] MOSI=0 MISO=0
+[BIT] t=2028450.000 ns word=11 bit[13] MOSI=1 MISO=1
+[BIT] t=2028610.000 ns word=11 bit[12] MOSI=1 MISO=1
+[BIT] t=2028770.000 ns word=11 bit[11] MOSI=1 MISO=0
+[BIT] t=2028930.000 ns word=11 bit[10] MOSI=1 MISO=0
+[BIT] t=2029090.000 ns word=11 bit[9] MOSI=1 MISO=0
+[BIT] t=2029250.000 ns word=11 bit[8] MOSI=1 MISO=1
+[BIT] t=2029410.000 ns word=11 bit[7] MOSI=1 MISO=1
+[BIT] t=2029570.000 ns word=11 bit[6] MOSI=0 MISO=1
+[BIT] t=2029730.000 ns word=11 bit[5] MOSI=0 MISO=1
+[BIT] t=2029890.000 ns word=11 bit[4] MOSI=0 MISO=0
+[BIT] t=2030050.000 ns word=11 bit[3] MOSI=0 MISO=0
+[BIT] t=2030210.000 ns word=11 bit[2] MOSI=1 MISO=1
+[BIT] t=2030370.000 ns word=11 bit[1] MOSI=1 MISO=1
+[BIT] t=2030530.000 ns word=11 bit[0] MOSI=1 MISO=1
+[WORD] t=2030742.000 ns word=11 TX=3f87 RX=31e7 last=1 OK
+[BIT] t=2030870.000 ns word=12 bit[15] MOSI=1 MISO=0
+[BIT] t=2031030.000 ns word=12 bit[14] MOSI=1 MISO=0
+[BIT] t=2031190.000 ns word=12 bit[13] MOSI=1 MISO=0
+[BIT] t=2031350.000 ns word=12 bit[12] MOSI=1 MISO=1
+[BIT] t=2031510.000 ns word=12 bit[11] MOSI=0 MISO=1
+[BIT] t=2031670.000 ns word=12 bit[10] MOSI=1 MISO=1
+[BIT] t=2031830.000 ns word=12 bit[9] MOSI=1 MISO=0
+[BIT] t=2031990.000 ns word=12 bit[8] MOSI=1 MISO=0
+[BIT] t=2032150.000 ns word=12 bit[7] MOSI=0 MISO=1
+[BIT] t=2032310.000 ns word=12 bit[6] MOSI=0 MISO=0
+[BIT] t=2032470.000 ns word=12 bit[5] MOSI=1 MISO=1
+[BIT] t=2032630.000 ns word=12 bit[4] MOSI=1 MISO=0
+[BIT] t=2032790.000 ns word=12 bit[3] MOSI=1 MISO=1
+[BIT] t=2032950.000 ns word=12 bit[2] MOSI=0 MISO=0
+[BIT] t=2033110.000 ns word=12 bit[1] MOSI=1 MISO=1
+[BIT] t=2033270.000 ns word=12 bit[0] MOSI=0 MISO=1
+[WORD] t=2033502.000 ns word=12 TX=f73a RX=1cab last=1 OK
+[BIT] t=2033630.000 ns word=13 bit[15] MOSI=1 MISO=0
+[BIT] t=2033790.000 ns word=13 bit[14] MOSI=0 MISO=1
+[BIT] t=2033950.000 ns word=13 bit[13] MOSI=0 MISO=0
+[BIT] t=2034110.000 ns word=13 bit[12] MOSI=1 MISO=1
+[BIT] t=2034270.000 ns word=13 bit[11] MOSI=1 MISO=1
+[BIT] t=2034430.000 ns word=13 bit[10] MOSI=1 MISO=0
+[BIT] t=2034590.000 ns word=13 bit[9] MOSI=0 MISO=1
+[BIT] t=2034750.000 ns word=13 bit[8] MOSI=1 MISO=0
+[BIT] t=2034910.000 ns word=13 bit[7] MOSI=0 MISO=0
+[BIT] t=2035070.000 ns word=13 bit[6] MOSI=1 MISO=1
+[BIT] t=2035230.000 ns word=13 bit[5] MOSI=0 MISO=0
+[BIT] t=2035390.000 ns word=13 bit[4] MOSI=1 MISO=1
+[BIT] t=2035550.000 ns word=13 bit[3] MOSI=0 MISO=0
+[BIT] t=2035710.000 ns word=13 bit[2] MOSI=0 MISO=1
+[BIT] t=2035870.000 ns word=13 bit[1] MOSI=0 MISO=0
+[BIT] t=2036030.000 ns word=13 bit[0] MOSI=1 MISO=1
+[WORD] t=2036282.000 ns word=13 TX=9d51 RX=5a55 last=1 OK
+[BIT] t=2036410.000 ns word=14 bit[15] MOSI=0 MISO=0
+[BIT] t=2036570.000 ns word=14 bit[14] MOSI=0 MISO=1
+[BIT] t=2036730.000 ns word=14 bit[13] MOSI=1 MISO=0
+[BIT] t=2036890.000 ns word=14 bit[12] MOSI=1 MISO=0
+[BIT] t=2037050.000 ns word=14 bit[11] MOSI=0 MISO=1
+[BIT] t=2037210.000 ns word=14 bit[10] MOSI=1 MISO=1
+[BIT] t=2037370.000 ns word=14 bit[9] MOSI=1 MISO=0
+[BIT] t=2037530.000 ns word=14 bit[8] MOSI=0 MISO=0
+[BIT] t=2037690.000 ns word=14 bit[7] MOSI=0 MISO=0
+[BIT] t=2037850.000 ns word=14 bit[6] MOSI=1 MISO=1
+[BIT] t=2038010.000 ns word=14 bit[5] MOSI=1 MISO=0
+[BIT] t=2038170.000 ns word=14 bit[4] MOSI=1 MISO=1
+[BIT] t=2038330.000 ns word=14 bit[3] MOSI=1 MISO=1
+[BIT] t=2038490.000 ns word=14 bit[2] MOSI=1 MISO=1
+[BIT] t=2038650.000 ns word=14 bit[1] MOSI=0 MISO=1
+[BIT] t=2038810.000 ns word=14 bit[0] MOSI=0 MISO=1
+[WORD] t=2039082.000 ns word=14 TX=367c RX=4c5f last=1 OK
+[BIT] t=2039210.000 ns word=15 bit[15] MOSI=0 MISO=0
+[BIT] t=2039370.000 ns word=15 bit[14] MOSI=0 MISO=1
+[BIT] t=2039530.000 ns word=15 bit[13] MOSI=0 MISO=0
+[BIT] t=2039690.000 ns word=15 bit[12] MOSI=1 MISO=1
+[BIT] t=2039850.000 ns word=15 bit[11] MOSI=1 MISO=1
+[BIT] t=2040010.000 ns word=15 bit[10] MOSI=1 MISO=1
+[BIT] t=2040170.000 ns word=15 bit[9] MOSI=1 MISO=1
+[BIT] t=2040330.000 ns word=15 bit[8] MOSI=1 MISO=1
+[BIT] t=2040490.000 ns word=15 bit[7] MOSI=1 MISO=0
+[BIT] t=2040650.000 ns word=15 bit[6] MOSI=0 MISO=0
+[BIT] t=2040810.000 ns word=15 bit[5] MOSI=1 MISO=0
+[BIT] t=2040970.000 ns word=15 bit[4] MOSI=0 MISO=1
+[BIT] t=2041130.000 ns word=15 bit[3] MOSI=1 MISO=0
+[BIT] t=2041290.000 ns word=15 bit[2] MOSI=0 MISO=1
+[BIT] t=2041450.000 ns word=15 bit[1] MOSI=1 MISO=1
+[BIT] t=2041610.000 ns word=15 bit[0] MOSI=1 MISO=0
+[WORD] t=2041902.000 ns word=15 TX=1fab RX=5f16 last=1 OK
+[BIT] t=2042030.000 ns word=16 bit[15] MOSI=1 MISO=1
+[BIT] t=2042190.000 ns word=16 bit[14] MOSI=0 MISO=1
+[BIT] t=2042350.000 ns word=16 bit[13] MOSI=1 MISO=1
+[BIT] t=2042510.000 ns word=16 bit[12] MOSI=1 MISO=1
+[BIT] t=2042670.000 ns word=16 bit[11] MOSI=0 MISO=1
+[BIT] t=2042830.000 ns word=16 bit[10] MOSI=0 MISO=0
+[BIT] t=2042990.000 ns word=16 bit[9] MOSI=0 MISO=0
+[BIT] t=2043150.000 ns word=16 bit[8] MOSI=1 MISO=0
+[BIT] t=2043310.000 ns word=16 bit[7] MOSI=0 MISO=1
+[BIT] t=2043470.000 ns word=16 bit[6] MOSI=0 MISO=1
+[BIT] t=2043630.000 ns word=16 bit[5] MOSI=0 MISO=0
+[BIT] t=2043790.000 ns word=16 bit[4] MOSI=0 MISO=1
+[BIT] t=2043950.000 ns word=16 bit[3] MOSI=1 MISO=1
+[BIT] t=2044110.000 ns word=16 bit[2] MOSI=1 MISO=1
+[BIT] t=2044270.000 ns word=16 bit[1] MOSI=1 MISO=1
+[BIT] t=2044430.000 ns word=16 bit[0] MOSI=0 MISO=1
+[WORD] t=2044622.000 ns word=16 TX=b10e RX=f8df last=1 OK
+[BIT] t=2044750.000 ns word=17 bit[15] MOSI=1 MISO=0
+[BIT] t=2044910.000 ns word=17 bit[14] MOSI=0 MISO=1
+[BIT] t=2045070.000 ns word=17 bit[13] MOSI=0 MISO=0
+[BIT] t=2045230.000 ns word=17 bit[12] MOSI=0 MISO=0
+[BIT] t=2045390.000 ns word=17 bit[11] MOSI=0 MISO=1
+[BIT] t=2045550.000 ns word=17 bit[10] MOSI=1 MISO=0
+[BIT] t=2045710.000 ns word=17 bit[9] MOSI=0 MISO=1
+[BIT] t=2045870.000 ns word=17 bit[8] MOSI=1 MISO=0
+[BIT] t=2046030.000 ns word=17 bit[7] MOSI=0 MISO=1
+[BIT] t=2046190.000 ns word=17 bit[6] MOSI=0 MISO=0
+[BIT] t=2046350.000 ns word=17 bit[5] MOSI=0 MISO=1
+[BIT] t=2046510.000 ns word=17 bit[4] MOSI=1 MISO=1
+[BIT] t=2046670.000 ns word=17 bit[3] MOSI=0 MISO=0
+[BIT] t=2046830.000 ns word=17 bit[2] MOSI=1 MISO=1
+[BIT] t=2046990.000 ns word=17 bit[1] MOSI=0 MISO=0
+[BIT] t=2047150.000 ns word=17 bit[0] MOSI=1 MISO=0
+[WORD] t=2047362.000 ns word=17 TX=8515 RX=4ab4 last=1 OK
+[BIT] t=2047490.000 ns word=18 bit[15] MOSI=0 MISO=1
+[BIT] t=2047650.000 ns word=18 bit[14] MOSI=0 MISO=1
+[BIT] t=2047810.000 ns word=18 bit[13] MOSI=0 MISO=1
+[BIT] t=2047970.000 ns word=18 bit[12] MOSI=1 MISO=1
+[BIT] t=2048130.000 ns word=18 bit[11] MOSI=0 MISO=0
+[BIT] t=2048290.000 ns word=18 bit[10] MOSI=0 MISO=0
+[BIT] t=2048450.000 ns word=18 bit[9] MOSI=1 MISO=1
+[BIT] t=2048610.000 ns word=18 bit[8] MOSI=1 MISO=1
+[BIT] t=2048770.000 ns word=18 bit[7] MOSI=0 MISO=1
+[BIT] t=2048930.000 ns word=18 bit[6] MOSI=1 MISO=0
+[BIT] t=2049090.000 ns word=18 bit[5] MOSI=1 MISO=1
+[BIT] t=2049250.000 ns word=18 bit[4] MOSI=1 MISO=0
+[BIT] t=2049410.000 ns word=18 bit[3] MOSI=0 MISO=1
+[BIT] t=2049570.000 ns word=18 bit[2] MOSI=0 MISO=1
+[BIT] t=2049730.000 ns word=18 bit[1] MOSI=0 MISO=0
+[BIT] t=2049890.000 ns word=18 bit[0] MOSI=0 MISO=1
+[WORD] t=2050122.000 ns word=18 TX=1370 RX=f3ad last=1 OK
+[BIT] t=2050250.000 ns word=19 bit[15] MOSI=1 MISO=0
+[BIT] t=2050410.000 ns word=19 bit[14] MOSI=0 MISO=1
+[BIT] t=2050570.000 ns word=19 bit[13] MOSI=0 MISO=1
+[BIT] t=2050730.000 ns word=19 bit[12] MOSI=1 MISO=1
+[BIT] t=2050890.000 ns word=19 bit[11] MOSI=0 MISO=0
+[BIT] t=2051050.000 ns word=19 bit[10] MOSI=0 MISO=1
+[BIT] t=2051210.000 ns word=19 bit[9] MOSI=0 MISO=1
+[BIT] t=2051370.000 ns word=19 bit[8] MOSI=0 MISO=1
+[BIT] t=2051530.000 ns word=19 bit[7] MOSI=0 MISO=1
+[BIT] t=2051690.000 ns word=19 bit[6] MOSI=0 MISO=1
+[BIT] t=2051850.000 ns word=19 bit[5] MOSI=0 MISO=1
+[BIT] t=2052010.000 ns word=19 bit[4] MOSI=0 MISO=0
+[BIT] t=2052170.000 ns word=19 bit[3] MOSI=1 MISO=0
+[BIT] t=2052330.000 ns word=19 bit[2] MOSI=1 MISO=1
+[BIT] t=2052490.000 ns word=19 bit[1] MOSI=1 MISO=1
+[BIT] t=2052650.000 ns word=19 bit[0] MOSI=1 MISO=1
+[WORD] t=2052902.000 ns word=19 TX=900f RX=77e7 last=1 OK
+[BIT] t=2053030.000 ns word=20 bit[15] MOSI=0 MISO=1
+[BIT] t=2053190.000 ns word=20 bit[14] MOSI=0 MISO=0
+[BIT] t=2053350.000 ns word=20 bit[13] MOSI=1 MISO=1
+[BIT] t=2053510.000 ns word=20 bit[12] MOSI=1 MISO=0
+[BIT] t=2053670.000 ns word=20 bit[11] MOSI=1 MISO=1
+[BIT] t=2053830.000 ns word=20 bit[10] MOSI=1 MISO=0
+[BIT] t=2053990.000 ns word=20 bit[9] MOSI=1 MISO=0
+[BIT] t=2054150.000 ns word=20 bit[8] MOSI=0 MISO=0
+[BIT] t=2054310.000 ns word=20 bit[7] MOSI=0 MISO=0
+[BIT] t=2054470.000 ns word=20 bit[6] MOSI=0 MISO=0
+[BIT] t=2054630.000 ns word=20 bit[5] MOSI=1 MISO=0
+[BIT] t=2054790.000 ns word=20 bit[4] MOSI=0 MISO=0
+[BIT] t=2054950.000 ns word=20 bit[3] MOSI=0 MISO=1
+[BIT] t=2055110.000 ns word=20 bit[2] MOSI=0 MISO=1
+[BIT] t=2055270.000 ns word=20 bit[1] MOSI=1 MISO=1
+[BIT] t=2055430.000 ns word=20 bit[0] MOSI=0 MISO=0
+[WORD] t=2055702.000 ns word=20 TX=3e22 RX=a80e last=1 OK
+[BIT] t=2055830.000 ns word=21 bit[15] MOSI=1 MISO=1
+[BIT] t=2055990.000 ns word=21 bit[14] MOSI=0 MISO=0
+[BIT] t=2056150.000 ns word=21 bit[13] MOSI=1 MISO=0
+[BIT] t=2056310.000 ns word=21 bit[12] MOSI=0 MISO=0
+[BIT] t=2056470.000 ns word=21 bit[11] MOSI=0 MISO=0
+[BIT] t=2056630.000 ns word=21 bit[10] MOSI=1 MISO=0
+[BIT] t=2056790.000 ns word=21 bit[9] MOSI=1 MISO=1
+[BIT] t=2056950.000 ns word=21 bit[8] MOSI=1 MISO=1
+[BIT] t=2057110.000 ns word=21 bit[7] MOSI=0 MISO=0
+[BIT] t=2057270.000 ns word=21 bit[6] MOSI=0 MISO=0
+[BIT] t=2057430.000 ns word=21 bit[5] MOSI=0 MISO=1
+[BIT] t=2057590.000 ns word=21 bit[4] MOSI=1 MISO=1
+[BIT] t=2057750.000 ns word=21 bit[3] MOSI=1 MISO=1
+[BIT] t=2057910.000 ns word=21 bit[2] MOSI=0 MISO=0
+[BIT] t=2058070.000 ns word=21 bit[1] MOSI=0 MISO=1
+[BIT] t=2058230.000 ns word=21 bit[0] MOSI=1 MISO=1
+[WORD] t=2058522.000 ns word=21 TX=a719 RX=833b last=1 OK
+[BIT] t=2058650.000 ns word=22 bit[15] MOSI=0 MISO=1
+[BIT] t=2058810.000 ns word=22 bit[14] MOSI=1 MISO=1
+[BIT] t=2058970.000 ns word=22 bit[13] MOSI=1 MISO=1
+[BIT] t=2059130.000 ns word=22 bit[12] MOSI=0 MISO=1
+[BIT] t=2059290.000 ns word=22 bit[11] MOSI=0 MISO=1
+[BIT] t=2059450.000 ns word=22 bit[10] MOSI=1 MISO=1
+[BIT] t=2059610.000 ns word=22 bit[9] MOSI=0 MISO=0
+[BIT] t=2059770.000 ns word=22 bit[8] MOSI=1 MISO=0
+[BIT] t=2059930.000 ns word=22 bit[7] MOSI=1 MISO=0
+[BIT] t=2060090.000 ns word=22 bit[6] MOSI=0 MISO=1
+[BIT] t=2060250.000 ns word=22 bit[5] MOSI=1 MISO=1
+[BIT] t=2060410.000 ns word=22 bit[4] MOSI=0 MISO=1
+[BIT] t=2060570.000 ns word=22 bit[3] MOSI=0 MISO=1
+[BIT] t=2060730.000 ns word=22 bit[2] MOSI=1 MISO=0
+[BIT] t=2060890.000 ns word=22 bit[1] MOSI=0 MISO=1
+[BIT] t=2061050.000 ns word=22 bit[0] MOSI=0 MISO=1
+[WORD] t=2061242.000 ns word=22 TX=65a4 RX=fc7b last=1 OK
+[BIT] t=2061370.000 ns word=23 bit[15] MOSI=0 MISO=0
+[BIT] t=2061530.000 ns word=23 bit[14] MOSI=1 MISO=0
+[BIT] t=2061690.000 ns word=23 bit[13] MOSI=1 MISO=1
+[BIT] t=2061850.000 ns word=23 bit[12] MOSI=1 MISO=0
+[BIT] t=2062010.000 ns word=23 bit[11] MOSI=0 MISO=0
+[BIT] t=2062170.000 ns word=23 bit[10] MOSI=1 MISO=1
+[BIT] t=2062330.000 ns word=23 bit[9] MOSI=0 MISO=1
+[BIT] t=2062490.000 ns word=23 bit[8] MOSI=0 MISO=0
+[BIT] t=2062650.000 ns word=23 bit[7] MOSI=1 MISO=0
+[BIT] t=2062810.000 ns word=23 bit[6] MOSI=0 MISO=0
+[BIT] t=2062970.000 ns word=23 bit[5] MOSI=1 MISO=1
+[BIT] t=2063130.000 ns word=23 bit[4] MOSI=1 MISO=1
+[BIT] t=2063290.000 ns word=23 bit[3] MOSI=0 MISO=0
+[BIT] t=2063450.000 ns word=23 bit[2] MOSI=0 MISO=1
+[BIT] t=2063610.000 ns word=23 bit[1] MOSI=1 MISO=1
+[BIT] t=2063770.000 ns word=23 bit[0] MOSI=1 MISO=0
+[WORD] t=2063982.000 ns word=23 TX=74b3 RX=2636 last=1 OK
+[BIT] t=2064110.000 ns word=24 bit[15] MOSI=0 MISO=0
+[BIT] t=2064270.000 ns word=24 bit[14] MOSI=0 MISO=1
+[BIT] t=2064430.000 ns word=24 bit[13] MOSI=1 MISO=0
+[BIT] t=2064590.000 ns word=24 bit[12] MOSI=1 MISO=0
+[BIT] t=2064750.000 ns word=24 bit[11] MOSI=0 MISO=0
+[BIT] t=2064910.000 ns word=24 bit[10] MOSI=0 MISO=1
+[BIT] t=2065070.000 ns word=24 bit[9] MOSI=1 MISO=0
+[BIT] t=2065230.000 ns word=24 bit[8] MOSI=0 MISO=1
+[BIT] t=2065390.000 ns word=24 bit[7] MOSI=0 MISO=0
+[BIT] t=2065550.000 ns word=24 bit[6] MOSI=1 MISO=0
+[BIT] t=2065710.000 ns word=24 bit[5] MOSI=1 MISO=1
+[BIT] t=2065870.000 ns word=24 bit[4] MOSI=1 MISO=0
+[BIT] t=2066030.000 ns word=24 bit[3] MOSI=0 MISO=1
+[BIT] t=2066190.000 ns word=24 bit[2] MOSI=1 MISO=1
+[BIT] t=2066350.000 ns word=24 bit[1] MOSI=1 MISO=0
+[BIT] t=2066510.000 ns word=24 bit[0] MOSI=0 MISO=1
+[WORD] t=2066742.000 ns word=24 TX=3276 RX=452d last=1 OK
+[BIT] t=2066870.000 ns word=25 bit[15] MOSI=1 MISO=1
+[BIT] t=2067030.000 ns word=25 bit[14] MOSI=0 MISO=0
+[BIT] t=2067190.000 ns word=25 bit[13] MOSI=0 MISO=1
+[BIT] t=2067350.000 ns word=25 bit[12] MOSI=0 MISO=0
+[BIT] t=2067510.000 ns word=25 bit[11] MOSI=0 MISO=1
+[BIT] t=2067670.000 ns word=25 bit[10] MOSI=1 MISO=1
+[BIT] t=2067830.000 ns word=25 bit[9] MOSI=1 MISO=1
+[BIT] t=2067990.000 ns word=25 bit[8] MOSI=1 MISO=1
+[BIT] t=2068150.000 ns word=25 bit[7] MOSI=0 MISO=0
+[BIT] t=2068310.000 ns word=25 bit[6] MOSI=1 MISO=1
+[BIT] t=2068470.000 ns word=25 bit[5] MOSI=0 MISO=0
+[BIT] t=2068630.000 ns word=25 bit[4] MOSI=1 MISO=1
+[BIT] t=2068790.000 ns word=25 bit[3] MOSI=1 MISO=1
+[BIT] t=2068950.000 ns word=25 bit[2] MOSI=1 MISO=0
+[BIT] t=2069110.000 ns word=25 bit[1] MOSI=0 MISO=1
+[BIT] t=2069270.000 ns word=25 bit[0] MOSI=1 MISO=1
+[WORD] t=2069522.000 ns word=25 TX=875d RX=af5b last=1 OK
+[BIT] t=2069650.000 ns word=26 bit[15] MOSI=1 MISO=1
+[BIT] t=2069810.000 ns word=26 bit[14] MOSI=1 MISO=0
+[BIT] t=2069970.000 ns word=26 bit[13] MOSI=0 MISO=0
+[BIT] t=2070130.000 ns word=26 bit[12] MOSI=0 MISO=0
+[BIT] t=2070290.000 ns word=26 bit[11] MOSI=0 MISO=0
+[BIT] t=2070450.000 ns word=26 bit[10] MOSI=0 MISO=0
+[BIT] t=2070610.000 ns word=26 bit[9] MOSI=1 MISO=0
+[BIT] t=2070770.000 ns word=26 bit[8] MOSI=1 MISO=1
+[BIT] t=2070930.000 ns word=26 bit[7] MOSI=1 MISO=0
+[BIT] t=2071090.000 ns word=26 bit[6] MOSI=0 MISO=0
+[BIT] t=2071250.000 ns word=26 bit[5] MOSI=1 MISO=1
+[BIT] t=2071410.000 ns word=26 bit[4] MOSI=0 MISO=1
+[BIT] t=2071570.000 ns word=26 bit[3] MOSI=0 MISO=0
+[BIT] t=2071730.000 ns word=26 bit[2] MOSI=1 MISO=1
+[BIT] t=2071890.000 ns word=26 bit[1] MOSI=0 MISO=1
+[BIT] t=2072050.000 ns word=26 bit[0] MOSI=1 MISO=1
+[WORD] t=2072242.000 ns word=26 TX=c3a5 RX=8137 last=1 OK
+GLS_PASS: half=4 startup=100000 clk_ns=20.000 words=26
+Simulation complete via $finish(1) at time 2072242 NS + 0
+./a121_gate_level_tb.sv:152         $finish;
+xcelium> exit
+TOOL:	xrun(64)	23.03-s013: Exiting on Oct 26, 2026 at 13:39:32 -03  (total: 00:00:06)

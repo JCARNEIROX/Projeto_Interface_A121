@@ -1,0 +1,525 @@
+xrun(64): 23.03-s013: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.03-s013: Started on Oct 26, 2026 at 13:44:48 -03
+xrun
+	-64bit
+	-sv
+	-f slow_p1_t0.f
+		+incdir+config/slow_p1_t0
+		../sintese/resultados/slow_vdd1v0_basicCells.v
+		../sintese/resultados/slow_p1_t0_clk20p0_h4_s100000/a121_spi_master_mapped.v
+		a121_gate_level_tb.sv
+	-top a121_gate_level_tb
+	-access +rwc
+	+waves
+	+bits
+	-l slow_p1_t0_xrun.log
+
+   User defined plus("+") options:
+	+waves
+	+bits
+
+file: a121_gate_level_tb.sv
+	module worklib.a121_gate_level_tb:sv
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		a121_gate_level_tb
+	Reading SDF file from location "../sintese/resultados/slow_p1_t0_clk20p0_h4_s100000/a121_spi_master_mapped.sdf"
+	Writing compiled SDF file to "a121_spi_master_mapped.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     a121_spi_master_mapped.sdf.X
+		Log file:              sdf_annotation.log
+		Backannotation scope:  a121_gate_level_tb.dut
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+	Annotation completed successfully...
+	SDF statistics: 
+		 No. of Pathdelays = 785     	 No. of Disabled Pathdelays = 0        Annotated = 99.75% (783/785) 
+		 No. of Tchecks    = 324     	 No. of Disabled Tchecks    = 0        Annotated = 50.00% (162/324) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	           785	             0	               783	                 99.75
+		      $width	           162	             0	                 0	                  0.00
+		  $setuphold	           162	             0	               162	                100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.DFFQXL:v <0x628f75f6>
+			streams:   0, words:     0
+		worklib.DFFQXL:v <0x4f724982>
+			streams:   0, words:     0
+		worklib.DFFQXL:v <0x7651c78e>
+			streams:   0, words:     0
+		worklib.a121_gate_level_tb:sv <0x6973a33f>
+			streams:  33, words: 30864
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                   Instances  Unique
+		Modules:                 355      29
+		UDPs:                    162       2
+		Primitives:              745       4
+		Timing outputs:          353      10
+		Registers:               117      39
+		Scalar wires:            444       -
+		Expanded wires:           16       1
+		Always blocks:             3       3
+		Initial blocks:           18      18
+		Pseudo assignments:       10       -
+		Timing checks:           486      82
+		Interconnect:            862       -
+		Delayed tcheck signals:  162      82
+		Simulation timescale:    1ps
+	Writing initial simulation snapshot: worklib.a121_gate_level_tb:sv
+Loading snapshot worklib.a121_gate_level_tb:sv .................... Done
+xcelium> source /usr/cadence/XCELIUM2303/tools/xcelium/files/xmsimrc
+xcelium> run
+SDF_REQUEST: file=../sintese/resultados/slow_p1_t0_clk20p0_h4_s100000/a121_spi_master_mapped.sdf scope=a121_gate_level_tb.dut column=MAXIMUM
+[BIT] t=2000430.000 ns word=1 bit[15] MOSI=0 MISO=0
+[BIT] t=2000590.000 ns word=1 bit[14] MOSI=0 MISO=0
+[BIT] t=2000750.000 ns word=1 bit[13] MOSI=1 MISO=0
+[BIT] t=2000910.000 ns word=1 bit[12] MOSI=1 MISO=0
+[BIT] t=2001070.000 ns word=1 bit[11] MOSI=0 MISO=0
+[BIT] t=2001230.000 ns word=1 bit[10] MOSI=0 MISO=0
+[BIT] t=2001390.000 ns word=1 bit[9] MOSI=0 MISO=0
+[BIT] t=2001550.000 ns word=1 bit[8] MOSI=0 MISO=0
+[BIT] t=2001710.000 ns word=1 bit[7] MOSI=0 MISO=0
+[BIT] t=2001870.000 ns word=1 bit[6] MOSI=0 MISO=0
+[BIT] t=2002030.000 ns word=1 bit[5] MOSI=0 MISO=0
+[BIT] t=2002190.000 ns word=1 bit[4] MOSI=0 MISO=0
+[BIT] t=2002350.000 ns word=1 bit[3] MOSI=0 MISO=0
+[BIT] t=2002510.000 ns word=1 bit[2] MOSI=0 MISO=0
+[BIT] t=2002670.000 ns word=1 bit[1] MOSI=0 MISO=0
+[BIT] t=2002830.000 ns word=1 bit[0] MOSI=0 MISO=0
+[WORD] t=2003082.000 ns word=1 TX=3000 RX=0000 last=0 OK
+[BIT] t=2003210.000 ns word=2 bit[15] MOSI=0 MISO=0
+[BIT] t=2003370.000 ns word=2 bit[14] MOSI=0 MISO=0
+[BIT] t=2003530.000 ns word=2 bit[13] MOSI=0 MISO=0
+[BIT] t=2003690.000 ns word=2 bit[12] MOSI=0 MISO=0
+[BIT] t=2003850.000 ns word=2 bit[11] MOSI=0 MISO=0
+[BIT] t=2004010.000 ns word=2 bit[10] MOSI=0 MISO=0
+[BIT] t=2004170.000 ns word=2 bit[9] MOSI=0 MISO=0
+[BIT] t=2004330.000 ns word=2 bit[8] MOSI=0 MISO=0
+[BIT] t=2004490.000 ns word=2 bit[7] MOSI=0 MISO=0
+[BIT] t=2004650.000 ns word=2 bit[6] MOSI=0 MISO=0
+[BIT] t=2004810.000 ns word=2 bit[5] MOSI=0 MISO=0
+[BIT] t=2004970.000 ns word=2 bit[4] MOSI=0 MISO=0
+[BIT] t=2005130.000 ns word=2 bit[3] MOSI=0 MISO=0
+[BIT] t=2005290.000 ns word=2 bit[2] MOSI=0 MISO=0
+[BIT] t=2005450.000 ns word=2 bit[1] MOSI=0 MISO=0
+[BIT] t=2005610.000 ns word=2 bit[0] MOSI=0 MISO=0
+[WORD] t=2005902.000 ns word=2 TX=0000 RX=0000 last=0 OK
+[BIT] t=2006030.000 ns word=3 bit[15] MOSI=0 MISO=0
+[BIT] t=2006190.000 ns word=3 bit[14] MOSI=0 MISO=0
+[BIT] t=2006350.000 ns word=3 bit[13] MOSI=0 MISO=0
+[BIT] t=2006510.000 ns word=3 bit[12] MOSI=0 MISO=1
+[BIT] t=2006670.000 ns word=3 bit[11] MOSI=0 MISO=0
+[BIT] t=2006830.000 ns word=3 bit[10] MOSI=0 MISO=0
+[BIT] t=2006990.000 ns word=3 bit[9] MOSI=0 MISO=1
+[BIT] t=2007150.000 ns word=3 bit[8] MOSI=0 MISO=0
+[BIT] t=2007310.000 ns word=3 bit[7] MOSI=0 MISO=0
+[BIT] t=2007470.000 ns word=3 bit[6] MOSI=0 MISO=0
+[BIT] t=2007630.000 ns word=3 bit[5] MOSI=0 MISO=0
+[BIT] t=2007790.000 ns word=3 bit[4] MOSI=0 MISO=1
+[BIT] t=2007950.000 ns word=3 bit[3] MOSI=0 MISO=0
+[BIT] t=2008110.000 ns word=3 bit[2] MOSI=0 MISO=0
+[BIT] t=2008270.000 ns word=3 bit[1] MOSI=0 MISO=0
+[BIT] t=2008430.000 ns word=3 bit[0] MOSI=0 MISO=0
+[WORD] t=2008662.000 ns word=3 TX=0000 RX=1210 last=1 OK
+[BIT] t=2008790.000 ns word=4 bit[15] MOSI=0 MISO=1
+[BIT] t=2008950.000 ns word=4 bit[14] MOSI=0 MISO=1
+[BIT] t=2009110.000 ns word=4 bit[13] MOSI=0 MISO=1
+[BIT] t=2009270.000 ns word=4 bit[12] MOSI=0 MISO=1
+[BIT] t=2009430.000 ns word=4 bit[11] MOSI=0 MISO=1
+[BIT] t=2009590.000 ns word=4 bit[10] MOSI=0 MISO=1
+[BIT] t=2009750.000 ns word=4 bit[9] MOSI=0 MISO=1
+[BIT] t=2009910.000 ns word=4 bit[8] MOSI=0 MISO=1
+[BIT] t=2010070.000 ns word=4 bit[7] MOSI=0 MISO=1
+[BIT] t=2010230.000 ns word=4 bit[6] MOSI=0 MISO=1
+[BIT] t=2010390.000 ns word=4 bit[5] MOSI=0 MISO=1
+[BIT] t=2010550.000 ns word=4 bit[4] MOSI=0 MISO=1
+[BIT] t=2010710.000 ns word=4 bit[3] MOSI=0 MISO=1
+[BIT] t=2010870.000 ns word=4 bit[2] MOSI=0 MISO=1
+[BIT] t=2011030.000 ns word=4 bit[1] MOSI=0 MISO=1
+[BIT] t=2011190.000 ns word=4 bit[0] MOSI=0 MISO=1
+[WORD] t=2011382.000 ns word=4 TX=0000 RX=ffff last=1 OK
+[BIT] t=2011510.000 ns word=5 bit[15] MOSI=1 MISO=1
+[BIT] t=2011670.000 ns word=5 bit[14] MOSI=1 MISO=0
+[BIT] t=2011830.000 ns word=5 bit[13] MOSI=1 MISO=1
+[BIT] t=2011990.000 ns word=5 bit[12] MOSI=1 MISO=0
+[BIT] t=2012150.000 ns word=5 bit[11] MOSI=1 MISO=1
+[BIT] t=2012310.000 ns word=5 bit[10] MOSI=1 MISO=0
+[BIT] t=2012470.000 ns word=5 bit[9] MOSI=1 MISO=1
+[BIT] t=2012630.000 ns word=5 bit[8] MOSI=1 MISO=0
+[BIT] t=2012790.000 ns word=5 bit[7] MOSI=1 MISO=1
+[BIT] t=2012950.000 ns word=5 bit[6] MOSI=1 MISO=0
+[BIT] t=2013110.000 ns word=5 bit[5] MOSI=1 MISO=1
+[BIT] t=2013270.000 ns word=5 bit[4] MOSI=1 MISO=0
+[BIT] t=2013430.000 ns word=5 bit[3] MOSI=1 MISO=1
+[BIT] t=2013590.000 ns word=5 bit[2] MOSI=1 MISO=0
+[BIT] t=2013750.000 ns word=5 bit[1] MOSI=1 MISO=1
+[BIT] t=2013910.000 ns word=5 bit[0] MOSI=1 MISO=0
+[WORD] t=2014122.000 ns word=5 TX=ffff RX=aaaa last=1 OK
+[BIT] t=2014250.000 ns word=6 bit[15] MOSI=1 MISO=0
+[BIT] t=2014410.000 ns word=6 bit[14] MOSI=0 MISO=1
+[BIT] t=2014570.000 ns word=6 bit[13] MOSI=1 MISO=0
+[BIT] t=2014730.000 ns word=6 bit[12] MOSI=0 MISO=1
+[BIT] t=2014890.000 ns word=6 bit[11] MOSI=1 MISO=0
+[BIT] t=2015050.000 ns word=6 bit[10] MOSI=0 MISO=1
+[BIT] t=2015210.000 ns word=6 bit[9] MOSI=1 MISO=0
+[BIT] t=2015370.000 ns word=6 bit[8] MOSI=0 MISO=1
+[BIT] t=2015530.000 ns word=6 bit[7] MOSI=1 MISO=0
+[BIT] t=2015690.000 ns word=6 bit[6] MOSI=0 MISO=1
+[BIT] t=2015850.000 ns word=6 bit[5] MOSI=1 MISO=0
+[BIT] t=2016010.000 ns word=6 bit[4] MOSI=0 MISO=1
+[BIT] t=2016170.000 ns word=6 bit[3] MOSI=1 MISO=0
+[BIT] t=2016330.000 ns word=6 bit[2] MOSI=0 MISO=1
+[BIT] t=2016490.000 ns word=6 bit[1] MOSI=1 MISO=0
+[BIT] t=2016650.000 ns word=6 bit[0] MOSI=0 MISO=1
+[WORD] t=2016882.000 ns word=6 TX=aaaa RX=5555 last=1 OK
+[BIT] t=2017010.000 ns word=7 bit[15] MOSI=0 MISO=1
+[BIT] t=2017170.000 ns word=7 bit[14] MOSI=1 MISO=0
+[BIT] t=2017330.000 ns word=7 bit[13] MOSI=0 MISO=0
+[BIT] t=2017490.000 ns word=7 bit[12] MOSI=1 MISO=0
+[BIT] t=2017650.000 ns word=7 bit[11] MOSI=0 MISO=0
+[BIT] t=2017810.000 ns word=7 bit[10] MOSI=1 MISO=0
+[BIT] t=2017970.000 ns word=7 bit[9] MOSI=0 MISO=0
+[BIT] t=2018130.000 ns word=7 bit[8] MOSI=1 MISO=0
+[BIT] t=2018290.000 ns word=7 bit[7] MOSI=0 MISO=0
+[BIT] t=2018450.000 ns word=7 bit[6] MOSI=1 MISO=0
+[BIT] t=2018610.000 ns word=7 bit[5] MOSI=0 MISO=0
+[BIT] t=2018770.000 ns word=7 bit[4] MOSI=1 MISO=0
+[BIT] t=2018930.000 ns word=7 bit[3] MOSI=0 MISO=0
+[BIT] t=2019090.000 ns word=7 bit[2] MOSI=1 MISO=0
+[BIT] t=2019250.000 ns word=7 bit[1] MOSI=0 MISO=0
+[BIT] t=2019410.000 ns word=7 bit[0] MOSI=1 MISO=1
+[WORD] t=2019662.000 ns word=7 TX=5555 RX=8001 last=1 OK
+[BIT] t=2019790.000 ns word=8 bit[15] MOSI=1 MISO=0
+[BIT] t=2019950.000 ns word=8 bit[14] MOSI=0 MISO=0
+[BIT] t=2020110.000 ns word=8 bit[13] MOSI=0 MISO=0
+[BIT] t=2020270.000 ns word=8 bit[12] MOSI=0 MISO=1
+[BIT] t=2020430.000 ns word=8 bit[11] MOSI=0 MISO=0
+[BIT] t=2020590.000 ns word=8 bit[10] MOSI=0 MISO=0
+[BIT] t=2020750.000 ns word=8 bit[9] MOSI=0 MISO=1
+[BIT] t=2020910.000 ns word=8 bit[8] MOSI=0 MISO=0
+[BIT] t=2021070.000 ns word=8 bit[7] MOSI=0 MISO=0
+[BIT] t=2021230.000 ns word=8 bit[6] MOSI=0 MISO=0
+[BIT] t=2021390.000 ns word=8 bit[5] MOSI=0 MISO=1
+[BIT] t=2021550.000 ns word=8 bit[4] MOSI=0 MISO=1
+[BIT] t=2021710.000 ns word=8 bit[3] MOSI=0 MISO=0
+[BIT] t=2021870.000 ns word=8 bit[2] MOSI=0 MISO=1
+[BIT] t=2022030.000 ns word=8 bit[1] MOSI=0 MISO=0
+[BIT] t=2022190.000 ns word=8 bit[0] MOSI=1 MISO=0
+[WORD] t=2022462.000 ns word=8 TX=8001 RX=1234 last=1 OK
+[BIT] t=2022590.000 ns word=9 bit[15] MOSI=0 MISO=0
+[BIT] t=2022750.000 ns word=9 bit[14] MOSI=0 MISO=0
+[BIT] t=2022910.000 ns word=9 bit[13] MOSI=0 MISO=0
+[BIT] t=2023070.000 ns word=9 bit[12] MOSI=1 MISO=0
+[BIT] t=2023230.000 ns word=9 bit[11] MOSI=0 MISO=0
+[BIT] t=2023390.000 ns word=9 bit[10] MOSI=0 MISO=0
+[BIT] t=2023550.000 ns word=9 bit[9] MOSI=1 MISO=0
+[BIT] t=2023710.000 ns word=9 bit[8] MOSI=0 MISO=0
+[BIT] t=2023870.000 ns word=9 bit[7] MOSI=0 MISO=0
+[BIT] t=2024030.000 ns word=9 bit[6] MOSI=0 MISO=0
+[BIT] t=2024190.000 ns word=9 bit[5] MOSI=1 MISO=0
+[BIT] t=2024350.000 ns word=9 bit[4] MOSI=1 MISO=0
+[BIT] t=2024510.000 ns word=9 bit[3] MOSI=0 MISO=0
+[BIT] t=2024670.000 ns word=9 bit[2] MOSI=1 MISO=0
+[BIT] t=2024830.000 ns word=9 bit[1] MOSI=0 MISO=0
+[BIT] t=2024990.000 ns word=9 bit[0] MOSI=0 MISO=0
+[WORD] t=2025282.000 ns word=9 TX=1234 RX=0000 last=1 OK
+[BIT] t=2025410.000 ns word=10 bit[15] MOSI=0 MISO=1
+[BIT] t=2025570.000 ns word=10 bit[14] MOSI=1 MISO=0
+[BIT] t=2025730.000 ns word=10 bit[13] MOSI=0 MISO=0
+[BIT] t=2025890.000 ns word=10 bit[12] MOSI=1 MISO=1
+[BIT] t=2026050.000 ns word=10 bit[11] MOSI=1 MISO=0
+[BIT] t=2026210.000 ns word=10 bit[10] MOSI=0 MISO=0
+[BIT] t=2026370.000 ns word=10 bit[9] MOSI=1 MISO=1
+[BIT] t=2026530.000 ns word=10 bit[8] MOSI=0 MISO=0
+[BIT] t=2026690.000 ns word=10 bit[7] MOSI=1 MISO=1
+[BIT] t=2026850.000 ns word=10 bit[6] MOSI=1 MISO=1
+[BIT] t=2027010.000 ns word=10 bit[5] MOSI=0 MISO=0
+[BIT] t=2027170.000 ns word=10 bit[4] MOSI=0 MISO=0
+[BIT] t=2027330.000 ns word=10 bit[3] MOSI=1 MISO=0
+[BIT] t=2027490.000 ns word=10 bit[2] MOSI=0 MISO=0
+[BIT] t=2027650.000 ns word=10 bit[1] MOSI=0 MISO=0
+[BIT] t=2027810.000 ns word=10 bit[0] MOSI=0 MISO=0
+[WORD] t=2028002.000 ns word=10 TX=5ac8 RX=92c0 last=1 OK
+[BIT] t=2028130.000 ns word=11 bit[15] MOSI=0 MISO=0
+[BIT] t=2028290.000 ns word=11 bit[14] MOSI=0 MISO=0
+[BIT] t=2028450.000 ns word=11 bit[13] MOSI=1 MISO=1
+[BIT] t=2028610.000 ns word=11 bit[12] MOSI=1 MISO=1
+[BIT] t=2028770.000 ns word=11 bit[11] MOSI=1 MISO=0
+[BIT] t=2028930.000 ns word=11 bit[10] MOSI=1 MISO=0
+[BIT] t=2029090.000 ns word=11 bit[9] MOSI=1 MISO=0
+[BIT] t=2029250.000 ns word=11 bit[8] MOSI=1 MISO=1
+[BIT] t=2029410.000 ns word=11 bit[7] MOSI=1 MISO=1
+[BIT] t=2029570.000 ns word=11 bit[6] MOSI=0 MISO=1
+[BIT] t=2029730.000 ns word=11 bit[5] MOSI=0 MISO=1
+[BIT] t=2029890.000 ns word=11 bit[4] MOSI=0 MISO=0
+[BIT] t=2030050.000 ns word=11 bit[3] MOSI=0 MISO=0
+[BIT] t=2030210.000 ns word=11 bit[2] MOSI=1 MISO=1
+[BIT] t=2030370.000 ns word=11 bit[1] MOSI=1 MISO=1
+[BIT] t=2030530.000 ns word=11 bit[0] MOSI=1 MISO=1
+[WORD] t=2030742.000 ns word=11 TX=3f87 RX=31e7 last=1 OK
+[BIT] t=2030870.000 ns word=12 bit[15] MOSI=1 MISO=0
+[BIT] t=2031030.000 ns word=12 bit[14] MOSI=1 MISO=0
+[BIT] t=2031190.000 ns word=12 bit[13] MOSI=1 MISO=0
+[BIT] t=2031350.000 ns word=12 bit[12] MOSI=1 MISO=1
+[BIT] t=2031510.000 ns word=12 bit[11] MOSI=0 MISO=1
+[BIT] t=2031670.000 ns word=12 bit[10] MOSI=1 MISO=1
+[BIT] t=2031830.000 ns word=12 bit[9] MOSI=1 MISO=0
+[BIT] t=2031990.000 ns word=12 bit[8] MOSI=1 MISO=0
+[BIT] t=2032150.000 ns word=12 bit[7] MOSI=0 MISO=1
+[BIT] t=2032310.000 ns word=12 bit[6] MOSI=0 MISO=0
+[BIT] t=2032470.000 ns word=12 bit[5] MOSI=1 MISO=1
+[BIT] t=2032630.000 ns word=12 bit[4] MOSI=1 MISO=0
+[BIT] t=2032790.000 ns word=12 bit[3] MOSI=1 MISO=1
+[BIT] t=2032950.000 ns word=12 bit[2] MOSI=0 MISO=0
+[BIT] t=2033110.000 ns word=12 bit[1] MOSI=1 MISO=1
+[BIT] t=2033270.000 ns word=12 bit[0] MOSI=0 MISO=1
+[WORD] t=2033502.000 ns word=12 TX=f73a RX=1cab last=1 OK
+[BIT] t=2033630.000 ns word=13 bit[15] MOSI=1 MISO=0
+[BIT] t=2033790.000 ns word=13 bit[14] MOSI=0 MISO=1
+[BIT] t=2033950.000 ns word=13 bit[13] MOSI=0 MISO=0
+[BIT] t=2034110.000 ns word=13 bit[12] MOSI=1 MISO=1
+[BIT] t=2034270.000 ns word=13 bit[11] MOSI=1 MISO=1
+[BIT] t=2034430.000 ns word=13 bit[10] MOSI=1 MISO=0
+[BIT] t=2034590.000 ns word=13 bit[9] MOSI=0 MISO=1
+[BIT] t=2034750.000 ns word=13 bit[8] MOSI=1 MISO=0
+[BIT] t=2034910.000 ns word=13 bit[7] MOSI=0 MISO=0
+[BIT] t=2035070.000 ns word=13 bit[6] MOSI=1 MISO=1
+[BIT] t=2035230.000 ns word=13 bit[5] MOSI=0 MISO=0
+[BIT] t=2035390.000 ns word=13 bit[4] MOSI=1 MISO=1
+[BIT] t=2035550.000 ns word=13 bit[3] MOSI=0 MISO=0
+[BIT] t=2035710.000 ns word=13 bit[2] MOSI=0 MISO=1
+[BIT] t=2035870.000 ns word=13 bit[1] MOSI=0 MISO=0
+[BIT] t=2036030.000 ns word=13 bit[0] MOSI=1 MISO=1
+[WORD] t=2036282.000 ns word=13 TX=9d51 RX=5a55 last=1 OK
+[BIT] t=2036410.000 ns word=14 bit[15] MOSI=0 MISO=0
+[BIT] t=2036570.000 ns word=14 bit[14] MOSI=0 MISO=1
+[BIT] t=2036730.000 ns word=14 bit[13] MOSI=1 MISO=0
+[BIT] t=2036890.000 ns word=14 bit[12] MOSI=1 MISO=0
+[BIT] t=2037050.000 ns word=14 bit[11] MOSI=0 MISO=1
+[BIT] t=2037210.000 ns word=14 bit[10] MOSI=1 MISO=1
+[BIT] t=2037370.000 ns word=14 bit[9] MOSI=1 MISO=0
+[BIT] t=2037530.000 ns word=14 bit[8] MOSI=0 MISO=0
+[BIT] t=2037690.000 ns word=14 bit[7] MOSI=0 MISO=0
+[BIT] t=2037850.000 ns word=14 bit[6] MOSI=1 MISO=1
+[BIT] t=2038010.000 ns word=14 bit[5] MOSI=1 MISO=0
+[BIT] t=2038170.000 ns word=14 bit[4] MOSI=1 MISO=1
+[BIT] t=2038330.000 ns word=14 bit[3] MOSI=1 MISO=1
+[BIT] t=2038490.000 ns word=14 bit[2] MOSI=1 MISO=1
+[BIT] t=2038650.000 ns word=14 bit[1] MOSI=0 MISO=1
+[BIT] t=2038810.000 ns word=14 bit[0] MOSI=0 MISO=1
+[WORD] t=2039082.000 ns word=14 TX=367c RX=4c5f last=1 OK
+[BIT] t=2039210.000 ns word=15 bit[15] MOSI=0 MISO=0
+[BIT] t=2039370.000 ns word=15 bit[14] MOSI=0 MISO=1
+[BIT] t=2039530.000 ns word=15 bit[13] MOSI=0 MISO=0
+[BIT] t=2039690.000 ns word=15 bit[12] MOSI=1 MISO=1
+[BIT] t=2039850.000 ns word=15 bit[11] MOSI=1 MISO=1
+[BIT] t=2040010.000 ns word=15 bit[10] MOSI=1 MISO=1
+[BIT] t=2040170.000 ns word=15 bit[9] MOSI=1 MISO=1
+[BIT] t=2040330.000 ns word=15 bit[8] MOSI=1 MISO=1
+[BIT] t=2040490.000 ns word=15 bit[7] MOSI=1 MISO=0
+[BIT] t=2040650.000 ns word=15 bit[6] MOSI=0 MISO=0
+[BIT] t=2040810.000 ns word=15 bit[5] MOSI=1 MISO=0
+[BIT] t=2040970.000 ns word=15 bit[4] MOSI=0 MISO=1
+[BIT] t=2041130.000 ns word=15 bit[3] MOSI=1 MISO=0
+[BIT] t=2041290.000 ns word=15 bit[2] MOSI=0 MISO=1
+[BIT] t=2041450.000 ns word=15 bit[1] MOSI=1 MISO=1
+[BIT] t=2041610.000 ns word=15 bit[0] MOSI=1 MISO=0
+[WORD] t=2041902.000 ns word=15 TX=1fab RX=5f16 last=1 OK
+[BIT] t=2042030.000 ns word=16 bit[15] MOSI=1 MISO=1
+[BIT] t=2042190.000 ns word=16 bit[14] MOSI=0 MISO=1
+[BIT] t=2042350.000 ns word=16 bit[13] MOSI=1 MISO=1
+[BIT] t=2042510.000 ns word=16 bit[12] MOSI=1 MISO=1
+[BIT] t=2042670.000 ns word=16 bit[11] MOSI=0 MISO=1
+[BIT] t=2042830.000 ns word=16 bit[10] MOSI=0 MISO=0
+[BIT] t=2042990.000 ns word=16 bit[9] MOSI=0 MISO=0
+[BIT] t=2043150.000 ns word=16 bit[8] MOSI=1 MISO=0
+[BIT] t=2043310.000 ns word=16 bit[7] MOSI=0 MISO=1
+[BIT] t=2043470.000 ns word=16 bit[6] MOSI=0 MISO=1
+[BIT] t=2043630.000 ns word=16 bit[5] MOSI=0 MISO=0
+[BIT] t=2043790.000 ns word=16 bit[4] MOSI=0 MISO=1
+[BIT] t=2043950.000 ns word=16 bit[3] MOSI=1 MISO=1
+[BIT] t=2044110.000 ns word=16 bit[2] MOSI=1 MISO=1
+[BIT] t=2044270.000 ns word=16 bit[1] MOSI=1 MISO=1
+[BIT] t=2044430.000 ns word=16 bit[0] MOSI=0 MISO=1
+[WORD] t=2044622.000 ns word=16 TX=b10e RX=f8df last=1 OK
+[BIT] t=2044750.000 ns word=17 bit[15] MOSI=1 MISO=0
+[BIT] t=2044910.000 ns word=17 bit[14] MOSI=0 MISO=1
+[BIT] t=2045070.000 ns word=17 bit[13] MOSI=0 MISO=0
+[BIT] t=2045230.000 ns word=17 bit[12] MOSI=0 MISO=0
+[BIT] t=2045390.000 ns word=17 bit[11] MOSI=0 MISO=1
+[BIT] t=2045550.000 ns word=17 bit[10] MOSI=1 MISO=0
+[BIT] t=2045710.000 ns word=17 bit[9] MOSI=0 MISO=1
+[BIT] t=2045870.000 ns word=17 bit[8] MOSI=1 MISO=0
+[BIT] t=2046030.000 ns word=17 bit[7] MOSI=0 MISO=1
+[BIT] t=2046190.000 ns word=17 bit[6] MOSI=0 MISO=0
+[BIT] t=2046350.000 ns word=17 bit[5] MOSI=0 MISO=1
+[BIT] t=2046510.000 ns word=17 bit[4] MOSI=1 MISO=1
+[BIT] t=2046670.000 ns word=17 bit[3] MOSI=0 MISO=0
+[BIT] t=2046830.000 ns word=17 bit[2] MOSI=1 MISO=1
+[BIT] t=2046990.000 ns word=17 bit[1] MOSI=0 MISO=0
+[BIT] t=2047150.000 ns word=17 bit[0] MOSI=1 MISO=0
+[WORD] t=2047362.000 ns word=17 TX=8515 RX=4ab4 last=1 OK
+[BIT] t=2047490.000 ns word=18 bit[15] MOSI=0 MISO=1
+[BIT] t=2047650.000 ns word=18 bit[14] MOSI=0 MISO=1
+[BIT] t=2047810.000 ns word=18 bit[13] MOSI=0 MISO=1
+[BIT] t=2047970.000 ns word=18 bit[12] MOSI=1 MISO=1
+[BIT] t=2048130.000 ns word=18 bit[11] MOSI=0 MISO=0
+[BIT] t=2048290.000 ns word=18 bit[10] MOSI=0 MISO=0
+[BIT] t=2048450.000 ns word=18 bit[9] MOSI=1 MISO=1
+[BIT] t=2048610.000 ns word=18 bit[8] MOSI=1 MISO=1
+[BIT] t=2048770.000 ns word=18 bit[7] MOSI=0 MISO=1
+[BIT] t=2048930.000 ns word=18 bit[6] MOSI=1 MISO=0
+[BIT] t=2049090.000 ns word=18 bit[5] MOSI=1 MISO=1
+[BIT] t=2049250.000 ns word=18 bit[4] MOSI=1 MISO=0
+[BIT] t=2049410.000 ns word=18 bit[3] MOSI=0 MISO=1
+[BIT] t=2049570.000 ns word=18 bit[2] MOSI=0 MISO=1
+[BIT] t=2049730.000 ns word=18 bit[1] MOSI=0 MISO=0
+[BIT] t=2049890.000 ns word=18 bit[0] MOSI=0 MISO=1
+[WORD] t=2050122.000 ns word=18 TX=1370 RX=f3ad last=1 OK
+[BIT] t=2050250.000 ns word=19 bit[15] MOSI=1 MISO=0
+[BIT] t=2050410.000 ns word=19 bit[14] MOSI=0 MISO=1
+[BIT] t=2050570.000 ns word=19 bit[13] MOSI=0 MISO=1
+[BIT] t=2050730.000 ns word=19 bit[12] MOSI=1 MISO=1
+[BIT] t=2050890.000 ns word=19 bit[11] MOSI=0 MISO=0
+[BIT] t=2051050.000 ns word=19 bit[10] MOSI=0 MISO=1
+[BIT] t=2051210.000 ns word=19 bit[9] MOSI=0 MISO=1
+[BIT] t=2051370.000 ns word=19 bit[8] MOSI=0 MISO=1
+[BIT] t=2051530.000 ns word=19 bit[7] MOSI=0 MISO=1
+[BIT] t=2051690.000 ns word=19 bit[6] MOSI=0 MISO=1
+[BIT] t=2051850.000 ns word=19 bit[5] MOSI=0 MISO=1
+[BIT] t=2052010.000 ns word=19 bit[4] MOSI=0 MISO=0
+[BIT] t=2052170.000 ns word=19 bit[3] MOSI=1 MISO=0
+[BIT] t=2052330.000 ns word=19 bit[2] MOSI=1 MISO=1
+[BIT] t=2052490.000 ns word=19 bit[1] MOSI=1 MISO=1
+[BIT] t=2052650.000 ns word=19 bit[0] MOSI=1 MISO=1
+[WORD] t=2052902.000 ns word=19 TX=900f RX=77e7 last=1 OK
+[BIT] t=2053030.000 ns word=20 bit[15] MOSI=0 MISO=1
+[BIT] t=2053190.000 ns word=20 bit[14] MOSI=0 MISO=0
+[BIT] t=2053350.000 ns word=20 bit[13] MOSI=1 MISO=1
+[BIT] t=2053510.000 ns word=20 bit[12] MOSI=1 MISO=0
+[BIT] t=2053670.000 ns word=20 bit[11] MOSI=1 MISO=1
+[BIT] t=2053830.000 ns word=20 bit[10] MOSI=1 MISO=0
+[BIT] t=2053990.000 ns word=20 bit[9] MOSI=1 MISO=0
+[BIT] t=2054150.000 ns word=20 bit[8] MOSI=0 MISO=0
+[BIT] t=2054310.000 ns word=20 bit[7] MOSI=0 MISO=0
+[BIT] t=2054470.000 ns word=20 bit[6] MOSI=0 MISO=0
+[BIT] t=2054630.000 ns word=20 bit[5] MOSI=1 MISO=0
+[BIT] t=2054790.000 ns word=20 bit[4] MOSI=0 MISO=0
+[BIT] t=2054950.000 ns word=20 bit[3] MOSI=0 MISO=1
+[BIT] t=2055110.000 ns word=20 bit[2] MOSI=0 MISO=1
+[BIT] t=2055270.000 ns word=20 bit[1] MOSI=1 MISO=1
+[BIT] t=2055430.000 ns word=20 bit[0] MOSI=0 MISO=0
+[WORD] t=2055702.000 ns word=20 TX=3e22 RX=a80e last=1 OK
+[BIT] t=2055830.000 ns word=21 bit[15] MOSI=1 MISO=1
+[BIT] t=2055990.000 ns word=21 bit[14] MOSI=0 MISO=0
+[BIT] t=2056150.000 ns word=21 bit[13] MOSI=1 MISO=0
+[BIT] t=2056310.000 ns word=21 bit[12] MOSI=0 MISO=0
+[BIT] t=2056470.000 ns word=21 bit[11] MOSI=0 MISO=0
+[BIT] t=2056630.000 ns word=21 bit[10] MOSI=1 MISO=0
+[BIT] t=2056790.000 ns word=21 bit[9] MOSI=1 MISO=1
+[BIT] t=2056950.000 ns word=21 bit[8] MOSI=1 MISO=1
+[BIT] t=2057110.000 ns word=21 bit[7] MOSI=0 MISO=0
+[BIT] t=2057270.000 ns word=21 bit[6] MOSI=0 MISO=0
+[BIT] t=2057430.000 ns word=21 bit[5] MOSI=0 MISO=1
+[BIT] t=2057590.000 ns word=21 bit[4] MOSI=1 MISO=1
+[BIT] t=2057750.000 ns word=21 bit[3] MOSI=1 MISO=1
+[BIT] t=2057910.000 ns word=21 bit[2] MOSI=0 MISO=0
+[BIT] t=2058070.000 ns word=21 bit[1] MOSI=0 MISO=1
+[BIT] t=2058230.000 ns word=21 bit[0] MOSI=1 MISO=1
+[WORD] t=2058522.000 ns word=21 TX=a719 RX=833b last=1 OK
+[BIT] t=2058650.000 ns word=22 bit[15] MOSI=0 MISO=1
+[BIT] t=2058810.000 ns word=22 bit[14] MOSI=1 MISO=1
+[BIT] t=2058970.000 ns word=22 bit[13] MOSI=1 MISO=1
+[BIT] t=2059130.000 ns word=22 bit[12] MOSI=0 MISO=1
+[BIT] t=2059290.000 ns word=22 bit[11] MOSI=0 MISO=1
+[BIT] t=2059450.000 ns word=22 bit[10] MOSI=1 MISO=1
+[BIT] t=2059610.000 ns word=22 bit[9] MOSI=0 MISO=0
+[BIT] t=2059770.000 ns word=22 bit[8] MOSI=1 MISO=0
+[BIT] t=2059930.000 ns word=22 bit[7] MOSI=1 MISO=0
+[BIT] t=2060090.000 ns word=22 bit[6] MOSI=0 MISO=1
+[BIT] t=2060250.000 ns word=22 bit[5] MOSI=1 MISO=1
+[BIT] t=2060410.000 ns word=22 bit[4] MOSI=0 MISO=1
+[BIT] t=2060570.000 ns word=22 bit[3] MOSI=0 MISO=1
+[BIT] t=2060730.000 ns word=22 bit[2] MOSI=1 MISO=0
+[BIT] t=2060890.000 ns word=22 bit[1] MOSI=0 MISO=1
+[BIT] t=2061050.000 ns word=22 bit[0] MOSI=0 MISO=1
+[WORD] t=2061242.000 ns word=22 TX=65a4 RX=fc7b last=1 OK
+[BIT] t=2061370.000 ns word=23 bit[15] MOSI=0 MISO=0
+[BIT] t=2061530.000 ns word=23 bit[14] MOSI=1 MISO=0
+[BIT] t=2061690.000 ns word=23 bit[13] MOSI=1 MISO=1
+[BIT] t=2061850.000 ns word=23 bit[12] MOSI=1 MISO=0
+[BIT] t=2062010.000 ns word=23 bit[11] MOSI=0 MISO=0
+[BIT] t=2062170.000 ns word=23 bit[10] MOSI=1 MISO=1
+[BIT] t=2062330.000 ns word=23 bit[9] MOSI=0 MISO=1
+[BIT] t=2062490.000 ns word=23 bit[8] MOSI=0 MISO=0
+[BIT] t=2062650.000 ns word=23 bit[7] MOSI=1 MISO=0
+[BIT] t=2062810.000 ns word=23 bit[6] MOSI=0 MISO=0
+[BIT] t=2062970.000 ns word=23 bit[5] MOSI=1 MISO=1
+[BIT] t=2063130.000 ns word=23 bit[4] MOSI=1 MISO=1
+[BIT] t=2063290.000 ns word=23 bit[3] MOSI=0 MISO=0
+[BIT] t=2063450.000 ns word=23 bit[2] MOSI=0 MISO=1
+[BIT] t=2063610.000 ns word=23 bit[1] MOSI=1 MISO=1
+[BIT] t=2063770.000 ns word=23 bit[0] MOSI=1 MISO=0
+[WORD] t=2063982.000 ns word=23 TX=74b3 RX=2636 last=1 OK
+[BIT] t=2064110.000 ns word=24 bit[15] MOSI=0 MISO=0
+[BIT] t=2064270.000 ns word=24 bit[14] MOSI=0 MISO=1
+[BIT] t=2064430.000 ns word=24 bit[13] MOSI=1 MISO=0
+[BIT] t=2064590.000 ns word=24 bit[12] MOSI=1 MISO=0
+[BIT] t=2064750.000 ns word=24 bit[11] MOSI=0 MISO=0
+[BIT] t=2064910.000 ns word=24 bit[10] MOSI=0 MISO=1
+[BIT] t=2065070.000 ns word=24 bit[9] MOSI=1 MISO=0
+[BIT] t=2065230.000 ns word=24 bit[8] MOSI=0 MISO=1
+[BIT] t=2065390.000 ns word=24 bit[7] MOSI=0 MISO=0
+[BIT] t=2065550.000 ns word=24 bit[6] MOSI=1 MISO=0
+[BIT] t=2065710.000 ns word=24 bit[5] MOSI=1 MISO=1
+[BIT] t=2065870.000 ns word=24 bit[4] MOSI=1 MISO=0
+[BIT] t=2066030.000 ns word=24 bit[3] MOSI=0 MISO=1
+[BIT] t=2066190.000 ns word=24 bit[2] MOSI=1 MISO=1
+[BIT] t=2066350.000 ns word=24 bit[1] MOSI=1 MISO=0
+[BIT] t=2066510.000 ns word=24 bit[0] MOSI=0 MISO=1
+[WORD] t=2066742.000 ns word=24 TX=3276 RX=452d last=1 OK
+[BIT] t=2066870.000 ns word=25 bit[15] MOSI=1 MISO=1
+[BIT] t=2067030.000 ns word=25 bit[14] MOSI=0 MISO=0
+[BIT] t=2067190.000 ns word=25 bit[13] MOSI=0 MISO=1
+[BIT] t=2067350.000 ns word=25 bit[12] MOSI=0 MISO=0
+[BIT] t=2067510.000 ns word=25 bit[11] MOSI=0 MISO=1
+[BIT] t=2067670.000 ns word=25 bit[10] MOSI=1 MISO=1
+[BIT] t=2067830.000 ns word=25 bit[9] MOSI=1 MISO=1
+[BIT] t=2067990.000 ns word=25 bit[8] MOSI=1 MISO=1
+[BIT] t=2068150.000 ns word=25 bit[7] MOSI=0 MISO=0
+[BIT] t=2068310.000 ns word=25 bit[6] MOSI=1 MISO=1
+[BIT] t=2068470.000 ns word=25 bit[5] MOSI=0 MISO=0
+[BIT] t=2068630.000 ns word=25 bit[4] MOSI=1 MISO=1
+[BIT] t=2068790.000 ns word=25 bit[3] MOSI=1 MISO=1
+[BIT] t=2068950.000 ns word=25 bit[2] MOSI=1 MISO=0
+[BIT] t=2069110.000 ns word=25 bit[1] MOSI=0 MISO=1
+[BIT] t=2069270.000 ns word=25 bit[0] MOSI=1 MISO=1
+[WORD] t=2069522.000 ns word=25 TX=875d RX=af5b last=1 OK
+[BIT] t=2069650.000 ns word=26 bit[15] MOSI=1 MISO=1
+[BIT] t=2069810.000 ns word=26 bit[14] MOSI=1 MISO=0
+[BIT] t=2069970.000 ns word=26 bit[13] MOSI=0 MISO=0
+[BIT] t=2070130.000 ns word=26 bit[12] MOSI=0 MISO=0
+[BIT] t=2070290.000 ns word=26 bit[11] MOSI=0 MISO=0
+[BIT] t=2070450.000 ns word=26 bit[10] MOSI=0 MISO=0
+[BIT] t=2070610.000 ns word=26 bit[9] MOSI=1 MISO=0
+[BIT] t=2070770.000 ns word=26 bit[8] MOSI=1 MISO=1
+[BIT] t=2070930.000 ns word=26 bit[7] MOSI=1 MISO=0
+[BIT] t=2071090.000 ns word=26 bit[6] MOSI=0 MISO=0
+[BIT] t=2071250.000 ns word=26 bit[5] MOSI=1 MISO=1
+[BIT] t=2071410.000 ns word=26 bit[4] MOSI=0 MISO=1
+[BIT] t=2071570.000 ns word=26 bit[3] MOSI=0 MISO=0
+[BIT] t=2071730.000 ns word=26 bit[2] MOSI=1 MISO=1
+[BIT] t=2071890.000 ns word=26 bit[1] MOSI=0 MISO=1
+[BIT] t=2072050.000 ns word=26 bit[0] MOSI=1 MISO=1
+[WORD] t=2072242.000 ns word=26 TX=c3a5 RX=8137 last=1 OK
+GLS_PASS: half=4 startup=100000 clk_ns=20.000 words=26
+Simulation complete via $finish(1) at time 2072242 NS + 0
+./a121_gate_level_tb.sv:152         $finish;
+xcelium> exit
+TOOL:	xrun(64)	23.03-s013: Exiting on Oct 26, 2026 at 13:44:51 -03  (total: 00:00:03)
