@@ -1,0 +1,1 @@
+s1(26Oct2026:13:39:26):  xrun -64bit -sv -f slow_p1_t0.f -top a121_gate_level_tb -access +rwc +define+GLS_FUNCTIONAL +waves +bits -l slow_p1_t0_functional.log 
