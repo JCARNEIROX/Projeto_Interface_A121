@@ -1,9 +1,5 @@
 # Simulation
-*.log
-*.wlf
-*.vcd
-*.fst
-*.vvp
+
 
 # Questa / ModelSim
 work/

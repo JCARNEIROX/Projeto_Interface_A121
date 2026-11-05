@@ -1,0 +1,9 @@
+SPI modo 0, MSB first, 16 bits; half=1 startup=1
+[BIT]: subida de SCK; X = bit ainda nao observado; MISO sintetico do TB.
+
+VCD info: dumpfile a121_spi_master.vcd opened for output.
+CHECKER SMOKE: assertions imediatas; UVM/SVA concorrente NAO executados
+--- Leitura de ID sintetica: tres palavras com SS continuo ---
+[TX]  t=165 ns word=1 TX=0x3000 RX_esperado=0x0000 last=0
+FATAL: C:\Users\joao9\GitHub\Projeto_Interface_A121\SPI_MODULE\systemverilog\uvm\a121_spi_assertions.sv:17: PIN_SETUP: Setup de SS menor que meio periodo at 185 ns
+       Time: 185001  Scope: a121_checker_smoke_tb.checks.fail

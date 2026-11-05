@@ -1,0 +1,138 @@
+SPI modo 0, MSB first, 16 bits; half=4 startup=5
+[BIT]: subida de SCK; X = bit ainda nao observado; MISO sintetico do TB.
+
+VCD info: dumpfile a121_spi_master.vcd opened for output.
+CHECKER SMOKE: assertions imediatas; UVM/SVA concorrente NAO executados
+--- Leitura de ID sintetica: tres palavras com SS continuo ---
+[TX]  t=205 ns word=1 TX=0x3000 RX_esperado=0x0000 last=0
+[RX]  t=1536 ns word=1 MOSI=0x3000 MISO=0x0000 rx_data=0x0000 SS_n=0 OK
+[END] t=1580 ns word=1 resposta consumida
+
+[TX]  t=1595 ns word=2 TX=0x0000 RX_esperado=0x0000 last=0
+[RX]  t=2926 ns word=2 MOSI=0x0000 MISO=0x0000 rx_data=0x0000 SS_n=0 OK
+[END] t=2980 ns word=2 resposta consumida
+
+[TX]  t=2995 ns word=3 TX=0x0000 RX_esperado=0x1210 last=1
+[RX]  t=4326 ns word=3 MOSI=0x0000 MISO=0x1210 rx_data=0x1210 SS_n=1 OK
+[END] t=4360 ns word=3 resposta consumida
+
+--- 24 palavras pseudoaleatorias ---
+[TX]  t=4375 ns word=4 TX=0x5ac8 RX_esperado=0x92c0 last=1
+[RX]  t=5706 ns word=4 MOSI=0x5ac8 MISO=0x92c0 rx_data=0x92c0 SS_n=1 OK
+[END] t=5720 ns word=4 resposta consumida
+
+[TX]  t=5735 ns word=5 TX=0x3f87 RX_esperado=0x31e7 last=1
+[RX]  t=7066 ns word=5 MOSI=0x3f87 MISO=0x31e7 rx_data=0x31e7 SS_n=1 OK
+[END] t=7090 ns word=5 resposta consumida
+
+[TX]  t=7105 ns word=6 TX=0xf73a RX_esperado=0x1cab last=1
+[RX]  t=8436 ns word=6 MOSI=0xf73a MISO=0x1cab rx_data=0x1cab SS_n=1 OK
+[END] t=8470 ns word=6 resposta consumida
+
+[TX]  t=8485 ns word=7 TX=0x9d51 RX_esperado=0x5a55 last=1
+[RX]  t=9816 ns word=7 MOSI=0x9d51 MISO=0x5a55 rx_data=0x5a55 SS_n=1 OK
+[END] t=9860 ns word=7 resposta consumida
+
+[TX]  t=9875 ns word=8 TX=0x367c RX_esperado=0x4c5f last=1
+[RX]  t=11206 ns word=8 MOSI=0x367c MISO=0x4c5f rx_data=0x4c5f SS_n=1 OK
+[END] t=11220 ns word=8 resposta consumida
+
+[TX]  t=11235 ns word=9 TX=0x1fab RX_esperado=0x5f16 last=1
+[RX]  t=12566 ns word=9 MOSI=0x1fab MISO=0x5f16 rx_data=0x5f16 SS_n=1 OK
+[END] t=12590 ns word=9 resposta consumida
+
+[TX]  t=12605 ns word=10 TX=0xb10e RX_esperado=0xf8df last=1
+[RX]  t=13936 ns word=10 MOSI=0xb10e MISO=0xf8df rx_data=0xf8df SS_n=1 OK
+[END] t=13970 ns word=10 resposta consumida
+
+[TX]  t=13985 ns word=11 TX=0x8515 RX_esperado=0x4ab4 last=1
+[RX]  t=15316 ns word=11 MOSI=0x8515 MISO=0x4ab4 rx_data=0x4ab4 SS_n=1 OK
+[END] t=15360 ns word=11 resposta consumida
+
+[TX]  t=15375 ns word=12 TX=0x1370 RX_esperado=0xf3ad last=1
+[RX]  t=16706 ns word=12 MOSI=0x1370 MISO=0xf3ad rx_data=0xf3ad SS_n=1 OK
+[END] t=16720 ns word=12 resposta consumida
+
+[TX]  t=16735 ns word=13 TX=0x900f RX_esperado=0x77e7 last=1
+[RX]  t=18066 ns word=13 MOSI=0x900f MISO=0x77e7 rx_data=0x77e7 SS_n=1 OK
+[END] t=18090 ns word=13 resposta consumida
+
+[TX]  t=18105 ns word=14 TX=0x3e22 RX_esperado=0xa80e last=1
+[RX]  t=19436 ns word=14 MOSI=0x3e22 MISO=0xa80e rx_data=0xa80e SS_n=1 OK
+[END] t=19470 ns word=14 resposta consumida
+
+[TX]  t=19485 ns word=15 TX=0xa719 RX_esperado=0x833b last=1
+[RX]  t=20816 ns word=15 MOSI=0xa719 MISO=0x833b rx_data=0x833b SS_n=1 OK
+[END] t=20860 ns word=15 resposta consumida
+
+[TX]  t=20875 ns word=16 TX=0x65a4 RX_esperado=0xfc7b last=1
+[RX]  t=22206 ns word=16 MOSI=0x65a4 MISO=0xfc7b rx_data=0xfc7b SS_n=1 OK
+[END] t=22220 ns word=16 resposta consumida
+
+[TX]  t=22235 ns word=17 TX=0x74b3 RX_esperado=0x2636 last=1
+[RX]  t=23566 ns word=17 MOSI=0x74b3 MISO=0x2636 rx_data=0x2636 SS_n=1 OK
+[END] t=23590 ns word=17 resposta consumida
+
+[TX]  t=23605 ns word=18 TX=0x3276 RX_esperado=0x452d last=1
+[RX]  t=24936 ns word=18 MOSI=0x3276 MISO=0x452d rx_data=0x452d SS_n=1 OK
+[END] t=24970 ns word=18 resposta consumida
+
+[TX]  t=24985 ns word=19 TX=0x875d RX_esperado=0xaf5b last=1
+[RX]  t=26316 ns word=19 MOSI=0x875d MISO=0xaf5b rx_data=0xaf5b SS_n=1 OK
+[END] t=26360 ns word=19 resposta consumida
+
+[TX]  t=26375 ns word=20 TX=0xe118 RX_esperado=0xd418 last=1
+[RX]  t=27706 ns word=20 MOSI=0xe118 MISO=0xd418 rx_data=0xd418 SS_n=1 OK
+[END] t=27720 ns word=20 resposta consumida
+
+[TX]  t=27735 ns word=21 TX=0xf197 RX_esperado=0xe6b9 last=1
+[RX]  t=29066 ns word=21 MOSI=0xf197 MISO=0xe6b9 rx_data=0xe6b9 SS_n=1 OK
+[END] t=29090 ns word=21 resposta consumida
+
+[TX]  t=29105 ns word=22 TX=0x620a RX_esperado=0xa1e1 last=1
+[RX]  t=30436 ns word=22 MOSI=0x620a MISO=0xa1e1 rx_data=0xa1e1 SS_n=1 OK
+[END] t=30470 ns word=22 resposta consumida
+
+[TX]  t=30485 ns word=23 TX=0xe9e1 RX_esperado=0xd4ea last=1
+[RX]  t=31816 ns word=23 MOSI=0xe9e1 MISO=0xd4ea rx_data=0xd4ea SS_n=1 OK
+[END] t=31860 ns word=23 resposta consumida
+
+[TX]  t=31875 ns word=24 TX=0x79cc RX_esperado=0x7c85 last=1
+[RX]  t=33206 ns word=24 MOSI=0x79cc MISO=0x7c85 rx_data=0x7c85 SS_n=1 OK
+[END] t=33220 ns word=24 resposta consumida
+
+[TX]  t=33235 ns word=25 TX=0x6abb RX_esperado=0xa2a9 last=1
+[RX]  t=34566 ns word=25 MOSI=0x6abb MISO=0xa2a9 rx_data=0xa2a9 SS_n=1 OK
+[END] t=34590 ns word=25 resposta consumida
+
+[TX]  t=34605 ns word=26 TX=0xe0de RX_esperado=0x6bd2 last=1
+[RX]  t=35936 ns word=26 MOSI=0xe0de MISO=0x6bd2 rx_data=0x6bd2 SS_n=1 OK
+[END] t=35970 ns word=26 resposta consumida
+
+[TX]  t=35985 ns word=27 TX=0xd2a5 RX_esperado=0xb16a last=1
+[RX]  t=37316 ns word=27 MOSI=0xd2a5 MISO=0xb16a rx_data=0xb16a SS_n=1 OK
+[END] t=37360 ns word=27 resposta consumida
+
+--- Padroes extremos e consumidor pronto antecipadamente ---
+[TX]  t=37375 ns word=28 TX=0xffff RX_esperado=0x0000 last=1
+[RX]  t=38706 ns word=28 MOSI=0xffff MISO=0x0000 rx_data=0x0000 SS_n=1 OK
+[END] t=38720 ns word=28 resposta consumida
+
+[TX]  t=38735 ns word=29 TX=0x0000 RX_esperado=0xffff last=1
+[RX]  t=40066 ns word=29 MOSI=0x0000 MISO=0xffff rx_data=0xffff SS_n=1 OK
+[END] t=40100 ns word=29 resposta consumida
+
+--- Desabilitacao com SS mantido ---
+[TX]  t=40115 ns word=30 TX=0x5555 RX_esperado=0xaaaa last=0
+[RX]  t=41446 ns word=30 MOSI=0x5555 MISO=0xaaaa rx_data=0xaaaa SS_n=0 OK
+[END] t=41460 ns word=30 resposta consumida
+
+--- Teste manual: aborto durante palavra (sem trace de bits) ---
+--- Teste manual: reset com resposta pendente (sem trace de bits) ---
+--- Transferencia apos recuperacao ---
+[TX]  t=43145 ns word=31 TX=0xc3a5 RX_esperado=0x8137 last=1
+[RX]  t=44476 ns word=31 MOSI=0xc3a5 MISO=0x8137 rx_data=0x8137 SS_n=1 OK
+[END] t=44500 ns word=31 resposta consumida
+
+PASS: A121 single-slave SPI half=4 startup=5 words=31
+C:\Users\joao9\GitHub\Projeto_Interface_A121\SPI_MODULE\systemverilog\tb\a121_spi_master_tb.sv:248: $finish called at 44500000 (1ps)

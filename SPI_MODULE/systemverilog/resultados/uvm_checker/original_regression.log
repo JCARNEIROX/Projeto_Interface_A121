@@ -1,0 +1,1899 @@
+SPI modo 0, MSB first, 16 bits; half=1 startup=3
+[BIT]: subida de SCK; X = bit ainda nao observado; MISO sintetico do TB.
+
+VCD info: dumpfile a121_spi_master.vcd opened for output.
+--- Leitura de ID sintetica: tres palavras com SS continuo ---
+[TX]  t=185 ns word=1 TX=0x3000 RX_esperado=0x0000 last=0
+[BIT] t=205 ns word=1 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=225 ns word=1 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=245 ns word=1 bit[13] MOSI=1 MISO=0 | TX=001xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=265 ns word=1 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=0000xxxxxxxxxxxx
+[BIT] t=285 ns word=1 bit[11] MOSI=0 MISO=0 | TX=00110xxxxxxxxxxx RX=00000xxxxxxxxxxx
+[BIT] t=305 ns word=1 bit[10] MOSI=0 MISO=0 | TX=001100xxxxxxxxxx RX=000000xxxxxxxxxx
+[BIT] t=325 ns word=1 bit[9] MOSI=0 MISO=0 | TX=0011000xxxxxxxxx RX=0000000xxxxxxxxx
+[BIT] t=345 ns word=1 bit[8] MOSI=0 MISO=0 | TX=00110000xxxxxxxx RX=00000000xxxxxxxx
+[BIT] t=365 ns word=1 bit[7] MOSI=0 MISO=0 | TX=001100000xxxxxxx RX=000000000xxxxxxx
+[BIT] t=385 ns word=1 bit[6] MOSI=0 MISO=0 | TX=0011000000xxxxxx RX=0000000000xxxxxx
+[BIT] t=405 ns word=1 bit[5] MOSI=0 MISO=0 | TX=00110000000xxxxx RX=00000000000xxxxx
+[BIT] t=425 ns word=1 bit[4] MOSI=0 MISO=0 | TX=001100000000xxxx RX=000000000000xxxx
+[BIT] t=445 ns word=1 bit[3] MOSI=0 MISO=0 | TX=0011000000000xxx RX=0000000000000xxx
+[BIT] t=465 ns word=1 bit[2] MOSI=0 MISO=0 | TX=00110000000000xx RX=00000000000000xx
+[BIT] t=485 ns word=1 bit[1] MOSI=0 MISO=0 | TX=001100000000000x RX=000000000000000x
+[BIT] t=505 ns word=1 bit[0] MOSI=0 MISO=0 | TX=0011000000000000 RX=0000000000000000
+[RX]  t=526 ns word=1 MOSI=0x3000 MISO=0x0000 rx_data=0x0000 SS_n=0 OK
+[END] t=570 ns word=1 resposta consumida
+
+[TX]  t=585 ns word=2 TX=0x0000 RX_esperado=0x0000 last=0
+[BIT] t=605 ns word=2 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=625 ns word=2 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=645 ns word=2 bit[13] MOSI=0 MISO=0 | TX=000xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=665 ns word=2 bit[12] MOSI=0 MISO=0 | TX=0000xxxxxxxxxxxx RX=0000xxxxxxxxxxxx
+[BIT] t=685 ns word=2 bit[11] MOSI=0 MISO=0 | TX=00000xxxxxxxxxxx RX=00000xxxxxxxxxxx
+[BIT] t=705 ns word=2 bit[10] MOSI=0 MISO=0 | TX=000000xxxxxxxxxx RX=000000xxxxxxxxxx
+[BIT] t=725 ns word=2 bit[9] MOSI=0 MISO=0 | TX=0000000xxxxxxxxx RX=0000000xxxxxxxxx
+[BIT] t=745 ns word=2 bit[8] MOSI=0 MISO=0 | TX=00000000xxxxxxxx RX=00000000xxxxxxxx
+[BIT] t=765 ns word=2 bit[7] MOSI=0 MISO=0 | TX=000000000xxxxxxx RX=000000000xxxxxxx
+[BIT] t=785 ns word=2 bit[6] MOSI=0 MISO=0 | TX=0000000000xxxxxx RX=0000000000xxxxxx
+[BIT] t=805 ns word=2 bit[5] MOSI=0 MISO=0 | TX=00000000000xxxxx RX=00000000000xxxxx
+[BIT] t=825 ns word=2 bit[4] MOSI=0 MISO=0 | TX=000000000000xxxx RX=000000000000xxxx
+[BIT] t=845 ns word=2 bit[3] MOSI=0 MISO=0 | TX=0000000000000xxx RX=0000000000000xxx
+[BIT] t=865 ns word=2 bit[2] MOSI=0 MISO=0 | TX=00000000000000xx RX=00000000000000xx
+[BIT] t=885 ns word=2 bit[1] MOSI=0 MISO=0 | TX=000000000000000x RX=000000000000000x
+[BIT] t=905 ns word=2 bit[0] MOSI=0 MISO=0 | TX=0000000000000000 RX=0000000000000000
+[RX]  t=926 ns word=2 MOSI=0x0000 MISO=0x0000 rx_data=0x0000 SS_n=0 OK
+[END] t=980 ns word=2 resposta consumida
+
+[TX]  t=995 ns word=3 TX=0x0000 RX_esperado=0x1210 last=1
+[BIT] t=1015 ns word=3 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=1035 ns word=3 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=1055 ns word=3 bit[13] MOSI=0 MISO=0 | TX=000xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=1075 ns word=3 bit[12] MOSI=0 MISO=1 | TX=0000xxxxxxxxxxxx RX=0001xxxxxxxxxxxx
+[BIT] t=1095 ns word=3 bit[11] MOSI=0 MISO=0 | TX=00000xxxxxxxxxxx RX=00010xxxxxxxxxxx
+[BIT] t=1115 ns word=3 bit[10] MOSI=0 MISO=0 | TX=000000xxxxxxxxxx RX=000100xxxxxxxxxx
+[BIT] t=1135 ns word=3 bit[9] MOSI=0 MISO=1 | TX=0000000xxxxxxxxx RX=0001001xxxxxxxxx
+[BIT] t=1155 ns word=3 bit[8] MOSI=0 MISO=0 | TX=00000000xxxxxxxx RX=00010010xxxxxxxx
+[BIT] t=1175 ns word=3 bit[7] MOSI=0 MISO=0 | TX=000000000xxxxxxx RX=000100100xxxxxxx
+[BIT] t=1195 ns word=3 bit[6] MOSI=0 MISO=0 | TX=0000000000xxxxxx RX=0001001000xxxxxx
+[BIT] t=1215 ns word=3 bit[5] MOSI=0 MISO=0 | TX=00000000000xxxxx RX=00010010000xxxxx
+[BIT] t=1235 ns word=3 bit[4] MOSI=0 MISO=1 | TX=000000000000xxxx RX=000100100001xxxx
+[BIT] t=1255 ns word=3 bit[3] MOSI=0 MISO=0 | TX=0000000000000xxx RX=0001001000010xxx
+[BIT] t=1275 ns word=3 bit[2] MOSI=0 MISO=0 | TX=00000000000000xx RX=00010010000100xx
+[BIT] t=1295 ns word=3 bit[1] MOSI=0 MISO=0 | TX=000000000000000x RX=000100100001000x
+[BIT] t=1315 ns word=3 bit[0] MOSI=0 MISO=0 | TX=0000000000000000 RX=0001001000010000
+[RX]  t=1336 ns word=3 MOSI=0x0000 MISO=0x1210 rx_data=0x1210 SS_n=1 OK
+[END] t=1370 ns word=3 resposta consumida
+
+--- 24 palavras pseudoaleatorias ---
+[TX]  t=1385 ns word=4 TX=0x5ac8 RX_esperado=0x92c0 last=1
+[BIT] t=1405 ns word=4 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=1425 ns word=4 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=1445 ns word=4 bit[13] MOSI=0 MISO=0 | TX=010xxxxxxxxxxxxx RX=100xxxxxxxxxxxxx
+[BIT] t=1465 ns word=4 bit[12] MOSI=1 MISO=1 | TX=0101xxxxxxxxxxxx RX=1001xxxxxxxxxxxx
+[BIT] t=1485 ns word=4 bit[11] MOSI=1 MISO=0 | TX=01011xxxxxxxxxxx RX=10010xxxxxxxxxxx
+[BIT] t=1505 ns word=4 bit[10] MOSI=0 MISO=0 | TX=010110xxxxxxxxxx RX=100100xxxxxxxxxx
+[BIT] t=1525 ns word=4 bit[9] MOSI=1 MISO=1 | TX=0101101xxxxxxxxx RX=1001001xxxxxxxxx
+[BIT] t=1545 ns word=4 bit[8] MOSI=0 MISO=0 | TX=01011010xxxxxxxx RX=10010010xxxxxxxx
+[BIT] t=1565 ns word=4 bit[7] MOSI=1 MISO=1 | TX=010110101xxxxxxx RX=100100101xxxxxxx
+[BIT] t=1585 ns word=4 bit[6] MOSI=1 MISO=1 | TX=0101101011xxxxxx RX=1001001011xxxxxx
+[BIT] t=1605 ns word=4 bit[5] MOSI=0 MISO=0 | TX=01011010110xxxxx RX=10010010110xxxxx
+[BIT] t=1625 ns word=4 bit[4] MOSI=0 MISO=0 | TX=010110101100xxxx RX=100100101100xxxx
+[BIT] t=1645 ns word=4 bit[3] MOSI=1 MISO=0 | TX=0101101011001xxx RX=1001001011000xxx
+[BIT] t=1665 ns word=4 bit[2] MOSI=0 MISO=0 | TX=01011010110010xx RX=10010010110000xx
+[BIT] t=1685 ns word=4 bit[1] MOSI=0 MISO=0 | TX=010110101100100x RX=100100101100000x
+[BIT] t=1705 ns word=4 bit[0] MOSI=0 MISO=0 | TX=0101101011001000 RX=1001001011000000
+[RX]  t=1726 ns word=4 MOSI=0x5ac8 MISO=0x92c0 rx_data=0x92c0 SS_n=1 OK
+[END] t=1740 ns word=4 resposta consumida
+
+[TX]  t=1755 ns word=5 TX=0x3f87 RX_esperado=0x31e7 last=1
+[BIT] t=1775 ns word=5 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=1795 ns word=5 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=1815 ns word=5 bit[13] MOSI=1 MISO=1 | TX=001xxxxxxxxxxxxx RX=001xxxxxxxxxxxxx
+[BIT] t=1835 ns word=5 bit[12] MOSI=1 MISO=1 | TX=0011xxxxxxxxxxxx RX=0011xxxxxxxxxxxx
+[BIT] t=1855 ns word=5 bit[11] MOSI=1 MISO=0 | TX=00111xxxxxxxxxxx RX=00110xxxxxxxxxxx
+[BIT] t=1875 ns word=5 bit[10] MOSI=1 MISO=0 | TX=001111xxxxxxxxxx RX=001100xxxxxxxxxx
+[BIT] t=1895 ns word=5 bit[9] MOSI=1 MISO=0 | TX=0011111xxxxxxxxx RX=0011000xxxxxxxxx
+[BIT] t=1915 ns word=5 bit[8] MOSI=1 MISO=1 | TX=00111111xxxxxxxx RX=00110001xxxxxxxx
+[BIT] t=1935 ns word=5 bit[7] MOSI=1 MISO=1 | TX=001111111xxxxxxx RX=001100011xxxxxxx
+[BIT] t=1955 ns word=5 bit[6] MOSI=0 MISO=1 | TX=0011111110xxxxxx RX=0011000111xxxxxx
+[BIT] t=1975 ns word=5 bit[5] MOSI=0 MISO=1 | TX=00111111100xxxxx RX=00110001111xxxxx
+[BIT] t=1995 ns word=5 bit[4] MOSI=0 MISO=0 | TX=001111111000xxxx RX=001100011110xxxx
+[BIT] t=2015 ns word=5 bit[3] MOSI=0 MISO=0 | TX=0011111110000xxx RX=0011000111100xxx
+[BIT] t=2035 ns word=5 bit[2] MOSI=1 MISO=1 | TX=00111111100001xx RX=00110001111001xx
+[BIT] t=2055 ns word=5 bit[1] MOSI=1 MISO=1 | TX=001111111000011x RX=001100011110011x
+[BIT] t=2075 ns word=5 bit[0] MOSI=1 MISO=1 | TX=0011111110000111 RX=0011000111100111
+[RX]  t=2096 ns word=5 MOSI=0x3f87 MISO=0x31e7 rx_data=0x31e7 SS_n=1 OK
+[END] t=2120 ns word=5 resposta consumida
+
+[TX]  t=2135 ns word=6 TX=0xf73a RX_esperado=0x1cab last=1
+[BIT] t=2155 ns word=6 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=2175 ns word=6 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=2195 ns word=6 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=2215 ns word=6 bit[12] MOSI=1 MISO=1 | TX=1111xxxxxxxxxxxx RX=0001xxxxxxxxxxxx
+[BIT] t=2235 ns word=6 bit[11] MOSI=0 MISO=1 | TX=11110xxxxxxxxxxx RX=00011xxxxxxxxxxx
+[BIT] t=2255 ns word=6 bit[10] MOSI=1 MISO=1 | TX=111101xxxxxxxxxx RX=000111xxxxxxxxxx
+[BIT] t=2275 ns word=6 bit[9] MOSI=1 MISO=0 | TX=1111011xxxxxxxxx RX=0001110xxxxxxxxx
+[BIT] t=2295 ns word=6 bit[8] MOSI=1 MISO=0 | TX=11110111xxxxxxxx RX=00011100xxxxxxxx
+[BIT] t=2315 ns word=6 bit[7] MOSI=0 MISO=1 | TX=111101110xxxxxxx RX=000111001xxxxxxx
+[BIT] t=2335 ns word=6 bit[6] MOSI=0 MISO=0 | TX=1111011100xxxxxx RX=0001110010xxxxxx
+[BIT] t=2355 ns word=6 bit[5] MOSI=1 MISO=1 | TX=11110111001xxxxx RX=00011100101xxxxx
+[BIT] t=2375 ns word=6 bit[4] MOSI=1 MISO=0 | TX=111101110011xxxx RX=000111001010xxxx
+[BIT] t=2395 ns word=6 bit[3] MOSI=1 MISO=1 | TX=1111011100111xxx RX=0001110010101xxx
+[BIT] t=2415 ns word=6 bit[2] MOSI=0 MISO=0 | TX=11110111001110xx RX=00011100101010xx
+[BIT] t=2435 ns word=6 bit[1] MOSI=1 MISO=1 | TX=111101110011101x RX=000111001010101x
+[BIT] t=2455 ns word=6 bit[0] MOSI=0 MISO=1 | TX=1111011100111010 RX=0001110010101011
+[RX]  t=2476 ns word=6 MOSI=0xf73a MISO=0x1cab rx_data=0x1cab SS_n=1 OK
+[END] t=2510 ns word=6 resposta consumida
+
+[TX]  t=2525 ns word=7 TX=0x9d51 RX_esperado=0x5a55 last=1
+[BIT] t=2545 ns word=7 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=2565 ns word=7 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=2585 ns word=7 bit[13] MOSI=0 MISO=0 | TX=100xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=2605 ns word=7 bit[12] MOSI=1 MISO=1 | TX=1001xxxxxxxxxxxx RX=0101xxxxxxxxxxxx
+[BIT] t=2625 ns word=7 bit[11] MOSI=1 MISO=1 | TX=10011xxxxxxxxxxx RX=01011xxxxxxxxxxx
+[BIT] t=2645 ns word=7 bit[10] MOSI=1 MISO=0 | TX=100111xxxxxxxxxx RX=010110xxxxxxxxxx
+[BIT] t=2665 ns word=7 bit[9] MOSI=0 MISO=1 | TX=1001110xxxxxxxxx RX=0101101xxxxxxxxx
+[BIT] t=2685 ns word=7 bit[8] MOSI=1 MISO=0 | TX=10011101xxxxxxxx RX=01011010xxxxxxxx
+[BIT] t=2705 ns word=7 bit[7] MOSI=0 MISO=0 | TX=100111010xxxxxxx RX=010110100xxxxxxx
+[BIT] t=2725 ns word=7 bit[6] MOSI=1 MISO=1 | TX=1001110101xxxxxx RX=0101101001xxxxxx
+[BIT] t=2745 ns word=7 bit[5] MOSI=0 MISO=0 | TX=10011101010xxxxx RX=01011010010xxxxx
+[BIT] t=2765 ns word=7 bit[4] MOSI=1 MISO=1 | TX=100111010101xxxx RX=010110100101xxxx
+[BIT] t=2785 ns word=7 bit[3] MOSI=0 MISO=0 | TX=1001110101010xxx RX=0101101001010xxx
+[BIT] t=2805 ns word=7 bit[2] MOSI=0 MISO=1 | TX=10011101010100xx RX=01011010010101xx
+[BIT] t=2825 ns word=7 bit[1] MOSI=0 MISO=0 | TX=100111010101000x RX=010110100101010x
+[BIT] t=2845 ns word=7 bit[0] MOSI=1 MISO=1 | TX=1001110101010001 RX=0101101001010101
+[RX]  t=2866 ns word=7 MOSI=0x9d51 MISO=0x5a55 rx_data=0x5a55 SS_n=1 OK
+[END] t=2910 ns word=7 resposta consumida
+
+[TX]  t=2925 ns word=8 TX=0x367c RX_esperado=0x4c5f last=1
+[BIT] t=2945 ns word=8 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=2965 ns word=8 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=2985 ns word=8 bit[13] MOSI=1 MISO=0 | TX=001xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=3005 ns word=8 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=0100xxxxxxxxxxxx
+[BIT] t=3025 ns word=8 bit[11] MOSI=0 MISO=1 | TX=00110xxxxxxxxxxx RX=01001xxxxxxxxxxx
+[BIT] t=3045 ns word=8 bit[10] MOSI=1 MISO=1 | TX=001101xxxxxxxxxx RX=010011xxxxxxxxxx
+[BIT] t=3065 ns word=8 bit[9] MOSI=1 MISO=0 | TX=0011011xxxxxxxxx RX=0100110xxxxxxxxx
+[BIT] t=3085 ns word=8 bit[8] MOSI=0 MISO=0 | TX=00110110xxxxxxxx RX=01001100xxxxxxxx
+[BIT] t=3105 ns word=8 bit[7] MOSI=0 MISO=0 | TX=001101100xxxxxxx RX=010011000xxxxxxx
+[BIT] t=3125 ns word=8 bit[6] MOSI=1 MISO=1 | TX=0011011001xxxxxx RX=0100110001xxxxxx
+[BIT] t=3145 ns word=8 bit[5] MOSI=1 MISO=0 | TX=00110110011xxxxx RX=01001100010xxxxx
+[BIT] t=3165 ns word=8 bit[4] MOSI=1 MISO=1 | TX=001101100111xxxx RX=010011000101xxxx
+[BIT] t=3185 ns word=8 bit[3] MOSI=1 MISO=1 | TX=0011011001111xxx RX=0100110001011xxx
+[BIT] t=3205 ns word=8 bit[2] MOSI=1 MISO=1 | TX=00110110011111xx RX=01001100010111xx
+[BIT] t=3225 ns word=8 bit[1] MOSI=0 MISO=1 | TX=001101100111110x RX=010011000101111x
+[BIT] t=3245 ns word=8 bit[0] MOSI=0 MISO=1 | TX=0011011001111100 RX=0100110001011111
+[RX]  t=3266 ns word=8 MOSI=0x367c MISO=0x4c5f rx_data=0x4c5f SS_n=1 OK
+[END] t=3280 ns word=8 resposta consumida
+
+[TX]  t=3295 ns word=9 TX=0x1fab RX_esperado=0x5f16 last=1
+[BIT] t=3315 ns word=9 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=3335 ns word=9 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=3355 ns word=9 bit[13] MOSI=0 MISO=0 | TX=000xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=3375 ns word=9 bit[12] MOSI=1 MISO=1 | TX=0001xxxxxxxxxxxx RX=0101xxxxxxxxxxxx
+[BIT] t=3395 ns word=9 bit[11] MOSI=1 MISO=1 | TX=00011xxxxxxxxxxx RX=01011xxxxxxxxxxx
+[BIT] t=3415 ns word=9 bit[10] MOSI=1 MISO=1 | TX=000111xxxxxxxxxx RX=010111xxxxxxxxxx
+[BIT] t=3435 ns word=9 bit[9] MOSI=1 MISO=1 | TX=0001111xxxxxxxxx RX=0101111xxxxxxxxx
+[BIT] t=3455 ns word=9 bit[8] MOSI=1 MISO=1 | TX=00011111xxxxxxxx RX=01011111xxxxxxxx
+[BIT] t=3475 ns word=9 bit[7] MOSI=1 MISO=0 | TX=000111111xxxxxxx RX=010111110xxxxxxx
+[BIT] t=3495 ns word=9 bit[6] MOSI=0 MISO=0 | TX=0001111110xxxxxx RX=0101111100xxxxxx
+[BIT] t=3515 ns word=9 bit[5] MOSI=1 MISO=0 | TX=00011111101xxxxx RX=01011111000xxxxx
+[BIT] t=3535 ns word=9 bit[4] MOSI=0 MISO=1 | TX=000111111010xxxx RX=010111110001xxxx
+[BIT] t=3555 ns word=9 bit[3] MOSI=1 MISO=0 | TX=0001111110101xxx RX=0101111100010xxx
+[BIT] t=3575 ns word=9 bit[2] MOSI=0 MISO=1 | TX=00011111101010xx RX=01011111000101xx
+[BIT] t=3595 ns word=9 bit[1] MOSI=1 MISO=1 | TX=000111111010101x RX=010111110001011x
+[BIT] t=3615 ns word=9 bit[0] MOSI=1 MISO=0 | TX=0001111110101011 RX=0101111100010110
+[RX]  t=3636 ns word=9 MOSI=0x1fab MISO=0x5f16 rx_data=0x5f16 SS_n=1 OK
+[END] t=3660 ns word=9 resposta consumida
+
+[TX]  t=3675 ns word=10 TX=0xb10e RX_esperado=0xf8df last=1
+[BIT] t=3695 ns word=10 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=3715 ns word=10 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=3735 ns word=10 bit[13] MOSI=1 MISO=1 | TX=101xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=3755 ns word=10 bit[12] MOSI=1 MISO=1 | TX=1011xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=3775 ns word=10 bit[11] MOSI=0 MISO=1 | TX=10110xxxxxxxxxxx RX=11111xxxxxxxxxxx
+[BIT] t=3795 ns word=10 bit[10] MOSI=0 MISO=0 | TX=101100xxxxxxxxxx RX=111110xxxxxxxxxx
+[BIT] t=3815 ns word=10 bit[9] MOSI=0 MISO=0 | TX=1011000xxxxxxxxx RX=1111100xxxxxxxxx
+[BIT] t=3835 ns word=10 bit[8] MOSI=1 MISO=0 | TX=10110001xxxxxxxx RX=11111000xxxxxxxx
+[BIT] t=3855 ns word=10 bit[7] MOSI=0 MISO=1 | TX=101100010xxxxxxx RX=111110001xxxxxxx
+[BIT] t=3875 ns word=10 bit[6] MOSI=0 MISO=1 | TX=1011000100xxxxxx RX=1111100011xxxxxx
+[BIT] t=3895 ns word=10 bit[5] MOSI=0 MISO=0 | TX=10110001000xxxxx RX=11111000110xxxxx
+[BIT] t=3915 ns word=10 bit[4] MOSI=0 MISO=1 | TX=101100010000xxxx RX=111110001101xxxx
+[BIT] t=3935 ns word=10 bit[3] MOSI=1 MISO=1 | TX=1011000100001xxx RX=1111100011011xxx
+[BIT] t=3955 ns word=10 bit[2] MOSI=1 MISO=1 | TX=10110001000011xx RX=11111000110111xx
+[BIT] t=3975 ns word=10 bit[1] MOSI=1 MISO=1 | TX=101100010000111x RX=111110001101111x
+[BIT] t=3995 ns word=10 bit[0] MOSI=0 MISO=1 | TX=1011000100001110 RX=1111100011011111
+[RX]  t=4016 ns word=10 MOSI=0xb10e MISO=0xf8df rx_data=0xf8df SS_n=1 OK
+[END] t=4050 ns word=10 resposta consumida
+
+[TX]  t=4065 ns word=11 TX=0x8515 RX_esperado=0x4ab4 last=1
+[BIT] t=4085 ns word=11 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=4105 ns word=11 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=4125 ns word=11 bit[13] MOSI=0 MISO=0 | TX=100xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=4145 ns word=11 bit[12] MOSI=0 MISO=0 | TX=1000xxxxxxxxxxxx RX=0100xxxxxxxxxxxx
+[BIT] t=4165 ns word=11 bit[11] MOSI=0 MISO=1 | TX=10000xxxxxxxxxxx RX=01001xxxxxxxxxxx
+[BIT] t=4185 ns word=11 bit[10] MOSI=1 MISO=0 | TX=100001xxxxxxxxxx RX=010010xxxxxxxxxx
+[BIT] t=4205 ns word=11 bit[9] MOSI=0 MISO=1 | TX=1000010xxxxxxxxx RX=0100101xxxxxxxxx
+[BIT] t=4225 ns word=11 bit[8] MOSI=1 MISO=0 | TX=10000101xxxxxxxx RX=01001010xxxxxxxx
+[BIT] t=4245 ns word=11 bit[7] MOSI=0 MISO=1 | TX=100001010xxxxxxx RX=010010101xxxxxxx
+[BIT] t=4265 ns word=11 bit[6] MOSI=0 MISO=0 | TX=1000010100xxxxxx RX=0100101010xxxxxx
+[BIT] t=4285 ns word=11 bit[5] MOSI=0 MISO=1 | TX=10000101000xxxxx RX=01001010101xxxxx
+[BIT] t=4305 ns word=11 bit[4] MOSI=1 MISO=1 | TX=100001010001xxxx RX=010010101011xxxx
+[BIT] t=4325 ns word=11 bit[3] MOSI=0 MISO=0 | TX=1000010100010xxx RX=0100101010110xxx
+[BIT] t=4345 ns word=11 bit[2] MOSI=1 MISO=1 | TX=10000101000101xx RX=01001010101101xx
+[BIT] t=4365 ns word=11 bit[1] MOSI=0 MISO=0 | TX=100001010001010x RX=010010101011010x
+[BIT] t=4385 ns word=11 bit[0] MOSI=1 MISO=0 | TX=1000010100010101 RX=0100101010110100
+[RX]  t=4406 ns word=11 MOSI=0x8515 MISO=0x4ab4 rx_data=0x4ab4 SS_n=1 OK
+[END] t=4450 ns word=11 resposta consumida
+
+[TX]  t=4465 ns word=12 TX=0x1370 RX_esperado=0xf3ad last=1
+[BIT] t=4485 ns word=12 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=4505 ns word=12 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=4525 ns word=12 bit[13] MOSI=0 MISO=1 | TX=000xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=4545 ns word=12 bit[12] MOSI=1 MISO=1 | TX=0001xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=4565 ns word=12 bit[11] MOSI=0 MISO=0 | TX=00010xxxxxxxxxxx RX=11110xxxxxxxxxxx
+[BIT] t=4585 ns word=12 bit[10] MOSI=0 MISO=0 | TX=000100xxxxxxxxxx RX=111100xxxxxxxxxx
+[BIT] t=4605 ns word=12 bit[9] MOSI=1 MISO=1 | TX=0001001xxxxxxxxx RX=1111001xxxxxxxxx
+[BIT] t=4625 ns word=12 bit[8] MOSI=1 MISO=1 | TX=00010011xxxxxxxx RX=11110011xxxxxxxx
+[BIT] t=4645 ns word=12 bit[7] MOSI=0 MISO=1 | TX=000100110xxxxxxx RX=111100111xxxxxxx
+[BIT] t=4665 ns word=12 bit[6] MOSI=1 MISO=0 | TX=0001001101xxxxxx RX=1111001110xxxxxx
+[BIT] t=4685 ns word=12 bit[5] MOSI=1 MISO=1 | TX=00010011011xxxxx RX=11110011101xxxxx
+[BIT] t=4705 ns word=12 bit[4] MOSI=1 MISO=0 | TX=000100110111xxxx RX=111100111010xxxx
+[BIT] t=4725 ns word=12 bit[3] MOSI=0 MISO=1 | TX=0001001101110xxx RX=1111001110101xxx
+[BIT] t=4745 ns word=12 bit[2] MOSI=0 MISO=1 | TX=00010011011100xx RX=11110011101011xx
+[BIT] t=4765 ns word=12 bit[1] MOSI=0 MISO=0 | TX=000100110111000x RX=111100111010110x
+[BIT] t=4785 ns word=12 bit[0] MOSI=0 MISO=1 | TX=0001001101110000 RX=1111001110101101
+[RX]  t=4806 ns word=12 MOSI=0x1370 MISO=0xf3ad rx_data=0xf3ad SS_n=1 OK
+[END] t=4820 ns word=12 resposta consumida
+
+[TX]  t=4835 ns word=13 TX=0x900f RX_esperado=0x77e7 last=1
+[BIT] t=4855 ns word=13 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=4875 ns word=13 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=4895 ns word=13 bit[13] MOSI=0 MISO=1 | TX=100xxxxxxxxxxxxx RX=011xxxxxxxxxxxxx
+[BIT] t=4915 ns word=13 bit[12] MOSI=1 MISO=1 | TX=1001xxxxxxxxxxxx RX=0111xxxxxxxxxxxx
+[BIT] t=4935 ns word=13 bit[11] MOSI=0 MISO=0 | TX=10010xxxxxxxxxxx RX=01110xxxxxxxxxxx
+[BIT] t=4955 ns word=13 bit[10] MOSI=0 MISO=1 | TX=100100xxxxxxxxxx RX=011101xxxxxxxxxx
+[BIT] t=4975 ns word=13 bit[9] MOSI=0 MISO=1 | TX=1001000xxxxxxxxx RX=0111011xxxxxxxxx
+[BIT] t=4995 ns word=13 bit[8] MOSI=0 MISO=1 | TX=10010000xxxxxxxx RX=01110111xxxxxxxx
+[BIT] t=5015 ns word=13 bit[7] MOSI=0 MISO=1 | TX=100100000xxxxxxx RX=011101111xxxxxxx
+[BIT] t=5035 ns word=13 bit[6] MOSI=0 MISO=1 | TX=1001000000xxxxxx RX=0111011111xxxxxx
+[BIT] t=5055 ns word=13 bit[5] MOSI=0 MISO=1 | TX=10010000000xxxxx RX=01110111111xxxxx
+[BIT] t=5075 ns word=13 bit[4] MOSI=0 MISO=0 | TX=100100000000xxxx RX=011101111110xxxx
+[BIT] t=5095 ns word=13 bit[3] MOSI=1 MISO=0 | TX=1001000000001xxx RX=0111011111100xxx
+[BIT] t=5115 ns word=13 bit[2] MOSI=1 MISO=1 | TX=10010000000011xx RX=01110111111001xx
+[BIT] t=5135 ns word=13 bit[1] MOSI=1 MISO=1 | TX=100100000000111x RX=011101111110011x
+[BIT] t=5155 ns word=13 bit[0] MOSI=1 MISO=1 | TX=1001000000001111 RX=0111011111100111
+[RX]  t=5176 ns word=13 MOSI=0x900f MISO=0x77e7 rx_data=0x77e7 SS_n=1 OK
+[END] t=5200 ns word=13 resposta consumida
+
+[TX]  t=5215 ns word=14 TX=0x3e22 RX_esperado=0xa80e last=1
+[BIT] t=5235 ns word=14 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=5255 ns word=14 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=5275 ns word=14 bit[13] MOSI=1 MISO=1 | TX=001xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=5295 ns word=14 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=5315 ns word=14 bit[11] MOSI=1 MISO=1 | TX=00111xxxxxxxxxxx RX=10101xxxxxxxxxxx
+[BIT] t=5335 ns word=14 bit[10] MOSI=1 MISO=0 | TX=001111xxxxxxxxxx RX=101010xxxxxxxxxx
+[BIT] t=5355 ns word=14 bit[9] MOSI=1 MISO=0 | TX=0011111xxxxxxxxx RX=1010100xxxxxxxxx
+[BIT] t=5375 ns word=14 bit[8] MOSI=0 MISO=0 | TX=00111110xxxxxxxx RX=10101000xxxxxxxx
+[BIT] t=5395 ns word=14 bit[7] MOSI=0 MISO=0 | TX=001111100xxxxxxx RX=101010000xxxxxxx
+[BIT] t=5415 ns word=14 bit[6] MOSI=0 MISO=0 | TX=0011111000xxxxxx RX=1010100000xxxxxx
+[BIT] t=5435 ns word=14 bit[5] MOSI=1 MISO=0 | TX=00111110001xxxxx RX=10101000000xxxxx
+[BIT] t=5455 ns word=14 bit[4] MOSI=0 MISO=0 | TX=001111100010xxxx RX=101010000000xxxx
+[BIT] t=5475 ns word=14 bit[3] MOSI=0 MISO=1 | TX=0011111000100xxx RX=1010100000001xxx
+[BIT] t=5495 ns word=14 bit[2] MOSI=0 MISO=1 | TX=00111110001000xx RX=10101000000011xx
+[BIT] t=5515 ns word=14 bit[1] MOSI=1 MISO=1 | TX=001111100010001x RX=101010000000111x
+[BIT] t=5535 ns word=14 bit[0] MOSI=0 MISO=0 | TX=0011111000100010 RX=1010100000001110
+[RX]  t=5556 ns word=14 MOSI=0x3e22 MISO=0xa80e rx_data=0xa80e SS_n=1 OK
+[END] t=5590 ns word=14 resposta consumida
+
+[TX]  t=5605 ns word=15 TX=0xa719 RX_esperado=0x833b last=1
+[BIT] t=5625 ns word=15 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=5645 ns word=15 bit[14] MOSI=0 MISO=0 | TX=10xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=5665 ns word=15 bit[13] MOSI=1 MISO=0 | TX=101xxxxxxxxxxxxx RX=100xxxxxxxxxxxxx
+[BIT] t=5685 ns word=15 bit[12] MOSI=0 MISO=0 | TX=1010xxxxxxxxxxxx RX=1000xxxxxxxxxxxx
+[BIT] t=5705 ns word=15 bit[11] MOSI=0 MISO=0 | TX=10100xxxxxxxxxxx RX=10000xxxxxxxxxxx
+[BIT] t=5725 ns word=15 bit[10] MOSI=1 MISO=0 | TX=101001xxxxxxxxxx RX=100000xxxxxxxxxx
+[BIT] t=5745 ns word=15 bit[9] MOSI=1 MISO=1 | TX=1010011xxxxxxxxx RX=1000001xxxxxxxxx
+[BIT] t=5765 ns word=15 bit[8] MOSI=1 MISO=1 | TX=10100111xxxxxxxx RX=10000011xxxxxxxx
+[BIT] t=5785 ns word=15 bit[7] MOSI=0 MISO=0 | TX=101001110xxxxxxx RX=100000110xxxxxxx
+[BIT] t=5805 ns word=15 bit[6] MOSI=0 MISO=0 | TX=1010011100xxxxxx RX=1000001100xxxxxx
+[BIT] t=5825 ns word=15 bit[5] MOSI=0 MISO=1 | TX=10100111000xxxxx RX=10000011001xxxxx
+[BIT] t=5845 ns word=15 bit[4] MOSI=1 MISO=1 | TX=101001110001xxxx RX=100000110011xxxx
+[BIT] t=5865 ns word=15 bit[3] MOSI=1 MISO=1 | TX=1010011100011xxx RX=1000001100111xxx
+[BIT] t=5885 ns word=15 bit[2] MOSI=0 MISO=0 | TX=10100111000110xx RX=10000011001110xx
+[BIT] t=5905 ns word=15 bit[1] MOSI=0 MISO=1 | TX=101001110001100x RX=100000110011101x
+[BIT] t=5925 ns word=15 bit[0] MOSI=1 MISO=1 | TX=1010011100011001 RX=1000001100111011
+[RX]  t=5946 ns word=15 MOSI=0xa719 MISO=0x833b rx_data=0x833b SS_n=1 OK
+[END] t=5990 ns word=15 resposta consumida
+
+[TX]  t=6005 ns word=16 TX=0x65a4 RX_esperado=0xfc7b last=1
+[BIT] t=6025 ns word=16 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=6045 ns word=16 bit[14] MOSI=1 MISO=1 | TX=01xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=6065 ns word=16 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=6085 ns word=16 bit[12] MOSI=0 MISO=1 | TX=0110xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=6105 ns word=16 bit[11] MOSI=0 MISO=1 | TX=01100xxxxxxxxxxx RX=11111xxxxxxxxxxx
+[BIT] t=6125 ns word=16 bit[10] MOSI=1 MISO=1 | TX=011001xxxxxxxxxx RX=111111xxxxxxxxxx
+[BIT] t=6145 ns word=16 bit[9] MOSI=0 MISO=0 | TX=0110010xxxxxxxxx RX=1111110xxxxxxxxx
+[BIT] t=6165 ns word=16 bit[8] MOSI=1 MISO=0 | TX=01100101xxxxxxxx RX=11111100xxxxxxxx
+[BIT] t=6185 ns word=16 bit[7] MOSI=1 MISO=0 | TX=011001011xxxxxxx RX=111111000xxxxxxx
+[BIT] t=6205 ns word=16 bit[6] MOSI=0 MISO=1 | TX=0110010110xxxxxx RX=1111110001xxxxxx
+[BIT] t=6225 ns word=16 bit[5] MOSI=1 MISO=1 | TX=01100101101xxxxx RX=11111100011xxxxx
+[BIT] t=6245 ns word=16 bit[4] MOSI=0 MISO=1 | TX=011001011010xxxx RX=111111000111xxxx
+[BIT] t=6265 ns word=16 bit[3] MOSI=0 MISO=1 | TX=0110010110100xxx RX=1111110001111xxx
+[BIT] t=6285 ns word=16 bit[2] MOSI=1 MISO=0 | TX=01100101101001xx RX=11111100011110xx
+[BIT] t=6305 ns word=16 bit[1] MOSI=0 MISO=1 | TX=011001011010010x RX=111111000111101x
+[BIT] t=6325 ns word=16 bit[0] MOSI=0 MISO=1 | TX=0110010110100100 RX=1111110001111011
+[RX]  t=6346 ns word=16 MOSI=0x65a4 MISO=0xfc7b rx_data=0xfc7b SS_n=1 OK
+[END] t=6360 ns word=16 resposta consumida
+
+[TX]  t=6375 ns word=17 TX=0x74b3 RX_esperado=0x2636 last=1
+[BIT] t=6395 ns word=17 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=6415 ns word=17 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=6435 ns word=17 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=001xxxxxxxxxxxxx
+[BIT] t=6455 ns word=17 bit[12] MOSI=1 MISO=0 | TX=0111xxxxxxxxxxxx RX=0010xxxxxxxxxxxx
+[BIT] t=6475 ns word=17 bit[11] MOSI=0 MISO=0 | TX=01110xxxxxxxxxxx RX=00100xxxxxxxxxxx
+[BIT] t=6495 ns word=17 bit[10] MOSI=1 MISO=1 | TX=011101xxxxxxxxxx RX=001001xxxxxxxxxx
+[BIT] t=6515 ns word=17 bit[9] MOSI=0 MISO=1 | TX=0111010xxxxxxxxx RX=0010011xxxxxxxxx
+[BIT] t=6535 ns word=17 bit[8] MOSI=0 MISO=0 | TX=01110100xxxxxxxx RX=00100110xxxxxxxx
+[BIT] t=6555 ns word=17 bit[7] MOSI=1 MISO=0 | TX=011101001xxxxxxx RX=001001100xxxxxxx
+[BIT] t=6575 ns word=17 bit[6] MOSI=0 MISO=0 | TX=0111010010xxxxxx RX=0010011000xxxxxx
+[BIT] t=6595 ns word=17 bit[5] MOSI=1 MISO=1 | TX=01110100101xxxxx RX=00100110001xxxxx
+[BIT] t=6615 ns word=17 bit[4] MOSI=1 MISO=1 | TX=011101001011xxxx RX=001001100011xxxx
+[BIT] t=6635 ns word=17 bit[3] MOSI=0 MISO=0 | TX=0111010010110xxx RX=0010011000110xxx
+[BIT] t=6655 ns word=17 bit[2] MOSI=0 MISO=1 | TX=01110100101100xx RX=00100110001101xx
+[BIT] t=6675 ns word=17 bit[1] MOSI=1 MISO=1 | TX=011101001011001x RX=001001100011011x
+[BIT] t=6695 ns word=17 bit[0] MOSI=1 MISO=0 | TX=0111010010110011 RX=0010011000110110
+[RX]  t=6716 ns word=17 MOSI=0x74b3 MISO=0x2636 rx_data=0x2636 SS_n=1 OK
+[END] t=6740 ns word=17 resposta consumida
+
+[TX]  t=6755 ns word=18 TX=0x3276 RX_esperado=0x452d last=1
+[BIT] t=6775 ns word=18 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=6795 ns word=18 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=6815 ns word=18 bit[13] MOSI=1 MISO=0 | TX=001xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=6835 ns word=18 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=0100xxxxxxxxxxxx
+[BIT] t=6855 ns word=18 bit[11] MOSI=0 MISO=0 | TX=00110xxxxxxxxxxx RX=01000xxxxxxxxxxx
+[BIT] t=6875 ns word=18 bit[10] MOSI=0 MISO=1 | TX=001100xxxxxxxxxx RX=010001xxxxxxxxxx
+[BIT] t=6895 ns word=18 bit[9] MOSI=1 MISO=0 | TX=0011001xxxxxxxxx RX=0100010xxxxxxxxx
+[BIT] t=6915 ns word=18 bit[8] MOSI=0 MISO=1 | TX=00110010xxxxxxxx RX=01000101xxxxxxxx
+[BIT] t=6935 ns word=18 bit[7] MOSI=0 MISO=0 | TX=001100100xxxxxxx RX=010001010xxxxxxx
+[BIT] t=6955 ns word=18 bit[6] MOSI=1 MISO=0 | TX=0011001001xxxxxx RX=0100010100xxxxxx
+[BIT] t=6975 ns word=18 bit[5] MOSI=1 MISO=1 | TX=00110010011xxxxx RX=01000101001xxxxx
+[BIT] t=6995 ns word=18 bit[4] MOSI=1 MISO=0 | TX=001100100111xxxx RX=010001010010xxxx
+[BIT] t=7015 ns word=18 bit[3] MOSI=0 MISO=1 | TX=0011001001110xxx RX=0100010100101xxx
+[BIT] t=7035 ns word=18 bit[2] MOSI=1 MISO=1 | TX=00110010011101xx RX=01000101001011xx
+[BIT] t=7055 ns word=18 bit[1] MOSI=1 MISO=0 | TX=001100100111011x RX=010001010010110x
+[BIT] t=7075 ns word=18 bit[0] MOSI=0 MISO=1 | TX=0011001001110110 RX=0100010100101101
+[RX]  t=7096 ns word=18 MOSI=0x3276 MISO=0x452d rx_data=0x452d SS_n=1 OK
+[END] t=7130 ns word=18 resposta consumida
+
+[TX]  t=7145 ns word=19 TX=0x875d RX_esperado=0xaf5b last=1
+[BIT] t=7165 ns word=19 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=7185 ns word=19 bit[14] MOSI=0 MISO=0 | TX=10xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=7205 ns word=19 bit[13] MOSI=0 MISO=1 | TX=100xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=7225 ns word=19 bit[12] MOSI=0 MISO=0 | TX=1000xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=7245 ns word=19 bit[11] MOSI=0 MISO=1 | TX=10000xxxxxxxxxxx RX=10101xxxxxxxxxxx
+[BIT] t=7265 ns word=19 bit[10] MOSI=1 MISO=1 | TX=100001xxxxxxxxxx RX=101011xxxxxxxxxx
+[BIT] t=7285 ns word=19 bit[9] MOSI=1 MISO=1 | TX=1000011xxxxxxxxx RX=1010111xxxxxxxxx
+[BIT] t=7305 ns word=19 bit[8] MOSI=1 MISO=1 | TX=10000111xxxxxxxx RX=10101111xxxxxxxx
+[BIT] t=7325 ns word=19 bit[7] MOSI=0 MISO=0 | TX=100001110xxxxxxx RX=101011110xxxxxxx
+[BIT] t=7345 ns word=19 bit[6] MOSI=1 MISO=1 | TX=1000011101xxxxxx RX=1010111101xxxxxx
+[BIT] t=7365 ns word=19 bit[5] MOSI=0 MISO=0 | TX=10000111010xxxxx RX=10101111010xxxxx
+[BIT] t=7385 ns word=19 bit[4] MOSI=1 MISO=1 | TX=100001110101xxxx RX=101011110101xxxx
+[BIT] t=7405 ns word=19 bit[3] MOSI=1 MISO=1 | TX=1000011101011xxx RX=1010111101011xxx
+[BIT] t=7425 ns word=19 bit[2] MOSI=1 MISO=0 | TX=10000111010111xx RX=10101111010110xx
+[BIT] t=7445 ns word=19 bit[1] MOSI=0 MISO=1 | TX=100001110101110x RX=101011110101101x
+[BIT] t=7465 ns word=19 bit[0] MOSI=1 MISO=1 | TX=1000011101011101 RX=1010111101011011
+[RX]  t=7486 ns word=19 MOSI=0x875d MISO=0xaf5b rx_data=0xaf5b SS_n=1 OK
+[END] t=7530 ns word=19 resposta consumida
+
+[TX]  t=7545 ns word=20 TX=0xe118 RX_esperado=0xd418 last=1
+[BIT] t=7565 ns word=20 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=7585 ns word=20 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=7605 ns word=20 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=110xxxxxxxxxxxxx
+[BIT] t=7625 ns word=20 bit[12] MOSI=0 MISO=1 | TX=1110xxxxxxxxxxxx RX=1101xxxxxxxxxxxx
+[BIT] t=7645 ns word=20 bit[11] MOSI=0 MISO=0 | TX=11100xxxxxxxxxxx RX=11010xxxxxxxxxxx
+[BIT] t=7665 ns word=20 bit[10] MOSI=0 MISO=1 | TX=111000xxxxxxxxxx RX=110101xxxxxxxxxx
+[BIT] t=7685 ns word=20 bit[9] MOSI=0 MISO=0 | TX=1110000xxxxxxxxx RX=1101010xxxxxxxxx
+[BIT] t=7705 ns word=20 bit[8] MOSI=1 MISO=0 | TX=11100001xxxxxxxx RX=11010100xxxxxxxx
+[BIT] t=7725 ns word=20 bit[7] MOSI=0 MISO=0 | TX=111000010xxxxxxx RX=110101000xxxxxxx
+[BIT] t=7745 ns word=20 bit[6] MOSI=0 MISO=0 | TX=1110000100xxxxxx RX=1101010000xxxxxx
+[BIT] t=7765 ns word=20 bit[5] MOSI=0 MISO=0 | TX=11100001000xxxxx RX=11010100000xxxxx
+[BIT] t=7785 ns word=20 bit[4] MOSI=1 MISO=1 | TX=111000010001xxxx RX=110101000001xxxx
+[BIT] t=7805 ns word=20 bit[3] MOSI=1 MISO=1 | TX=1110000100011xxx RX=1101010000011xxx
+[BIT] t=7825 ns word=20 bit[2] MOSI=0 MISO=0 | TX=11100001000110xx RX=11010100000110xx
+[BIT] t=7845 ns word=20 bit[1] MOSI=0 MISO=0 | TX=111000010001100x RX=110101000001100x
+[BIT] t=7865 ns word=20 bit[0] MOSI=0 MISO=0 | TX=1110000100011000 RX=1101010000011000
+[RX]  t=7886 ns word=20 MOSI=0xe118 MISO=0xd418 rx_data=0xd418 SS_n=1 OK
+[END] t=7900 ns word=20 resposta consumida
+
+[TX]  t=7915 ns word=21 TX=0xf197 RX_esperado=0xe6b9 last=1
+[BIT] t=7935 ns word=21 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=7955 ns word=21 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=7975 ns word=21 bit[13] MOSI=1 MISO=1 | TX=111xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=7995 ns word=21 bit[12] MOSI=1 MISO=0 | TX=1111xxxxxxxxxxxx RX=1110xxxxxxxxxxxx
+[BIT] t=8015 ns word=21 bit[11] MOSI=0 MISO=0 | TX=11110xxxxxxxxxxx RX=11100xxxxxxxxxxx
+[BIT] t=8035 ns word=21 bit[10] MOSI=0 MISO=1 | TX=111100xxxxxxxxxx RX=111001xxxxxxxxxx
+[BIT] t=8055 ns word=21 bit[9] MOSI=0 MISO=1 | TX=1111000xxxxxxxxx RX=1110011xxxxxxxxx
+[BIT] t=8075 ns word=21 bit[8] MOSI=1 MISO=0 | TX=11110001xxxxxxxx RX=11100110xxxxxxxx
+[BIT] t=8095 ns word=21 bit[7] MOSI=1 MISO=1 | TX=111100011xxxxxxx RX=111001101xxxxxxx
+[BIT] t=8115 ns word=21 bit[6] MOSI=0 MISO=0 | TX=1111000110xxxxxx RX=1110011010xxxxxx
+[BIT] t=8135 ns word=21 bit[5] MOSI=0 MISO=1 | TX=11110001100xxxxx RX=11100110101xxxxx
+[BIT] t=8155 ns word=21 bit[4] MOSI=1 MISO=1 | TX=111100011001xxxx RX=111001101011xxxx
+[BIT] t=8175 ns word=21 bit[3] MOSI=0 MISO=1 | TX=1111000110010xxx RX=1110011010111xxx
+[BIT] t=8195 ns word=21 bit[2] MOSI=1 MISO=0 | TX=11110001100101xx RX=11100110101110xx
+[BIT] t=8215 ns word=21 bit[1] MOSI=1 MISO=0 | TX=111100011001011x RX=111001101011100x
+[BIT] t=8235 ns word=21 bit[0] MOSI=1 MISO=1 | TX=1111000110010111 RX=1110011010111001
+[RX]  t=8256 ns word=21 MOSI=0xf197 MISO=0xe6b9 rx_data=0xe6b9 SS_n=1 OK
+[END] t=8280 ns word=21 resposta consumida
+
+[TX]  t=8295 ns word=22 TX=0x620a RX_esperado=0xa1e1 last=1
+[BIT] t=8315 ns word=22 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=8335 ns word=22 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=8355 ns word=22 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=8375 ns word=22 bit[12] MOSI=0 MISO=0 | TX=0110xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=8395 ns word=22 bit[11] MOSI=0 MISO=0 | TX=01100xxxxxxxxxxx RX=10100xxxxxxxxxxx
+[BIT] t=8415 ns word=22 bit[10] MOSI=0 MISO=0 | TX=011000xxxxxxxxxx RX=101000xxxxxxxxxx
+[BIT] t=8435 ns word=22 bit[9] MOSI=1 MISO=0 | TX=0110001xxxxxxxxx RX=1010000xxxxxxxxx
+[BIT] t=8455 ns word=22 bit[8] MOSI=0 MISO=1 | TX=01100010xxxxxxxx RX=10100001xxxxxxxx
+[BIT] t=8475 ns word=22 bit[7] MOSI=0 MISO=1 | TX=011000100xxxxxxx RX=101000011xxxxxxx
+[BIT] t=8495 ns word=22 bit[6] MOSI=0 MISO=1 | TX=0110001000xxxxxx RX=1010000111xxxxxx
+[BIT] t=8515 ns word=22 bit[5] MOSI=0 MISO=1 | TX=01100010000xxxxx RX=10100001111xxxxx
+[BIT] t=8535 ns word=22 bit[4] MOSI=0 MISO=0 | TX=011000100000xxxx RX=101000011110xxxx
+[BIT] t=8555 ns word=22 bit[3] MOSI=1 MISO=0 | TX=0110001000001xxx RX=1010000111100xxx
+[BIT] t=8575 ns word=22 bit[2] MOSI=0 MISO=0 | TX=01100010000010xx RX=10100001111000xx
+[BIT] t=8595 ns word=22 bit[1] MOSI=1 MISO=0 | TX=011000100000101x RX=101000011110000x
+[BIT] t=8615 ns word=22 bit[0] MOSI=0 MISO=1 | TX=0110001000001010 RX=1010000111100001
+[RX]  t=8636 ns word=22 MOSI=0x620a MISO=0xa1e1 rx_data=0xa1e1 SS_n=1 OK
+[END] t=8670 ns word=22 resposta consumida
+
+[TX]  t=8685 ns word=23 TX=0xe9e1 RX_esperado=0xd4ea last=1
+[BIT] t=8705 ns word=23 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=8725 ns word=23 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=8745 ns word=23 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=110xxxxxxxxxxxxx
+[BIT] t=8765 ns word=23 bit[12] MOSI=0 MISO=1 | TX=1110xxxxxxxxxxxx RX=1101xxxxxxxxxxxx
+[BIT] t=8785 ns word=23 bit[11] MOSI=1 MISO=0 | TX=11101xxxxxxxxxxx RX=11010xxxxxxxxxxx
+[BIT] t=8805 ns word=23 bit[10] MOSI=0 MISO=1 | TX=111010xxxxxxxxxx RX=110101xxxxxxxxxx
+[BIT] t=8825 ns word=23 bit[9] MOSI=0 MISO=0 | TX=1110100xxxxxxxxx RX=1101010xxxxxxxxx
+[BIT] t=8845 ns word=23 bit[8] MOSI=1 MISO=0 | TX=11101001xxxxxxxx RX=11010100xxxxxxxx
+[BIT] t=8865 ns word=23 bit[7] MOSI=1 MISO=1 | TX=111010011xxxxxxx RX=110101001xxxxxxx
+[BIT] t=8885 ns word=23 bit[6] MOSI=1 MISO=1 | TX=1110100111xxxxxx RX=1101010011xxxxxx
+[BIT] t=8905 ns word=23 bit[5] MOSI=1 MISO=1 | TX=11101001111xxxxx RX=11010100111xxxxx
+[BIT] t=8925 ns word=23 bit[4] MOSI=0 MISO=0 | TX=111010011110xxxx RX=110101001110xxxx
+[BIT] t=8945 ns word=23 bit[3] MOSI=0 MISO=1 | TX=1110100111100xxx RX=1101010011101xxx
+[BIT] t=8965 ns word=23 bit[2] MOSI=0 MISO=0 | TX=11101001111000xx RX=11010100111010xx
+[BIT] t=8985 ns word=23 bit[1] MOSI=0 MISO=1 | TX=111010011110000x RX=110101001110101x
+[BIT] t=9005 ns word=23 bit[0] MOSI=1 MISO=0 | TX=1110100111100001 RX=1101010011101010
+[RX]  t=9026 ns word=23 MOSI=0xe9e1 MISO=0xd4ea rx_data=0xd4ea SS_n=1 OK
+[END] t=9070 ns word=23 resposta consumida
+
+[TX]  t=9085 ns word=24 TX=0x79cc RX_esperado=0x7c85 last=1
+[BIT] t=9105 ns word=24 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=9125 ns word=24 bit[14] MOSI=1 MISO=1 | TX=01xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=9145 ns word=24 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=011xxxxxxxxxxxxx
+[BIT] t=9165 ns word=24 bit[12] MOSI=1 MISO=1 | TX=0111xxxxxxxxxxxx RX=0111xxxxxxxxxxxx
+[BIT] t=9185 ns word=24 bit[11] MOSI=1 MISO=1 | TX=01111xxxxxxxxxxx RX=01111xxxxxxxxxxx
+[BIT] t=9205 ns word=24 bit[10] MOSI=0 MISO=1 | TX=011110xxxxxxxxxx RX=011111xxxxxxxxxx
+[BIT] t=9225 ns word=24 bit[9] MOSI=0 MISO=0 | TX=0111100xxxxxxxxx RX=0111110xxxxxxxxx
+[BIT] t=9245 ns word=24 bit[8] MOSI=1 MISO=0 | TX=01111001xxxxxxxx RX=01111100xxxxxxxx
+[BIT] t=9265 ns word=24 bit[7] MOSI=1 MISO=1 | TX=011110011xxxxxxx RX=011111001xxxxxxx
+[BIT] t=9285 ns word=24 bit[6] MOSI=1 MISO=0 | TX=0111100111xxxxxx RX=0111110010xxxxxx
+[BIT] t=9305 ns word=24 bit[5] MOSI=0 MISO=0 | TX=01111001110xxxxx RX=01111100100xxxxx
+[BIT] t=9325 ns word=24 bit[4] MOSI=0 MISO=0 | TX=011110011100xxxx RX=011111001000xxxx
+[BIT] t=9345 ns word=24 bit[3] MOSI=1 MISO=0 | TX=0111100111001xxx RX=0111110010000xxx
+[BIT] t=9365 ns word=24 bit[2] MOSI=1 MISO=1 | TX=01111001110011xx RX=01111100100001xx
+[BIT] t=9385 ns word=24 bit[1] MOSI=0 MISO=0 | TX=011110011100110x RX=011111001000010x
+[BIT] t=9405 ns word=24 bit[0] MOSI=0 MISO=1 | TX=0111100111001100 RX=0111110010000101
+[RX]  t=9426 ns word=24 MOSI=0x79cc MISO=0x7c85 rx_data=0x7c85 SS_n=1 OK
+[END] t=9440 ns word=24 resposta consumida
+
+[TX]  t=9455 ns word=25 TX=0x6abb RX_esperado=0xa2a9 last=1
+[BIT] t=9475 ns word=25 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=9495 ns word=25 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=9515 ns word=25 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=9535 ns word=25 bit[12] MOSI=0 MISO=0 | TX=0110xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=9555 ns word=25 bit[11] MOSI=1 MISO=0 | TX=01101xxxxxxxxxxx RX=10100xxxxxxxxxxx
+[BIT] t=9575 ns word=25 bit[10] MOSI=0 MISO=0 | TX=011010xxxxxxxxxx RX=101000xxxxxxxxxx
+[BIT] t=9595 ns word=25 bit[9] MOSI=1 MISO=1 | TX=0110101xxxxxxxxx RX=1010001xxxxxxxxx
+[BIT] t=9615 ns word=25 bit[8] MOSI=0 MISO=0 | TX=01101010xxxxxxxx RX=10100010xxxxxxxx
+[BIT] t=9635 ns word=25 bit[7] MOSI=1 MISO=1 | TX=011010101xxxxxxx RX=101000101xxxxxxx
+[BIT] t=9655 ns word=25 bit[6] MOSI=0 MISO=0 | TX=0110101010xxxxxx RX=1010001010xxxxxx
+[BIT] t=9675 ns word=25 bit[5] MOSI=1 MISO=1 | TX=01101010101xxxxx RX=10100010101xxxxx
+[BIT] t=9695 ns word=25 bit[4] MOSI=1 MISO=0 | TX=011010101011xxxx RX=101000101010xxxx
+[BIT] t=9715 ns word=25 bit[3] MOSI=1 MISO=1 | TX=0110101010111xxx RX=1010001010101xxx
+[BIT] t=9735 ns word=25 bit[2] MOSI=0 MISO=0 | TX=01101010101110xx RX=10100010101010xx
+[BIT] t=9755 ns word=25 bit[1] MOSI=1 MISO=0 | TX=011010101011101x RX=101000101010100x
+[BIT] t=9775 ns word=25 bit[0] MOSI=1 MISO=1 | TX=0110101010111011 RX=1010001010101001
+[RX]  t=9796 ns word=25 MOSI=0x6abb MISO=0xa2a9 rx_data=0xa2a9 SS_n=1 OK
+[END] t=9820 ns word=25 resposta consumida
+
+[TX]  t=9835 ns word=26 TX=0xe0de RX_esperado=0x6bd2 last=1
+[BIT] t=9855 ns word=26 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=9875 ns word=26 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=9895 ns word=26 bit[13] MOSI=1 MISO=1 | TX=111xxxxxxxxxxxxx RX=011xxxxxxxxxxxxx
+[BIT] t=9915 ns word=26 bit[12] MOSI=0 MISO=0 | TX=1110xxxxxxxxxxxx RX=0110xxxxxxxxxxxx
+[BIT] t=9935 ns word=26 bit[11] MOSI=0 MISO=1 | TX=11100xxxxxxxxxxx RX=01101xxxxxxxxxxx
+[BIT] t=9955 ns word=26 bit[10] MOSI=0 MISO=0 | TX=111000xxxxxxxxxx RX=011010xxxxxxxxxx
+[BIT] t=9975 ns word=26 bit[9] MOSI=0 MISO=1 | TX=1110000xxxxxxxxx RX=0110101xxxxxxxxx
+[BIT] t=9995 ns word=26 bit[8] MOSI=0 MISO=1 | TX=11100000xxxxxxxx RX=01101011xxxxxxxx
+[BIT] t=10015 ns word=26 bit[7] MOSI=1 MISO=1 | TX=111000001xxxxxxx RX=011010111xxxxxxx
+[BIT] t=10035 ns word=26 bit[6] MOSI=1 MISO=1 | TX=1110000011xxxxxx RX=0110101111xxxxxx
+[BIT] t=10055 ns word=26 bit[5] MOSI=0 MISO=0 | TX=11100000110xxxxx RX=01101011110xxxxx
+[BIT] t=10075 ns word=26 bit[4] MOSI=1 MISO=1 | TX=111000001101xxxx RX=011010111101xxxx
+[BIT] t=10095 ns word=26 bit[3] MOSI=1 MISO=0 | TX=1110000011011xxx RX=0110101111010xxx
+[BIT] t=10115 ns word=26 bit[2] MOSI=1 MISO=0 | TX=11100000110111xx RX=01101011110100xx
+[BIT] t=10135 ns word=26 bit[1] MOSI=1 MISO=1 | TX=111000001101111x RX=011010111101001x
+[BIT] t=10155 ns word=26 bit[0] MOSI=0 MISO=0 | TX=1110000011011110 RX=0110101111010010
+[RX]  t=10176 ns word=26 MOSI=0xe0de MISO=0x6bd2 rx_data=0x6bd2 SS_n=1 OK
+[END] t=10210 ns word=26 resposta consumida
+
+[TX]  t=10225 ns word=27 TX=0xd2a5 RX_esperado=0xb16a last=1
+[BIT] t=10245 ns word=27 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=10265 ns word=27 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=10285 ns word=27 bit[13] MOSI=0 MISO=1 | TX=110xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=10305 ns word=27 bit[12] MOSI=1 MISO=1 | TX=1101xxxxxxxxxxxx RX=1011xxxxxxxxxxxx
+[BIT] t=10325 ns word=27 bit[11] MOSI=0 MISO=0 | TX=11010xxxxxxxxxxx RX=10110xxxxxxxxxxx
+[BIT] t=10345 ns word=27 bit[10] MOSI=0 MISO=0 | TX=110100xxxxxxxxxx RX=101100xxxxxxxxxx
+[BIT] t=10365 ns word=27 bit[9] MOSI=1 MISO=0 | TX=1101001xxxxxxxxx RX=1011000xxxxxxxxx
+[BIT] t=10385 ns word=27 bit[8] MOSI=0 MISO=1 | TX=11010010xxxxxxxx RX=10110001xxxxxxxx
+[BIT] t=10405 ns word=27 bit[7] MOSI=1 MISO=0 | TX=110100101xxxxxxx RX=101100010xxxxxxx
+[BIT] t=10425 ns word=27 bit[6] MOSI=0 MISO=1 | TX=1101001010xxxxxx RX=1011000101xxxxxx
+[BIT] t=10445 ns word=27 bit[5] MOSI=1 MISO=1 | TX=11010010101xxxxx RX=10110001011xxxxx
+[BIT] t=10465 ns word=27 bit[4] MOSI=0 MISO=0 | TX=110100101010xxxx RX=101100010110xxxx
+[BIT] t=10485 ns word=27 bit[3] MOSI=0 MISO=1 | TX=1101001010100xxx RX=1011000101101xxx
+[BIT] t=10505 ns word=27 bit[2] MOSI=1 MISO=0 | TX=11010010101001xx RX=10110001011010xx
+[BIT] t=10525 ns word=27 bit[1] MOSI=0 MISO=1 | TX=110100101010010x RX=101100010110101x
+[BIT] t=10545 ns word=27 bit[0] MOSI=1 MISO=0 | TX=1101001010100101 RX=1011000101101010
+[RX]  t=10566 ns word=27 MOSI=0xd2a5 MISO=0xb16a rx_data=0xb16a SS_n=1 OK
+[END] t=10610 ns word=27 resposta consumida
+
+--- Padroes extremos e consumidor pronto antecipadamente ---
+[TX]  t=10625 ns word=28 TX=0xffff RX_esperado=0x0000 last=1
+[BIT] t=10645 ns word=28 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=10665 ns word=28 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=10685 ns word=28 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=10705 ns word=28 bit[12] MOSI=1 MISO=0 | TX=1111xxxxxxxxxxxx RX=0000xxxxxxxxxxxx
+[BIT] t=10725 ns word=28 bit[11] MOSI=1 MISO=0 | TX=11111xxxxxxxxxxx RX=00000xxxxxxxxxxx
+[BIT] t=10745 ns word=28 bit[10] MOSI=1 MISO=0 | TX=111111xxxxxxxxxx RX=000000xxxxxxxxxx
+[BIT] t=10765 ns word=28 bit[9] MOSI=1 MISO=0 | TX=1111111xxxxxxxxx RX=0000000xxxxxxxxx
+[BIT] t=10785 ns word=28 bit[8] MOSI=1 MISO=0 | TX=11111111xxxxxxxx RX=00000000xxxxxxxx
+[BIT] t=10805 ns word=28 bit[7] MOSI=1 MISO=0 | TX=111111111xxxxxxx RX=000000000xxxxxxx
+[BIT] t=10825 ns word=28 bit[6] MOSI=1 MISO=0 | TX=1111111111xxxxxx RX=0000000000xxxxxx
+[BIT] t=10845 ns word=28 bit[5] MOSI=1 MISO=0 | TX=11111111111xxxxx RX=00000000000xxxxx
+[BIT] t=10865 ns word=28 bit[4] MOSI=1 MISO=0 | TX=111111111111xxxx RX=000000000000xxxx
+[BIT] t=10885 ns word=28 bit[3] MOSI=1 MISO=0 | TX=1111111111111xxx RX=0000000000000xxx
+[BIT] t=10905 ns word=28 bit[2] MOSI=1 MISO=0 | TX=11111111111111xx RX=00000000000000xx
+[BIT] t=10925 ns word=28 bit[1] MOSI=1 MISO=0 | TX=111111111111111x RX=000000000000000x
+[BIT] t=10945 ns word=28 bit[0] MOSI=1 MISO=0 | TX=1111111111111111 RX=0000000000000000
+[RX]  t=10966 ns word=28 MOSI=0xffff MISO=0x0000 rx_data=0x0000 SS_n=1 OK
+[END] t=10980 ns word=28 resposta consumida
+
+[TX]  t=10995 ns word=29 TX=0x0000 RX_esperado=0xffff last=1
+[BIT] t=11015 ns word=29 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=11035 ns word=29 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=11055 ns word=29 bit[13] MOSI=0 MISO=1 | TX=000xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=11075 ns word=29 bit[12] MOSI=0 MISO=1 | TX=0000xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=11095 ns word=29 bit[11] MOSI=0 MISO=1 | TX=00000xxxxxxxxxxx RX=11111xxxxxxxxxxx
+[BIT] t=11115 ns word=29 bit[10] MOSI=0 MISO=1 | TX=000000xxxxxxxxxx RX=111111xxxxxxxxxx
+[BIT] t=11135 ns word=29 bit[9] MOSI=0 MISO=1 | TX=0000000xxxxxxxxx RX=1111111xxxxxxxxx
+[BIT] t=11155 ns word=29 bit[8] MOSI=0 MISO=1 | TX=00000000xxxxxxxx RX=11111111xxxxxxxx
+[BIT] t=11175 ns word=29 bit[7] MOSI=0 MISO=1 | TX=000000000xxxxxxx RX=111111111xxxxxxx
+[BIT] t=11195 ns word=29 bit[6] MOSI=0 MISO=1 | TX=0000000000xxxxxx RX=1111111111xxxxxx
+[BIT] t=11215 ns word=29 bit[5] MOSI=0 MISO=1 | TX=00000000000xxxxx RX=11111111111xxxxx
+[BIT] t=11235 ns word=29 bit[4] MOSI=0 MISO=1 | TX=000000000000xxxx RX=111111111111xxxx
+[BIT] t=11255 ns word=29 bit[3] MOSI=0 MISO=1 | TX=0000000000000xxx RX=1111111111111xxx
+[BIT] t=11275 ns word=29 bit[2] MOSI=0 MISO=1 | TX=00000000000000xx RX=11111111111111xx
+[BIT] t=11295 ns word=29 bit[1] MOSI=0 MISO=1 | TX=000000000000000x RX=111111111111111x
+[BIT] t=11315 ns word=29 bit[0] MOSI=0 MISO=1 | TX=0000000000000000 RX=1111111111111111
+[RX]  t=11336 ns word=29 MOSI=0x0000 MISO=0xffff rx_data=0xffff SS_n=1 OK
+[END] t=11370 ns word=29 resposta consumida
+
+--- Desabilitacao com SS mantido ---
+[TX]  t=11385 ns word=30 TX=0x5555 RX_esperado=0xaaaa last=0
+[BIT] t=11405 ns word=30 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=11425 ns word=30 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=11445 ns word=30 bit[13] MOSI=0 MISO=1 | TX=010xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=11465 ns word=30 bit[12] MOSI=1 MISO=0 | TX=0101xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=11485 ns word=30 bit[11] MOSI=0 MISO=1 | TX=01010xxxxxxxxxxx RX=10101xxxxxxxxxxx
+[BIT] t=11505 ns word=30 bit[10] MOSI=1 MISO=0 | TX=010101xxxxxxxxxx RX=101010xxxxxxxxxx
+[BIT] t=11525 ns word=30 bit[9] MOSI=0 MISO=1 | TX=0101010xxxxxxxxx RX=1010101xxxxxxxxx
+[BIT] t=11545 ns word=30 bit[8] MOSI=1 MISO=0 | TX=01010101xxxxxxxx RX=10101010xxxxxxxx
+[BIT] t=11565 ns word=30 bit[7] MOSI=0 MISO=1 | TX=010101010xxxxxxx RX=101010101xxxxxxx
+[BIT] t=11585 ns word=30 bit[6] MOSI=1 MISO=0 | TX=0101010101xxxxxx RX=1010101010xxxxxx
+[BIT] t=11605 ns word=30 bit[5] MOSI=0 MISO=1 | TX=01010101010xxxxx RX=10101010101xxxxx
+[BIT] t=11625 ns word=30 bit[4] MOSI=1 MISO=0 | TX=010101010101xxxx RX=101010101010xxxx
+[BIT] t=11645 ns word=30 bit[3] MOSI=0 MISO=1 | TX=0101010101010xxx RX=1010101010101xxx
+[BIT] t=11665 ns word=30 bit[2] MOSI=1 MISO=0 | TX=01010101010101xx RX=10101010101010xx
+[BIT] t=11685 ns word=30 bit[1] MOSI=0 MISO=1 | TX=010101010101010x RX=101010101010101x
+[BIT] t=11705 ns word=30 bit[0] MOSI=1 MISO=0 | TX=0101010101010101 RX=1010101010101010
+[RX]  t=11726 ns word=30 MOSI=0x5555 MISO=0xaaaa rx_data=0xaaaa SS_n=0 OK
+[END] t=11740 ns word=30 resposta consumida
+
+--- Teste manual: aborto durante palavra (sem trace de bits) ---
+--- Teste manual: reset com resposta pendente (sem trace de bits) ---
+--- Transferencia apos recuperacao ---
+[TX]  t=12345 ns word=31 TX=0xc3a5 RX_esperado=0x8137 last=1
+[BIT] t=12365 ns word=31 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=12385 ns word=31 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=12405 ns word=31 bit[13] MOSI=0 MISO=0 | TX=110xxxxxxxxxxxxx RX=100xxxxxxxxxxxxx
+[BIT] t=12425 ns word=31 bit[12] MOSI=0 MISO=0 | TX=1100xxxxxxxxxxxx RX=1000xxxxxxxxxxxx
+[BIT] t=12445 ns word=31 bit[11] MOSI=0 MISO=0 | TX=11000xxxxxxxxxxx RX=10000xxxxxxxxxxx
+[BIT] t=12465 ns word=31 bit[10] MOSI=0 MISO=0 | TX=110000xxxxxxxxxx RX=100000xxxxxxxxxx
+[BIT] t=12485 ns word=31 bit[9] MOSI=1 MISO=0 | TX=1100001xxxxxxxxx RX=1000000xxxxxxxxx
+[BIT] t=12505 ns word=31 bit[8] MOSI=1 MISO=1 | TX=11000011xxxxxxxx RX=10000001xxxxxxxx
+[BIT] t=12525 ns word=31 bit[7] MOSI=1 MISO=0 | TX=110000111xxxxxxx RX=100000010xxxxxxx
+[BIT] t=12545 ns word=31 bit[6] MOSI=0 MISO=0 | TX=1100001110xxxxxx RX=1000000100xxxxxx
+[BIT] t=12565 ns word=31 bit[5] MOSI=1 MISO=1 | TX=11000011101xxxxx RX=10000001001xxxxx
+[BIT] t=12585 ns word=31 bit[4] MOSI=0 MISO=1 | TX=110000111010xxxx RX=100000010011xxxx
+[BIT] t=12605 ns word=31 bit[3] MOSI=0 MISO=0 | TX=1100001110100xxx RX=1000000100110xxx
+[BIT] t=12625 ns word=31 bit[2] MOSI=1 MISO=1 | TX=11000011101001xx RX=10000001001101xx
+[BIT] t=12645 ns word=31 bit[1] MOSI=0 MISO=1 | TX=110000111010010x RX=100000010011011x
+[BIT] t=12665 ns word=31 bit[0] MOSI=1 MISO=1 | TX=1100001110100101 RX=1000000100110111
+[RX]  t=12686 ns word=31 MOSI=0xc3a5 MISO=0x8137 rx_data=0x8137 SS_n=1 OK
+[END] t=12710 ns word=31 resposta consumida
+
+PASS: A121 single-slave SPI half=1 startup=3 words=31
+C:\Users\joao9\GitHub\Projeto_Interface_A121\SPI_MODULE\systemverilog\tb\a121_spi_master_tb.sv:248: $finish called at 12710000 (1ps)
+SPI modo 0, MSB first, 16 bits; half=2 startup=5
+[BIT]: subida de SCK; X = bit ainda nao observado; MISO sintetico do TB.
+
+VCD info: dumpfile a121_spi_master.vcd opened for output.
+--- Leitura de ID sintetica: tres palavras com SS continuo ---
+[TX]  t=205 ns word=1 TX=0x3000 RX_esperado=0x0000 last=0
+[BIT] t=235 ns word=1 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=275 ns word=1 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=315 ns word=1 bit[13] MOSI=1 MISO=0 | TX=001xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=355 ns word=1 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=0000xxxxxxxxxxxx
+[BIT] t=395 ns word=1 bit[11] MOSI=0 MISO=0 | TX=00110xxxxxxxxxxx RX=00000xxxxxxxxxxx
+[BIT] t=435 ns word=1 bit[10] MOSI=0 MISO=0 | TX=001100xxxxxxxxxx RX=000000xxxxxxxxxx
+[BIT] t=475 ns word=1 bit[9] MOSI=0 MISO=0 | TX=0011000xxxxxxxxx RX=0000000xxxxxxxxx
+[BIT] t=515 ns word=1 bit[8] MOSI=0 MISO=0 | TX=00110000xxxxxxxx RX=00000000xxxxxxxx
+[BIT] t=555 ns word=1 bit[7] MOSI=0 MISO=0 | TX=001100000xxxxxxx RX=000000000xxxxxxx
+[BIT] t=595 ns word=1 bit[6] MOSI=0 MISO=0 | TX=0011000000xxxxxx RX=0000000000xxxxxx
+[BIT] t=635 ns word=1 bit[5] MOSI=0 MISO=0 | TX=00110000000xxxxx RX=00000000000xxxxx
+[BIT] t=675 ns word=1 bit[4] MOSI=0 MISO=0 | TX=001100000000xxxx RX=000000000000xxxx
+[BIT] t=715 ns word=1 bit[3] MOSI=0 MISO=0 | TX=0011000000000xxx RX=0000000000000xxx
+[BIT] t=755 ns word=1 bit[2] MOSI=0 MISO=0 | TX=00110000000000xx RX=00000000000000xx
+[BIT] t=795 ns word=1 bit[1] MOSI=0 MISO=0 | TX=001100000000000x RX=000000000000000x
+[BIT] t=835 ns word=1 bit[0] MOSI=0 MISO=0 | TX=0011000000000000 RX=0000000000000000
+[RX]  t=876 ns word=1 MOSI=0x3000 MISO=0x0000 rx_data=0x0000 SS_n=0 OK
+[END] t=920 ns word=1 resposta consumida
+
+[TX]  t=935 ns word=2 TX=0x0000 RX_esperado=0x0000 last=0
+[BIT] t=965 ns word=2 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=1005 ns word=2 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=1045 ns word=2 bit[13] MOSI=0 MISO=0 | TX=000xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=1085 ns word=2 bit[12] MOSI=0 MISO=0 | TX=0000xxxxxxxxxxxx RX=0000xxxxxxxxxxxx
+[BIT] t=1125 ns word=2 bit[11] MOSI=0 MISO=0 | TX=00000xxxxxxxxxxx RX=00000xxxxxxxxxxx
+[BIT] t=1165 ns word=2 bit[10] MOSI=0 MISO=0 | TX=000000xxxxxxxxxx RX=000000xxxxxxxxxx
+[BIT] t=1205 ns word=2 bit[9] MOSI=0 MISO=0 | TX=0000000xxxxxxxxx RX=0000000xxxxxxxxx
+[BIT] t=1245 ns word=2 bit[8] MOSI=0 MISO=0 | TX=00000000xxxxxxxx RX=00000000xxxxxxxx
+[BIT] t=1285 ns word=2 bit[7] MOSI=0 MISO=0 | TX=000000000xxxxxxx RX=000000000xxxxxxx
+[BIT] t=1325 ns word=2 bit[6] MOSI=0 MISO=0 | TX=0000000000xxxxxx RX=0000000000xxxxxx
+[BIT] t=1365 ns word=2 bit[5] MOSI=0 MISO=0 | TX=00000000000xxxxx RX=00000000000xxxxx
+[BIT] t=1405 ns word=2 bit[4] MOSI=0 MISO=0 | TX=000000000000xxxx RX=000000000000xxxx
+[BIT] t=1445 ns word=2 bit[3] MOSI=0 MISO=0 | TX=0000000000000xxx RX=0000000000000xxx
+[BIT] t=1485 ns word=2 bit[2] MOSI=0 MISO=0 | TX=00000000000000xx RX=00000000000000xx
+[BIT] t=1525 ns word=2 bit[1] MOSI=0 MISO=0 | TX=000000000000000x RX=000000000000000x
+[BIT] t=1565 ns word=2 bit[0] MOSI=0 MISO=0 | TX=0000000000000000 RX=0000000000000000
+[RX]  t=1606 ns word=2 MOSI=0x0000 MISO=0x0000 rx_data=0x0000 SS_n=0 OK
+[END] t=1660 ns word=2 resposta consumida
+
+[TX]  t=1675 ns word=3 TX=0x0000 RX_esperado=0x1210 last=1
+[BIT] t=1705 ns word=3 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=1745 ns word=3 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=1785 ns word=3 bit[13] MOSI=0 MISO=0 | TX=000xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=1825 ns word=3 bit[12] MOSI=0 MISO=1 | TX=0000xxxxxxxxxxxx RX=0001xxxxxxxxxxxx
+[BIT] t=1865 ns word=3 bit[11] MOSI=0 MISO=0 | TX=00000xxxxxxxxxxx RX=00010xxxxxxxxxxx
+[BIT] t=1905 ns word=3 bit[10] MOSI=0 MISO=0 | TX=000000xxxxxxxxxx RX=000100xxxxxxxxxx
+[BIT] t=1945 ns word=3 bit[9] MOSI=0 MISO=1 | TX=0000000xxxxxxxxx RX=0001001xxxxxxxxx
+[BIT] t=1985 ns word=3 bit[8] MOSI=0 MISO=0 | TX=00000000xxxxxxxx RX=00010010xxxxxxxx
+[BIT] t=2025 ns word=3 bit[7] MOSI=0 MISO=0 | TX=000000000xxxxxxx RX=000100100xxxxxxx
+[BIT] t=2065 ns word=3 bit[6] MOSI=0 MISO=0 | TX=0000000000xxxxxx RX=0001001000xxxxxx
+[BIT] t=2105 ns word=3 bit[5] MOSI=0 MISO=0 | TX=00000000000xxxxx RX=00010010000xxxxx
+[BIT] t=2145 ns word=3 bit[4] MOSI=0 MISO=1 | TX=000000000000xxxx RX=000100100001xxxx
+[BIT] t=2185 ns word=3 bit[3] MOSI=0 MISO=0 | TX=0000000000000xxx RX=0001001000010xxx
+[BIT] t=2225 ns word=3 bit[2] MOSI=0 MISO=0 | TX=00000000000000xx RX=00010010000100xx
+[BIT] t=2265 ns word=3 bit[1] MOSI=0 MISO=0 | TX=000000000000000x RX=000100100001000x
+[BIT] t=2305 ns word=3 bit[0] MOSI=0 MISO=0 | TX=0000000000000000 RX=0001001000010000
+[RX]  t=2346 ns word=3 MOSI=0x0000 MISO=0x1210 rx_data=0x1210 SS_n=1 OK
+[END] t=2380 ns word=3 resposta consumida
+
+--- 24 palavras pseudoaleatorias ---
+[TX]  t=2395 ns word=4 TX=0x5ac8 RX_esperado=0x92c0 last=1
+[BIT] t=2425 ns word=4 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=2465 ns word=4 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=2505 ns word=4 bit[13] MOSI=0 MISO=0 | TX=010xxxxxxxxxxxxx RX=100xxxxxxxxxxxxx
+[BIT] t=2545 ns word=4 bit[12] MOSI=1 MISO=1 | TX=0101xxxxxxxxxxxx RX=1001xxxxxxxxxxxx
+[BIT] t=2585 ns word=4 bit[11] MOSI=1 MISO=0 | TX=01011xxxxxxxxxxx RX=10010xxxxxxxxxxx
+[BIT] t=2625 ns word=4 bit[10] MOSI=0 MISO=0 | TX=010110xxxxxxxxxx RX=100100xxxxxxxxxx
+[BIT] t=2665 ns word=4 bit[9] MOSI=1 MISO=1 | TX=0101101xxxxxxxxx RX=1001001xxxxxxxxx
+[BIT] t=2705 ns word=4 bit[8] MOSI=0 MISO=0 | TX=01011010xxxxxxxx RX=10010010xxxxxxxx
+[BIT] t=2745 ns word=4 bit[7] MOSI=1 MISO=1 | TX=010110101xxxxxxx RX=100100101xxxxxxx
+[BIT] t=2785 ns word=4 bit[6] MOSI=1 MISO=1 | TX=0101101011xxxxxx RX=1001001011xxxxxx
+[BIT] t=2825 ns word=4 bit[5] MOSI=0 MISO=0 | TX=01011010110xxxxx RX=10010010110xxxxx
+[BIT] t=2865 ns word=4 bit[4] MOSI=0 MISO=0 | TX=010110101100xxxx RX=100100101100xxxx
+[BIT] t=2905 ns word=4 bit[3] MOSI=1 MISO=0 | TX=0101101011001xxx RX=1001001011000xxx
+[BIT] t=2945 ns word=4 bit[2] MOSI=0 MISO=0 | TX=01011010110010xx RX=10010010110000xx
+[BIT] t=2985 ns word=4 bit[1] MOSI=0 MISO=0 | TX=010110101100100x RX=100100101100000x
+[BIT] t=3025 ns word=4 bit[0] MOSI=0 MISO=0 | TX=0101101011001000 RX=1001001011000000
+[RX]  t=3066 ns word=4 MOSI=0x5ac8 MISO=0x92c0 rx_data=0x92c0 SS_n=1 OK
+[END] t=3080 ns word=4 resposta consumida
+
+[TX]  t=3095 ns word=5 TX=0x3f87 RX_esperado=0x31e7 last=1
+[BIT] t=3125 ns word=5 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=3165 ns word=5 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=3205 ns word=5 bit[13] MOSI=1 MISO=1 | TX=001xxxxxxxxxxxxx RX=001xxxxxxxxxxxxx
+[BIT] t=3245 ns word=5 bit[12] MOSI=1 MISO=1 | TX=0011xxxxxxxxxxxx RX=0011xxxxxxxxxxxx
+[BIT] t=3285 ns word=5 bit[11] MOSI=1 MISO=0 | TX=00111xxxxxxxxxxx RX=00110xxxxxxxxxxx
+[BIT] t=3325 ns word=5 bit[10] MOSI=1 MISO=0 | TX=001111xxxxxxxxxx RX=001100xxxxxxxxxx
+[BIT] t=3365 ns word=5 bit[9] MOSI=1 MISO=0 | TX=0011111xxxxxxxxx RX=0011000xxxxxxxxx
+[BIT] t=3405 ns word=5 bit[8] MOSI=1 MISO=1 | TX=00111111xxxxxxxx RX=00110001xxxxxxxx
+[BIT] t=3445 ns word=5 bit[7] MOSI=1 MISO=1 | TX=001111111xxxxxxx RX=001100011xxxxxxx
+[BIT] t=3485 ns word=5 bit[6] MOSI=0 MISO=1 | TX=0011111110xxxxxx RX=0011000111xxxxxx
+[BIT] t=3525 ns word=5 bit[5] MOSI=0 MISO=1 | TX=00111111100xxxxx RX=00110001111xxxxx
+[BIT] t=3565 ns word=5 bit[4] MOSI=0 MISO=0 | TX=001111111000xxxx RX=001100011110xxxx
+[BIT] t=3605 ns word=5 bit[3] MOSI=0 MISO=0 | TX=0011111110000xxx RX=0011000111100xxx
+[BIT] t=3645 ns word=5 bit[2] MOSI=1 MISO=1 | TX=00111111100001xx RX=00110001111001xx
+[BIT] t=3685 ns word=5 bit[1] MOSI=1 MISO=1 | TX=001111111000011x RX=001100011110011x
+[BIT] t=3725 ns word=5 bit[0] MOSI=1 MISO=1 | TX=0011111110000111 RX=0011000111100111
+[RX]  t=3766 ns word=5 MOSI=0x3f87 MISO=0x31e7 rx_data=0x31e7 SS_n=1 OK
+[END] t=3790 ns word=5 resposta consumida
+
+[TX]  t=3805 ns word=6 TX=0xf73a RX_esperado=0x1cab last=1
+[BIT] t=3835 ns word=6 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=3875 ns word=6 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=3915 ns word=6 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=3955 ns word=6 bit[12] MOSI=1 MISO=1 | TX=1111xxxxxxxxxxxx RX=0001xxxxxxxxxxxx
+[BIT] t=3995 ns word=6 bit[11] MOSI=0 MISO=1 | TX=11110xxxxxxxxxxx RX=00011xxxxxxxxxxx
+[BIT] t=4035 ns word=6 bit[10] MOSI=1 MISO=1 | TX=111101xxxxxxxxxx RX=000111xxxxxxxxxx
+[BIT] t=4075 ns word=6 bit[9] MOSI=1 MISO=0 | TX=1111011xxxxxxxxx RX=0001110xxxxxxxxx
+[BIT] t=4115 ns word=6 bit[8] MOSI=1 MISO=0 | TX=11110111xxxxxxxx RX=00011100xxxxxxxx
+[BIT] t=4155 ns word=6 bit[7] MOSI=0 MISO=1 | TX=111101110xxxxxxx RX=000111001xxxxxxx
+[BIT] t=4195 ns word=6 bit[6] MOSI=0 MISO=0 | TX=1111011100xxxxxx RX=0001110010xxxxxx
+[BIT] t=4235 ns word=6 bit[5] MOSI=1 MISO=1 | TX=11110111001xxxxx RX=00011100101xxxxx
+[BIT] t=4275 ns word=6 bit[4] MOSI=1 MISO=0 | TX=111101110011xxxx RX=000111001010xxxx
+[BIT] t=4315 ns word=6 bit[3] MOSI=1 MISO=1 | TX=1111011100111xxx RX=0001110010101xxx
+[BIT] t=4355 ns word=6 bit[2] MOSI=0 MISO=0 | TX=11110111001110xx RX=00011100101010xx
+[BIT] t=4395 ns word=6 bit[1] MOSI=1 MISO=1 | TX=111101110011101x RX=000111001010101x
+[BIT] t=4435 ns word=6 bit[0] MOSI=0 MISO=1 | TX=1111011100111010 RX=0001110010101011
+[RX]  t=4476 ns word=6 MOSI=0xf73a MISO=0x1cab rx_data=0x1cab SS_n=1 OK
+[END] t=4510 ns word=6 resposta consumida
+
+[TX]  t=4525 ns word=7 TX=0x9d51 RX_esperado=0x5a55 last=1
+[BIT] t=4555 ns word=7 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=4595 ns word=7 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=4635 ns word=7 bit[13] MOSI=0 MISO=0 | TX=100xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=4675 ns word=7 bit[12] MOSI=1 MISO=1 | TX=1001xxxxxxxxxxxx RX=0101xxxxxxxxxxxx
+[BIT] t=4715 ns word=7 bit[11] MOSI=1 MISO=1 | TX=10011xxxxxxxxxxx RX=01011xxxxxxxxxxx
+[BIT] t=4755 ns word=7 bit[10] MOSI=1 MISO=0 | TX=100111xxxxxxxxxx RX=010110xxxxxxxxxx
+[BIT] t=4795 ns word=7 bit[9] MOSI=0 MISO=1 | TX=1001110xxxxxxxxx RX=0101101xxxxxxxxx
+[BIT] t=4835 ns word=7 bit[8] MOSI=1 MISO=0 | TX=10011101xxxxxxxx RX=01011010xxxxxxxx
+[BIT] t=4875 ns word=7 bit[7] MOSI=0 MISO=0 | TX=100111010xxxxxxx RX=010110100xxxxxxx
+[BIT] t=4915 ns word=7 bit[6] MOSI=1 MISO=1 | TX=1001110101xxxxxx RX=0101101001xxxxxx
+[BIT] t=4955 ns word=7 bit[5] MOSI=0 MISO=0 | TX=10011101010xxxxx RX=01011010010xxxxx
+[BIT] t=4995 ns word=7 bit[4] MOSI=1 MISO=1 | TX=100111010101xxxx RX=010110100101xxxx
+[BIT] t=5035 ns word=7 bit[3] MOSI=0 MISO=0 | TX=1001110101010xxx RX=0101101001010xxx
+[BIT] t=5075 ns word=7 bit[2] MOSI=0 MISO=1 | TX=10011101010100xx RX=01011010010101xx
+[BIT] t=5115 ns word=7 bit[1] MOSI=0 MISO=0 | TX=100111010101000x RX=010110100101010x
+[BIT] t=5155 ns word=7 bit[0] MOSI=1 MISO=1 | TX=1001110101010001 RX=0101101001010101
+[RX]  t=5196 ns word=7 MOSI=0x9d51 MISO=0x5a55 rx_data=0x5a55 SS_n=1 OK
+[END] t=5240 ns word=7 resposta consumida
+
+[TX]  t=5255 ns word=8 TX=0x367c RX_esperado=0x4c5f last=1
+[BIT] t=5285 ns word=8 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=5325 ns word=8 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=5365 ns word=8 bit[13] MOSI=1 MISO=0 | TX=001xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=5405 ns word=8 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=0100xxxxxxxxxxxx
+[BIT] t=5445 ns word=8 bit[11] MOSI=0 MISO=1 | TX=00110xxxxxxxxxxx RX=01001xxxxxxxxxxx
+[BIT] t=5485 ns word=8 bit[10] MOSI=1 MISO=1 | TX=001101xxxxxxxxxx RX=010011xxxxxxxxxx
+[BIT] t=5525 ns word=8 bit[9] MOSI=1 MISO=0 | TX=0011011xxxxxxxxx RX=0100110xxxxxxxxx
+[BIT] t=5565 ns word=8 bit[8] MOSI=0 MISO=0 | TX=00110110xxxxxxxx RX=01001100xxxxxxxx
+[BIT] t=5605 ns word=8 bit[7] MOSI=0 MISO=0 | TX=001101100xxxxxxx RX=010011000xxxxxxx
+[BIT] t=5645 ns word=8 bit[6] MOSI=1 MISO=1 | TX=0011011001xxxxxx RX=0100110001xxxxxx
+[BIT] t=5685 ns word=8 bit[5] MOSI=1 MISO=0 | TX=00110110011xxxxx RX=01001100010xxxxx
+[BIT] t=5725 ns word=8 bit[4] MOSI=1 MISO=1 | TX=001101100111xxxx RX=010011000101xxxx
+[BIT] t=5765 ns word=8 bit[3] MOSI=1 MISO=1 | TX=0011011001111xxx RX=0100110001011xxx
+[BIT] t=5805 ns word=8 bit[2] MOSI=1 MISO=1 | TX=00110110011111xx RX=01001100010111xx
+[BIT] t=5845 ns word=8 bit[1] MOSI=0 MISO=1 | TX=001101100111110x RX=010011000101111x
+[BIT] t=5885 ns word=8 bit[0] MOSI=0 MISO=1 | TX=0011011001111100 RX=0100110001011111
+[RX]  t=5926 ns word=8 MOSI=0x367c MISO=0x4c5f rx_data=0x4c5f SS_n=1 OK
+[END] t=5940 ns word=8 resposta consumida
+
+[TX]  t=5955 ns word=9 TX=0x1fab RX_esperado=0x5f16 last=1
+[BIT] t=5985 ns word=9 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=6025 ns word=9 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=6065 ns word=9 bit[13] MOSI=0 MISO=0 | TX=000xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=6105 ns word=9 bit[12] MOSI=1 MISO=1 | TX=0001xxxxxxxxxxxx RX=0101xxxxxxxxxxxx
+[BIT] t=6145 ns word=9 bit[11] MOSI=1 MISO=1 | TX=00011xxxxxxxxxxx RX=01011xxxxxxxxxxx
+[BIT] t=6185 ns word=9 bit[10] MOSI=1 MISO=1 | TX=000111xxxxxxxxxx RX=010111xxxxxxxxxx
+[BIT] t=6225 ns word=9 bit[9] MOSI=1 MISO=1 | TX=0001111xxxxxxxxx RX=0101111xxxxxxxxx
+[BIT] t=6265 ns word=9 bit[8] MOSI=1 MISO=1 | TX=00011111xxxxxxxx RX=01011111xxxxxxxx
+[BIT] t=6305 ns word=9 bit[7] MOSI=1 MISO=0 | TX=000111111xxxxxxx RX=010111110xxxxxxx
+[BIT] t=6345 ns word=9 bit[6] MOSI=0 MISO=0 | TX=0001111110xxxxxx RX=0101111100xxxxxx
+[BIT] t=6385 ns word=9 bit[5] MOSI=1 MISO=0 | TX=00011111101xxxxx RX=01011111000xxxxx
+[BIT] t=6425 ns word=9 bit[4] MOSI=0 MISO=1 | TX=000111111010xxxx RX=010111110001xxxx
+[BIT] t=6465 ns word=9 bit[3] MOSI=1 MISO=0 | TX=0001111110101xxx RX=0101111100010xxx
+[BIT] t=6505 ns word=9 bit[2] MOSI=0 MISO=1 | TX=00011111101010xx RX=01011111000101xx
+[BIT] t=6545 ns word=9 bit[1] MOSI=1 MISO=1 | TX=000111111010101x RX=010111110001011x
+[BIT] t=6585 ns word=9 bit[0] MOSI=1 MISO=0 | TX=0001111110101011 RX=0101111100010110
+[RX]  t=6626 ns word=9 MOSI=0x1fab MISO=0x5f16 rx_data=0x5f16 SS_n=1 OK
+[END] t=6650 ns word=9 resposta consumida
+
+[TX]  t=6665 ns word=10 TX=0xb10e RX_esperado=0xf8df last=1
+[BIT] t=6695 ns word=10 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=6735 ns word=10 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=6775 ns word=10 bit[13] MOSI=1 MISO=1 | TX=101xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=6815 ns word=10 bit[12] MOSI=1 MISO=1 | TX=1011xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=6855 ns word=10 bit[11] MOSI=0 MISO=1 | TX=10110xxxxxxxxxxx RX=11111xxxxxxxxxxx
+[BIT] t=6895 ns word=10 bit[10] MOSI=0 MISO=0 | TX=101100xxxxxxxxxx RX=111110xxxxxxxxxx
+[BIT] t=6935 ns word=10 bit[9] MOSI=0 MISO=0 | TX=1011000xxxxxxxxx RX=1111100xxxxxxxxx
+[BIT] t=6975 ns word=10 bit[8] MOSI=1 MISO=0 | TX=10110001xxxxxxxx RX=11111000xxxxxxxx
+[BIT] t=7015 ns word=10 bit[7] MOSI=0 MISO=1 | TX=101100010xxxxxxx RX=111110001xxxxxxx
+[BIT] t=7055 ns word=10 bit[6] MOSI=0 MISO=1 | TX=1011000100xxxxxx RX=1111100011xxxxxx
+[BIT] t=7095 ns word=10 bit[5] MOSI=0 MISO=0 | TX=10110001000xxxxx RX=11111000110xxxxx
+[BIT] t=7135 ns word=10 bit[4] MOSI=0 MISO=1 | TX=101100010000xxxx RX=111110001101xxxx
+[BIT] t=7175 ns word=10 bit[3] MOSI=1 MISO=1 | TX=1011000100001xxx RX=1111100011011xxx
+[BIT] t=7215 ns word=10 bit[2] MOSI=1 MISO=1 | TX=10110001000011xx RX=11111000110111xx
+[BIT] t=7255 ns word=10 bit[1] MOSI=1 MISO=1 | TX=101100010000111x RX=111110001101111x
+[BIT] t=7295 ns word=10 bit[0] MOSI=0 MISO=1 | TX=1011000100001110 RX=1111100011011111
+[RX]  t=7336 ns word=10 MOSI=0xb10e MISO=0xf8df rx_data=0xf8df SS_n=1 OK
+[END] t=7370 ns word=10 resposta consumida
+
+[TX]  t=7385 ns word=11 TX=0x8515 RX_esperado=0x4ab4 last=1
+[BIT] t=7415 ns word=11 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=7455 ns word=11 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=7495 ns word=11 bit[13] MOSI=0 MISO=0 | TX=100xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=7535 ns word=11 bit[12] MOSI=0 MISO=0 | TX=1000xxxxxxxxxxxx RX=0100xxxxxxxxxxxx
+[BIT] t=7575 ns word=11 bit[11] MOSI=0 MISO=1 | TX=10000xxxxxxxxxxx RX=01001xxxxxxxxxxx
+[BIT] t=7615 ns word=11 bit[10] MOSI=1 MISO=0 | TX=100001xxxxxxxxxx RX=010010xxxxxxxxxx
+[BIT] t=7655 ns word=11 bit[9] MOSI=0 MISO=1 | TX=1000010xxxxxxxxx RX=0100101xxxxxxxxx
+[BIT] t=7695 ns word=11 bit[8] MOSI=1 MISO=0 | TX=10000101xxxxxxxx RX=01001010xxxxxxxx
+[BIT] t=7735 ns word=11 bit[7] MOSI=0 MISO=1 | TX=100001010xxxxxxx RX=010010101xxxxxxx
+[BIT] t=7775 ns word=11 bit[6] MOSI=0 MISO=0 | TX=1000010100xxxxxx RX=0100101010xxxxxx
+[BIT] t=7815 ns word=11 bit[5] MOSI=0 MISO=1 | TX=10000101000xxxxx RX=01001010101xxxxx
+[BIT] t=7855 ns word=11 bit[4] MOSI=1 MISO=1 | TX=100001010001xxxx RX=010010101011xxxx
+[BIT] t=7895 ns word=11 bit[3] MOSI=0 MISO=0 | TX=1000010100010xxx RX=0100101010110xxx
+[BIT] t=7935 ns word=11 bit[2] MOSI=1 MISO=1 | TX=10000101000101xx RX=01001010101101xx
+[BIT] t=7975 ns word=11 bit[1] MOSI=0 MISO=0 | TX=100001010001010x RX=010010101011010x
+[BIT] t=8015 ns word=11 bit[0] MOSI=1 MISO=0 | TX=1000010100010101 RX=0100101010110100
+[RX]  t=8056 ns word=11 MOSI=0x8515 MISO=0x4ab4 rx_data=0x4ab4 SS_n=1 OK
+[END] t=8100 ns word=11 resposta consumida
+
+[TX]  t=8115 ns word=12 TX=0x1370 RX_esperado=0xf3ad last=1
+[BIT] t=8145 ns word=12 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=8185 ns word=12 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=8225 ns word=12 bit[13] MOSI=0 MISO=1 | TX=000xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=8265 ns word=12 bit[12] MOSI=1 MISO=1 | TX=0001xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=8305 ns word=12 bit[11] MOSI=0 MISO=0 | TX=00010xxxxxxxxxxx RX=11110xxxxxxxxxxx
+[BIT] t=8345 ns word=12 bit[10] MOSI=0 MISO=0 | TX=000100xxxxxxxxxx RX=111100xxxxxxxxxx
+[BIT] t=8385 ns word=12 bit[9] MOSI=1 MISO=1 | TX=0001001xxxxxxxxx RX=1111001xxxxxxxxx
+[BIT] t=8425 ns word=12 bit[8] MOSI=1 MISO=1 | TX=00010011xxxxxxxx RX=11110011xxxxxxxx
+[BIT] t=8465 ns word=12 bit[7] MOSI=0 MISO=1 | TX=000100110xxxxxxx RX=111100111xxxxxxx
+[BIT] t=8505 ns word=12 bit[6] MOSI=1 MISO=0 | TX=0001001101xxxxxx RX=1111001110xxxxxx
+[BIT] t=8545 ns word=12 bit[5] MOSI=1 MISO=1 | TX=00010011011xxxxx RX=11110011101xxxxx
+[BIT] t=8585 ns word=12 bit[4] MOSI=1 MISO=0 | TX=000100110111xxxx RX=111100111010xxxx
+[BIT] t=8625 ns word=12 bit[3] MOSI=0 MISO=1 | TX=0001001101110xxx RX=1111001110101xxx
+[BIT] t=8665 ns word=12 bit[2] MOSI=0 MISO=1 | TX=00010011011100xx RX=11110011101011xx
+[BIT] t=8705 ns word=12 bit[1] MOSI=0 MISO=0 | TX=000100110111000x RX=111100111010110x
+[BIT] t=8745 ns word=12 bit[0] MOSI=0 MISO=1 | TX=0001001101110000 RX=1111001110101101
+[RX]  t=8786 ns word=12 MOSI=0x1370 MISO=0xf3ad rx_data=0xf3ad SS_n=1 OK
+[END] t=8800 ns word=12 resposta consumida
+
+[TX]  t=8815 ns word=13 TX=0x900f RX_esperado=0x77e7 last=1
+[BIT] t=8845 ns word=13 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=8885 ns word=13 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=8925 ns word=13 bit[13] MOSI=0 MISO=1 | TX=100xxxxxxxxxxxxx RX=011xxxxxxxxxxxxx
+[BIT] t=8965 ns word=13 bit[12] MOSI=1 MISO=1 | TX=1001xxxxxxxxxxxx RX=0111xxxxxxxxxxxx
+[BIT] t=9005 ns word=13 bit[11] MOSI=0 MISO=0 | TX=10010xxxxxxxxxxx RX=01110xxxxxxxxxxx
+[BIT] t=9045 ns word=13 bit[10] MOSI=0 MISO=1 | TX=100100xxxxxxxxxx RX=011101xxxxxxxxxx
+[BIT] t=9085 ns word=13 bit[9] MOSI=0 MISO=1 | TX=1001000xxxxxxxxx RX=0111011xxxxxxxxx
+[BIT] t=9125 ns word=13 bit[8] MOSI=0 MISO=1 | TX=10010000xxxxxxxx RX=01110111xxxxxxxx
+[BIT] t=9165 ns word=13 bit[7] MOSI=0 MISO=1 | TX=100100000xxxxxxx RX=011101111xxxxxxx
+[BIT] t=9205 ns word=13 bit[6] MOSI=0 MISO=1 | TX=1001000000xxxxxx RX=0111011111xxxxxx
+[BIT] t=9245 ns word=13 bit[5] MOSI=0 MISO=1 | TX=10010000000xxxxx RX=01110111111xxxxx
+[BIT] t=9285 ns word=13 bit[4] MOSI=0 MISO=0 | TX=100100000000xxxx RX=011101111110xxxx
+[BIT] t=9325 ns word=13 bit[3] MOSI=1 MISO=0 | TX=1001000000001xxx RX=0111011111100xxx
+[BIT] t=9365 ns word=13 bit[2] MOSI=1 MISO=1 | TX=10010000000011xx RX=01110111111001xx
+[BIT] t=9405 ns word=13 bit[1] MOSI=1 MISO=1 | TX=100100000000111x RX=011101111110011x
+[BIT] t=9445 ns word=13 bit[0] MOSI=1 MISO=1 | TX=1001000000001111 RX=0111011111100111
+[RX]  t=9486 ns word=13 MOSI=0x900f MISO=0x77e7 rx_data=0x77e7 SS_n=1 OK
+[END] t=9510 ns word=13 resposta consumida
+
+[TX]  t=9525 ns word=14 TX=0x3e22 RX_esperado=0xa80e last=1
+[BIT] t=9555 ns word=14 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=9595 ns word=14 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=9635 ns word=14 bit[13] MOSI=1 MISO=1 | TX=001xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=9675 ns word=14 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=9715 ns word=14 bit[11] MOSI=1 MISO=1 | TX=00111xxxxxxxxxxx RX=10101xxxxxxxxxxx
+[BIT] t=9755 ns word=14 bit[10] MOSI=1 MISO=0 | TX=001111xxxxxxxxxx RX=101010xxxxxxxxxx
+[BIT] t=9795 ns word=14 bit[9] MOSI=1 MISO=0 | TX=0011111xxxxxxxxx RX=1010100xxxxxxxxx
+[BIT] t=9835 ns word=14 bit[8] MOSI=0 MISO=0 | TX=00111110xxxxxxxx RX=10101000xxxxxxxx
+[BIT] t=9875 ns word=14 bit[7] MOSI=0 MISO=0 | TX=001111100xxxxxxx RX=101010000xxxxxxx
+[BIT] t=9915 ns word=14 bit[6] MOSI=0 MISO=0 | TX=0011111000xxxxxx RX=1010100000xxxxxx
+[BIT] t=9955 ns word=14 bit[5] MOSI=1 MISO=0 | TX=00111110001xxxxx RX=10101000000xxxxx
+[BIT] t=9995 ns word=14 bit[4] MOSI=0 MISO=0 | TX=001111100010xxxx RX=101010000000xxxx
+[BIT] t=10035 ns word=14 bit[3] MOSI=0 MISO=1 | TX=0011111000100xxx RX=1010100000001xxx
+[BIT] t=10075 ns word=14 bit[2] MOSI=0 MISO=1 | TX=00111110001000xx RX=10101000000011xx
+[BIT] t=10115 ns word=14 bit[1] MOSI=1 MISO=1 | TX=001111100010001x RX=101010000000111x
+[BIT] t=10155 ns word=14 bit[0] MOSI=0 MISO=0 | TX=0011111000100010 RX=1010100000001110
+[RX]  t=10196 ns word=14 MOSI=0x3e22 MISO=0xa80e rx_data=0xa80e SS_n=1 OK
+[END] t=10230 ns word=14 resposta consumida
+
+[TX]  t=10245 ns word=15 TX=0xa719 RX_esperado=0x833b last=1
+[BIT] t=10275 ns word=15 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=10315 ns word=15 bit[14] MOSI=0 MISO=0 | TX=10xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=10355 ns word=15 bit[13] MOSI=1 MISO=0 | TX=101xxxxxxxxxxxxx RX=100xxxxxxxxxxxxx
+[BIT] t=10395 ns word=15 bit[12] MOSI=0 MISO=0 | TX=1010xxxxxxxxxxxx RX=1000xxxxxxxxxxxx
+[BIT] t=10435 ns word=15 bit[11] MOSI=0 MISO=0 | TX=10100xxxxxxxxxxx RX=10000xxxxxxxxxxx
+[BIT] t=10475 ns word=15 bit[10] MOSI=1 MISO=0 | TX=101001xxxxxxxxxx RX=100000xxxxxxxxxx
+[BIT] t=10515 ns word=15 bit[9] MOSI=1 MISO=1 | TX=1010011xxxxxxxxx RX=1000001xxxxxxxxx
+[BIT] t=10555 ns word=15 bit[8] MOSI=1 MISO=1 | TX=10100111xxxxxxxx RX=10000011xxxxxxxx
+[BIT] t=10595 ns word=15 bit[7] MOSI=0 MISO=0 | TX=101001110xxxxxxx RX=100000110xxxxxxx
+[BIT] t=10635 ns word=15 bit[6] MOSI=0 MISO=0 | TX=1010011100xxxxxx RX=1000001100xxxxxx
+[BIT] t=10675 ns word=15 bit[5] MOSI=0 MISO=1 | TX=10100111000xxxxx RX=10000011001xxxxx
+[BIT] t=10715 ns word=15 bit[4] MOSI=1 MISO=1 | TX=101001110001xxxx RX=100000110011xxxx
+[BIT] t=10755 ns word=15 bit[3] MOSI=1 MISO=1 | TX=1010011100011xxx RX=1000001100111xxx
+[BIT] t=10795 ns word=15 bit[2] MOSI=0 MISO=0 | TX=10100111000110xx RX=10000011001110xx
+[BIT] t=10835 ns word=15 bit[1] MOSI=0 MISO=1 | TX=101001110001100x RX=100000110011101x
+[BIT] t=10875 ns word=15 bit[0] MOSI=1 MISO=1 | TX=1010011100011001 RX=1000001100111011
+[RX]  t=10916 ns word=15 MOSI=0xa719 MISO=0x833b rx_data=0x833b SS_n=1 OK
+[END] t=10960 ns word=15 resposta consumida
+
+[TX]  t=10975 ns word=16 TX=0x65a4 RX_esperado=0xfc7b last=1
+[BIT] t=11005 ns word=16 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=11045 ns word=16 bit[14] MOSI=1 MISO=1 | TX=01xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=11085 ns word=16 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=11125 ns word=16 bit[12] MOSI=0 MISO=1 | TX=0110xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=11165 ns word=16 bit[11] MOSI=0 MISO=1 | TX=01100xxxxxxxxxxx RX=11111xxxxxxxxxxx
+[BIT] t=11205 ns word=16 bit[10] MOSI=1 MISO=1 | TX=011001xxxxxxxxxx RX=111111xxxxxxxxxx
+[BIT] t=11245 ns word=16 bit[9] MOSI=0 MISO=0 | TX=0110010xxxxxxxxx RX=1111110xxxxxxxxx
+[BIT] t=11285 ns word=16 bit[8] MOSI=1 MISO=0 | TX=01100101xxxxxxxx RX=11111100xxxxxxxx
+[BIT] t=11325 ns word=16 bit[7] MOSI=1 MISO=0 | TX=011001011xxxxxxx RX=111111000xxxxxxx
+[BIT] t=11365 ns word=16 bit[6] MOSI=0 MISO=1 | TX=0110010110xxxxxx RX=1111110001xxxxxx
+[BIT] t=11405 ns word=16 bit[5] MOSI=1 MISO=1 | TX=01100101101xxxxx RX=11111100011xxxxx
+[BIT] t=11445 ns word=16 bit[4] MOSI=0 MISO=1 | TX=011001011010xxxx RX=111111000111xxxx
+[BIT] t=11485 ns word=16 bit[3] MOSI=0 MISO=1 | TX=0110010110100xxx RX=1111110001111xxx
+[BIT] t=11525 ns word=16 bit[2] MOSI=1 MISO=0 | TX=01100101101001xx RX=11111100011110xx
+[BIT] t=11565 ns word=16 bit[1] MOSI=0 MISO=1 | TX=011001011010010x RX=111111000111101x
+[BIT] t=11605 ns word=16 bit[0] MOSI=0 MISO=1 | TX=0110010110100100 RX=1111110001111011
+[RX]  t=11646 ns word=16 MOSI=0x65a4 MISO=0xfc7b rx_data=0xfc7b SS_n=1 OK
+[END] t=11660 ns word=16 resposta consumida
+
+[TX]  t=11675 ns word=17 TX=0x74b3 RX_esperado=0x2636 last=1
+[BIT] t=11705 ns word=17 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=11745 ns word=17 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=11785 ns word=17 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=001xxxxxxxxxxxxx
+[BIT] t=11825 ns word=17 bit[12] MOSI=1 MISO=0 | TX=0111xxxxxxxxxxxx RX=0010xxxxxxxxxxxx
+[BIT] t=11865 ns word=17 bit[11] MOSI=0 MISO=0 | TX=01110xxxxxxxxxxx RX=00100xxxxxxxxxxx
+[BIT] t=11905 ns word=17 bit[10] MOSI=1 MISO=1 | TX=011101xxxxxxxxxx RX=001001xxxxxxxxxx
+[BIT] t=11945 ns word=17 bit[9] MOSI=0 MISO=1 | TX=0111010xxxxxxxxx RX=0010011xxxxxxxxx
+[BIT] t=11985 ns word=17 bit[8] MOSI=0 MISO=0 | TX=01110100xxxxxxxx RX=00100110xxxxxxxx
+[BIT] t=12025 ns word=17 bit[7] MOSI=1 MISO=0 | TX=011101001xxxxxxx RX=001001100xxxxxxx
+[BIT] t=12065 ns word=17 bit[6] MOSI=0 MISO=0 | TX=0111010010xxxxxx RX=0010011000xxxxxx
+[BIT] t=12105 ns word=17 bit[5] MOSI=1 MISO=1 | TX=01110100101xxxxx RX=00100110001xxxxx
+[BIT] t=12145 ns word=17 bit[4] MOSI=1 MISO=1 | TX=011101001011xxxx RX=001001100011xxxx
+[BIT] t=12185 ns word=17 bit[3] MOSI=0 MISO=0 | TX=0111010010110xxx RX=0010011000110xxx
+[BIT] t=12225 ns word=17 bit[2] MOSI=0 MISO=1 | TX=01110100101100xx RX=00100110001101xx
+[BIT] t=12265 ns word=17 bit[1] MOSI=1 MISO=1 | TX=011101001011001x RX=001001100011011x
+[BIT] t=12305 ns word=17 bit[0] MOSI=1 MISO=0 | TX=0111010010110011 RX=0010011000110110
+[RX]  t=12346 ns word=17 MOSI=0x74b3 MISO=0x2636 rx_data=0x2636 SS_n=1 OK
+[END] t=12370 ns word=17 resposta consumida
+
+[TX]  t=12385 ns word=18 TX=0x3276 RX_esperado=0x452d last=1
+[BIT] t=12415 ns word=18 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=12455 ns word=18 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=12495 ns word=18 bit[13] MOSI=1 MISO=0 | TX=001xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=12535 ns word=18 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=0100xxxxxxxxxxxx
+[BIT] t=12575 ns word=18 bit[11] MOSI=0 MISO=0 | TX=00110xxxxxxxxxxx RX=01000xxxxxxxxxxx
+[BIT] t=12615 ns word=18 bit[10] MOSI=0 MISO=1 | TX=001100xxxxxxxxxx RX=010001xxxxxxxxxx
+[BIT] t=12655 ns word=18 bit[9] MOSI=1 MISO=0 | TX=0011001xxxxxxxxx RX=0100010xxxxxxxxx
+[BIT] t=12695 ns word=18 bit[8] MOSI=0 MISO=1 | TX=00110010xxxxxxxx RX=01000101xxxxxxxx
+[BIT] t=12735 ns word=18 bit[7] MOSI=0 MISO=0 | TX=001100100xxxxxxx RX=010001010xxxxxxx
+[BIT] t=12775 ns word=18 bit[6] MOSI=1 MISO=0 | TX=0011001001xxxxxx RX=0100010100xxxxxx
+[BIT] t=12815 ns word=18 bit[5] MOSI=1 MISO=1 | TX=00110010011xxxxx RX=01000101001xxxxx
+[BIT] t=12855 ns word=18 bit[4] MOSI=1 MISO=0 | TX=001100100111xxxx RX=010001010010xxxx
+[BIT] t=12895 ns word=18 bit[3] MOSI=0 MISO=1 | TX=0011001001110xxx RX=0100010100101xxx
+[BIT] t=12935 ns word=18 bit[2] MOSI=1 MISO=1 | TX=00110010011101xx RX=01000101001011xx
+[BIT] t=12975 ns word=18 bit[1] MOSI=1 MISO=0 | TX=001100100111011x RX=010001010010110x
+[BIT] t=13015 ns word=18 bit[0] MOSI=0 MISO=1 | TX=0011001001110110 RX=0100010100101101
+[RX]  t=13056 ns word=18 MOSI=0x3276 MISO=0x452d rx_data=0x452d SS_n=1 OK
+[END] t=13090 ns word=18 resposta consumida
+
+[TX]  t=13105 ns word=19 TX=0x875d RX_esperado=0xaf5b last=1
+[BIT] t=13135 ns word=19 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=13175 ns word=19 bit[14] MOSI=0 MISO=0 | TX=10xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=13215 ns word=19 bit[13] MOSI=0 MISO=1 | TX=100xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=13255 ns word=19 bit[12] MOSI=0 MISO=0 | TX=1000xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=13295 ns word=19 bit[11] MOSI=0 MISO=1 | TX=10000xxxxxxxxxxx RX=10101xxxxxxxxxxx
+[BIT] t=13335 ns word=19 bit[10] MOSI=1 MISO=1 | TX=100001xxxxxxxxxx RX=101011xxxxxxxxxx
+[BIT] t=13375 ns word=19 bit[9] MOSI=1 MISO=1 | TX=1000011xxxxxxxxx RX=1010111xxxxxxxxx
+[BIT] t=13415 ns word=19 bit[8] MOSI=1 MISO=1 | TX=10000111xxxxxxxx RX=10101111xxxxxxxx
+[BIT] t=13455 ns word=19 bit[7] MOSI=0 MISO=0 | TX=100001110xxxxxxx RX=101011110xxxxxxx
+[BIT] t=13495 ns word=19 bit[6] MOSI=1 MISO=1 | TX=1000011101xxxxxx RX=1010111101xxxxxx
+[BIT] t=13535 ns word=19 bit[5] MOSI=0 MISO=0 | TX=10000111010xxxxx RX=10101111010xxxxx
+[BIT] t=13575 ns word=19 bit[4] MOSI=1 MISO=1 | TX=100001110101xxxx RX=101011110101xxxx
+[BIT] t=13615 ns word=19 bit[3] MOSI=1 MISO=1 | TX=1000011101011xxx RX=1010111101011xxx
+[BIT] t=13655 ns word=19 bit[2] MOSI=1 MISO=0 | TX=10000111010111xx RX=10101111010110xx
+[BIT] t=13695 ns word=19 bit[1] MOSI=0 MISO=1 | TX=100001110101110x RX=101011110101101x
+[BIT] t=13735 ns word=19 bit[0] MOSI=1 MISO=1 | TX=1000011101011101 RX=1010111101011011
+[RX]  t=13776 ns word=19 MOSI=0x875d MISO=0xaf5b rx_data=0xaf5b SS_n=1 OK
+[END] t=13820 ns word=19 resposta consumida
+
+[TX]  t=13835 ns word=20 TX=0xe118 RX_esperado=0xd418 last=1
+[BIT] t=13865 ns word=20 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=13905 ns word=20 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=13945 ns word=20 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=110xxxxxxxxxxxxx
+[BIT] t=13985 ns word=20 bit[12] MOSI=0 MISO=1 | TX=1110xxxxxxxxxxxx RX=1101xxxxxxxxxxxx
+[BIT] t=14025 ns word=20 bit[11] MOSI=0 MISO=0 | TX=11100xxxxxxxxxxx RX=11010xxxxxxxxxxx
+[BIT] t=14065 ns word=20 bit[10] MOSI=0 MISO=1 | TX=111000xxxxxxxxxx RX=110101xxxxxxxxxx
+[BIT] t=14105 ns word=20 bit[9] MOSI=0 MISO=0 | TX=1110000xxxxxxxxx RX=1101010xxxxxxxxx
+[BIT] t=14145 ns word=20 bit[8] MOSI=1 MISO=0 | TX=11100001xxxxxxxx RX=11010100xxxxxxxx
+[BIT] t=14185 ns word=20 bit[7] MOSI=0 MISO=0 | TX=111000010xxxxxxx RX=110101000xxxxxxx
+[BIT] t=14225 ns word=20 bit[6] MOSI=0 MISO=0 | TX=1110000100xxxxxx RX=1101010000xxxxxx
+[BIT] t=14265 ns word=20 bit[5] MOSI=0 MISO=0 | TX=11100001000xxxxx RX=11010100000xxxxx
+[BIT] t=14305 ns word=20 bit[4] MOSI=1 MISO=1 | TX=111000010001xxxx RX=110101000001xxxx
+[BIT] t=14345 ns word=20 bit[3] MOSI=1 MISO=1 | TX=1110000100011xxx RX=1101010000011xxx
+[BIT] t=14385 ns word=20 bit[2] MOSI=0 MISO=0 | TX=11100001000110xx RX=11010100000110xx
+[BIT] t=14425 ns word=20 bit[1] MOSI=0 MISO=0 | TX=111000010001100x RX=110101000001100x
+[BIT] t=14465 ns word=20 bit[0] MOSI=0 MISO=0 | TX=1110000100011000 RX=1101010000011000
+[RX]  t=14506 ns word=20 MOSI=0xe118 MISO=0xd418 rx_data=0xd418 SS_n=1 OK
+[END] t=14520 ns word=20 resposta consumida
+
+[TX]  t=14535 ns word=21 TX=0xf197 RX_esperado=0xe6b9 last=1
+[BIT] t=14565 ns word=21 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=14605 ns word=21 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=14645 ns word=21 bit[13] MOSI=1 MISO=1 | TX=111xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=14685 ns word=21 bit[12] MOSI=1 MISO=0 | TX=1111xxxxxxxxxxxx RX=1110xxxxxxxxxxxx
+[BIT] t=14725 ns word=21 bit[11] MOSI=0 MISO=0 | TX=11110xxxxxxxxxxx RX=11100xxxxxxxxxxx
+[BIT] t=14765 ns word=21 bit[10] MOSI=0 MISO=1 | TX=111100xxxxxxxxxx RX=111001xxxxxxxxxx
+[BIT] t=14805 ns word=21 bit[9] MOSI=0 MISO=1 | TX=1111000xxxxxxxxx RX=1110011xxxxxxxxx
+[BIT] t=14845 ns word=21 bit[8] MOSI=1 MISO=0 | TX=11110001xxxxxxxx RX=11100110xxxxxxxx
+[BIT] t=14885 ns word=21 bit[7] MOSI=1 MISO=1 | TX=111100011xxxxxxx RX=111001101xxxxxxx
+[BIT] t=14925 ns word=21 bit[6] MOSI=0 MISO=0 | TX=1111000110xxxxxx RX=1110011010xxxxxx
+[BIT] t=14965 ns word=21 bit[5] MOSI=0 MISO=1 | TX=11110001100xxxxx RX=11100110101xxxxx
+[BIT] t=15005 ns word=21 bit[4] MOSI=1 MISO=1 | TX=111100011001xxxx RX=111001101011xxxx
+[BIT] t=15045 ns word=21 bit[3] MOSI=0 MISO=1 | TX=1111000110010xxx RX=1110011010111xxx
+[BIT] t=15085 ns word=21 bit[2] MOSI=1 MISO=0 | TX=11110001100101xx RX=11100110101110xx
+[BIT] t=15125 ns word=21 bit[1] MOSI=1 MISO=0 | TX=111100011001011x RX=111001101011100x
+[BIT] t=15165 ns word=21 bit[0] MOSI=1 MISO=1 | TX=1111000110010111 RX=1110011010111001
+[RX]  t=15206 ns word=21 MOSI=0xf197 MISO=0xe6b9 rx_data=0xe6b9 SS_n=1 OK
+[END] t=15230 ns word=21 resposta consumida
+
+[TX]  t=15245 ns word=22 TX=0x620a RX_esperado=0xa1e1 last=1
+[BIT] t=15275 ns word=22 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=15315 ns word=22 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=15355 ns word=22 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=15395 ns word=22 bit[12] MOSI=0 MISO=0 | TX=0110xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=15435 ns word=22 bit[11] MOSI=0 MISO=0 | TX=01100xxxxxxxxxxx RX=10100xxxxxxxxxxx
+[BIT] t=15475 ns word=22 bit[10] MOSI=0 MISO=0 | TX=011000xxxxxxxxxx RX=101000xxxxxxxxxx
+[BIT] t=15515 ns word=22 bit[9] MOSI=1 MISO=0 | TX=0110001xxxxxxxxx RX=1010000xxxxxxxxx
+[BIT] t=15555 ns word=22 bit[8] MOSI=0 MISO=1 | TX=01100010xxxxxxxx RX=10100001xxxxxxxx
+[BIT] t=15595 ns word=22 bit[7] MOSI=0 MISO=1 | TX=011000100xxxxxxx RX=101000011xxxxxxx
+[BIT] t=15635 ns word=22 bit[6] MOSI=0 MISO=1 | TX=0110001000xxxxxx RX=1010000111xxxxxx
+[BIT] t=15675 ns word=22 bit[5] MOSI=0 MISO=1 | TX=01100010000xxxxx RX=10100001111xxxxx
+[BIT] t=15715 ns word=22 bit[4] MOSI=0 MISO=0 | TX=011000100000xxxx RX=101000011110xxxx
+[BIT] t=15755 ns word=22 bit[3] MOSI=1 MISO=0 | TX=0110001000001xxx RX=1010000111100xxx
+[BIT] t=15795 ns word=22 bit[2] MOSI=0 MISO=0 | TX=01100010000010xx RX=10100001111000xx
+[BIT] t=15835 ns word=22 bit[1] MOSI=1 MISO=0 | TX=011000100000101x RX=101000011110000x
+[BIT] t=15875 ns word=22 bit[0] MOSI=0 MISO=1 | TX=0110001000001010 RX=1010000111100001
+[RX]  t=15916 ns word=22 MOSI=0x620a MISO=0xa1e1 rx_data=0xa1e1 SS_n=1 OK
+[END] t=15950 ns word=22 resposta consumida
+
+[TX]  t=15965 ns word=23 TX=0xe9e1 RX_esperado=0xd4ea last=1
+[BIT] t=15995 ns word=23 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=16035 ns word=23 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=16075 ns word=23 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=110xxxxxxxxxxxxx
+[BIT] t=16115 ns word=23 bit[12] MOSI=0 MISO=1 | TX=1110xxxxxxxxxxxx RX=1101xxxxxxxxxxxx
+[BIT] t=16155 ns word=23 bit[11] MOSI=1 MISO=0 | TX=11101xxxxxxxxxxx RX=11010xxxxxxxxxxx
+[BIT] t=16195 ns word=23 bit[10] MOSI=0 MISO=1 | TX=111010xxxxxxxxxx RX=110101xxxxxxxxxx
+[BIT] t=16235 ns word=23 bit[9] MOSI=0 MISO=0 | TX=1110100xxxxxxxxx RX=1101010xxxxxxxxx
+[BIT] t=16275 ns word=23 bit[8] MOSI=1 MISO=0 | TX=11101001xxxxxxxx RX=11010100xxxxxxxx
+[BIT] t=16315 ns word=23 bit[7] MOSI=1 MISO=1 | TX=111010011xxxxxxx RX=110101001xxxxxxx
+[BIT] t=16355 ns word=23 bit[6] MOSI=1 MISO=1 | TX=1110100111xxxxxx RX=1101010011xxxxxx
+[BIT] t=16395 ns word=23 bit[5] MOSI=1 MISO=1 | TX=11101001111xxxxx RX=11010100111xxxxx
+[BIT] t=16435 ns word=23 bit[4] MOSI=0 MISO=0 | TX=111010011110xxxx RX=110101001110xxxx
+[BIT] t=16475 ns word=23 bit[3] MOSI=0 MISO=1 | TX=1110100111100xxx RX=1101010011101xxx
+[BIT] t=16515 ns word=23 bit[2] MOSI=0 MISO=0 | TX=11101001111000xx RX=11010100111010xx
+[BIT] t=16555 ns word=23 bit[1] MOSI=0 MISO=1 | TX=111010011110000x RX=110101001110101x
+[BIT] t=16595 ns word=23 bit[0] MOSI=1 MISO=0 | TX=1110100111100001 RX=1101010011101010
+[RX]  t=16636 ns word=23 MOSI=0xe9e1 MISO=0xd4ea rx_data=0xd4ea SS_n=1 OK
+[END] t=16680 ns word=23 resposta consumida
+
+[TX]  t=16695 ns word=24 TX=0x79cc RX_esperado=0x7c85 last=1
+[BIT] t=16725 ns word=24 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=16765 ns word=24 bit[14] MOSI=1 MISO=1 | TX=01xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=16805 ns word=24 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=011xxxxxxxxxxxxx
+[BIT] t=16845 ns word=24 bit[12] MOSI=1 MISO=1 | TX=0111xxxxxxxxxxxx RX=0111xxxxxxxxxxxx
+[BIT] t=16885 ns word=24 bit[11] MOSI=1 MISO=1 | TX=01111xxxxxxxxxxx RX=01111xxxxxxxxxxx
+[BIT] t=16925 ns word=24 bit[10] MOSI=0 MISO=1 | TX=011110xxxxxxxxxx RX=011111xxxxxxxxxx
+[BIT] t=16965 ns word=24 bit[9] MOSI=0 MISO=0 | TX=0111100xxxxxxxxx RX=0111110xxxxxxxxx
+[BIT] t=17005 ns word=24 bit[8] MOSI=1 MISO=0 | TX=01111001xxxxxxxx RX=01111100xxxxxxxx
+[BIT] t=17045 ns word=24 bit[7] MOSI=1 MISO=1 | TX=011110011xxxxxxx RX=011111001xxxxxxx
+[BIT] t=17085 ns word=24 bit[6] MOSI=1 MISO=0 | TX=0111100111xxxxxx RX=0111110010xxxxxx
+[BIT] t=17125 ns word=24 bit[5] MOSI=0 MISO=0 | TX=01111001110xxxxx RX=01111100100xxxxx
+[BIT] t=17165 ns word=24 bit[4] MOSI=0 MISO=0 | TX=011110011100xxxx RX=011111001000xxxx
+[BIT] t=17205 ns word=24 bit[3] MOSI=1 MISO=0 | TX=0111100111001xxx RX=0111110010000xxx
+[BIT] t=17245 ns word=24 bit[2] MOSI=1 MISO=1 | TX=01111001110011xx RX=01111100100001xx
+[BIT] t=17285 ns word=24 bit[1] MOSI=0 MISO=0 | TX=011110011100110x RX=011111001000010x
+[BIT] t=17325 ns word=24 bit[0] MOSI=0 MISO=1 | TX=0111100111001100 RX=0111110010000101
+[RX]  t=17366 ns word=24 MOSI=0x79cc MISO=0x7c85 rx_data=0x7c85 SS_n=1 OK
+[END] t=17380 ns word=24 resposta consumida
+
+[TX]  t=17395 ns word=25 TX=0x6abb RX_esperado=0xa2a9 last=1
+[BIT] t=17425 ns word=25 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=17465 ns word=25 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=17505 ns word=25 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=17545 ns word=25 bit[12] MOSI=0 MISO=0 | TX=0110xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=17585 ns word=25 bit[11] MOSI=1 MISO=0 | TX=01101xxxxxxxxxxx RX=10100xxxxxxxxxxx
+[BIT] t=17625 ns word=25 bit[10] MOSI=0 MISO=0 | TX=011010xxxxxxxxxx RX=101000xxxxxxxxxx
+[BIT] t=17665 ns word=25 bit[9] MOSI=1 MISO=1 | TX=0110101xxxxxxxxx RX=1010001xxxxxxxxx
+[BIT] t=17705 ns word=25 bit[8] MOSI=0 MISO=0 | TX=01101010xxxxxxxx RX=10100010xxxxxxxx
+[BIT] t=17745 ns word=25 bit[7] MOSI=1 MISO=1 | TX=011010101xxxxxxx RX=101000101xxxxxxx
+[BIT] t=17785 ns word=25 bit[6] MOSI=0 MISO=0 | TX=0110101010xxxxxx RX=1010001010xxxxxx
+[BIT] t=17825 ns word=25 bit[5] MOSI=1 MISO=1 | TX=01101010101xxxxx RX=10100010101xxxxx
+[BIT] t=17865 ns word=25 bit[4] MOSI=1 MISO=0 | TX=011010101011xxxx RX=101000101010xxxx
+[BIT] t=17905 ns word=25 bit[3] MOSI=1 MISO=1 | TX=0110101010111xxx RX=1010001010101xxx
+[BIT] t=17945 ns word=25 bit[2] MOSI=0 MISO=0 | TX=01101010101110xx RX=10100010101010xx
+[BIT] t=17985 ns word=25 bit[1] MOSI=1 MISO=0 | TX=011010101011101x RX=101000101010100x
+[BIT] t=18025 ns word=25 bit[0] MOSI=1 MISO=1 | TX=0110101010111011 RX=1010001010101001
+[RX]  t=18066 ns word=25 MOSI=0x6abb MISO=0xa2a9 rx_data=0xa2a9 SS_n=1 OK
+[END] t=18090 ns word=25 resposta consumida
+
+[TX]  t=18105 ns word=26 TX=0xe0de RX_esperado=0x6bd2 last=1
+[BIT] t=18135 ns word=26 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=18175 ns word=26 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=18215 ns word=26 bit[13] MOSI=1 MISO=1 | TX=111xxxxxxxxxxxxx RX=011xxxxxxxxxxxxx
+[BIT] t=18255 ns word=26 bit[12] MOSI=0 MISO=0 | TX=1110xxxxxxxxxxxx RX=0110xxxxxxxxxxxx
+[BIT] t=18295 ns word=26 bit[11] MOSI=0 MISO=1 | TX=11100xxxxxxxxxxx RX=01101xxxxxxxxxxx
+[BIT] t=18335 ns word=26 bit[10] MOSI=0 MISO=0 | TX=111000xxxxxxxxxx RX=011010xxxxxxxxxx
+[BIT] t=18375 ns word=26 bit[9] MOSI=0 MISO=1 | TX=1110000xxxxxxxxx RX=0110101xxxxxxxxx
+[BIT] t=18415 ns word=26 bit[8] MOSI=0 MISO=1 | TX=11100000xxxxxxxx RX=01101011xxxxxxxx
+[BIT] t=18455 ns word=26 bit[7] MOSI=1 MISO=1 | TX=111000001xxxxxxx RX=011010111xxxxxxx
+[BIT] t=18495 ns word=26 bit[6] MOSI=1 MISO=1 | TX=1110000011xxxxxx RX=0110101111xxxxxx
+[BIT] t=18535 ns word=26 bit[5] MOSI=0 MISO=0 | TX=11100000110xxxxx RX=01101011110xxxxx
+[BIT] t=18575 ns word=26 bit[4] MOSI=1 MISO=1 | TX=111000001101xxxx RX=011010111101xxxx
+[BIT] t=18615 ns word=26 bit[3] MOSI=1 MISO=0 | TX=1110000011011xxx RX=0110101111010xxx
+[BIT] t=18655 ns word=26 bit[2] MOSI=1 MISO=0 | TX=11100000110111xx RX=01101011110100xx
+[BIT] t=18695 ns word=26 bit[1] MOSI=1 MISO=1 | TX=111000001101111x RX=011010111101001x
+[BIT] t=18735 ns word=26 bit[0] MOSI=0 MISO=0 | TX=1110000011011110 RX=0110101111010010
+[RX]  t=18776 ns word=26 MOSI=0xe0de MISO=0x6bd2 rx_data=0x6bd2 SS_n=1 OK
+[END] t=18810 ns word=26 resposta consumida
+
+[TX]  t=18825 ns word=27 TX=0xd2a5 RX_esperado=0xb16a last=1
+[BIT] t=18855 ns word=27 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=18895 ns word=27 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=18935 ns word=27 bit[13] MOSI=0 MISO=1 | TX=110xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=18975 ns word=27 bit[12] MOSI=1 MISO=1 | TX=1101xxxxxxxxxxxx RX=1011xxxxxxxxxxxx
+[BIT] t=19015 ns word=27 bit[11] MOSI=0 MISO=0 | TX=11010xxxxxxxxxxx RX=10110xxxxxxxxxxx
+[BIT] t=19055 ns word=27 bit[10] MOSI=0 MISO=0 | TX=110100xxxxxxxxxx RX=101100xxxxxxxxxx
+[BIT] t=19095 ns word=27 bit[9] MOSI=1 MISO=0 | TX=1101001xxxxxxxxx RX=1011000xxxxxxxxx
+[BIT] t=19135 ns word=27 bit[8] MOSI=0 MISO=1 | TX=11010010xxxxxxxx RX=10110001xxxxxxxx
+[BIT] t=19175 ns word=27 bit[7] MOSI=1 MISO=0 | TX=110100101xxxxxxx RX=101100010xxxxxxx
+[BIT] t=19215 ns word=27 bit[6] MOSI=0 MISO=1 | TX=1101001010xxxxxx RX=1011000101xxxxxx
+[BIT] t=19255 ns word=27 bit[5] MOSI=1 MISO=1 | TX=11010010101xxxxx RX=10110001011xxxxx
+[BIT] t=19295 ns word=27 bit[4] MOSI=0 MISO=0 | TX=110100101010xxxx RX=101100010110xxxx
+[BIT] t=19335 ns word=27 bit[3] MOSI=0 MISO=1 | TX=1101001010100xxx RX=1011000101101xxx
+[BIT] t=19375 ns word=27 bit[2] MOSI=1 MISO=0 | TX=11010010101001xx RX=10110001011010xx
+[BIT] t=19415 ns word=27 bit[1] MOSI=0 MISO=1 | TX=110100101010010x RX=101100010110101x
+[BIT] t=19455 ns word=27 bit[0] MOSI=1 MISO=0 | TX=1101001010100101 RX=1011000101101010
+[RX]  t=19496 ns word=27 MOSI=0xd2a5 MISO=0xb16a rx_data=0xb16a SS_n=1 OK
+[END] t=19540 ns word=27 resposta consumida
+
+--- Padroes extremos e consumidor pronto antecipadamente ---
+[TX]  t=19555 ns word=28 TX=0xffff RX_esperado=0x0000 last=1
+[BIT] t=19585 ns word=28 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=19625 ns word=28 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=19665 ns word=28 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=19705 ns word=28 bit[12] MOSI=1 MISO=0 | TX=1111xxxxxxxxxxxx RX=0000xxxxxxxxxxxx
+[BIT] t=19745 ns word=28 bit[11] MOSI=1 MISO=0 | TX=11111xxxxxxxxxxx RX=00000xxxxxxxxxxx
+[BIT] t=19785 ns word=28 bit[10] MOSI=1 MISO=0 | TX=111111xxxxxxxxxx RX=000000xxxxxxxxxx
+[BIT] t=19825 ns word=28 bit[9] MOSI=1 MISO=0 | TX=1111111xxxxxxxxx RX=0000000xxxxxxxxx
+[BIT] t=19865 ns word=28 bit[8] MOSI=1 MISO=0 | TX=11111111xxxxxxxx RX=00000000xxxxxxxx
+[BIT] t=19905 ns word=28 bit[7] MOSI=1 MISO=0 | TX=111111111xxxxxxx RX=000000000xxxxxxx
+[BIT] t=19945 ns word=28 bit[6] MOSI=1 MISO=0 | TX=1111111111xxxxxx RX=0000000000xxxxxx
+[BIT] t=19985 ns word=28 bit[5] MOSI=1 MISO=0 | TX=11111111111xxxxx RX=00000000000xxxxx
+[BIT] t=20025 ns word=28 bit[4] MOSI=1 MISO=0 | TX=111111111111xxxx RX=000000000000xxxx
+[BIT] t=20065 ns word=28 bit[3] MOSI=1 MISO=0 | TX=1111111111111xxx RX=0000000000000xxx
+[BIT] t=20105 ns word=28 bit[2] MOSI=1 MISO=0 | TX=11111111111111xx RX=00000000000000xx
+[BIT] t=20145 ns word=28 bit[1] MOSI=1 MISO=0 | TX=111111111111111x RX=000000000000000x
+[BIT] t=20185 ns word=28 bit[0] MOSI=1 MISO=0 | TX=1111111111111111 RX=0000000000000000
+[RX]  t=20226 ns word=28 MOSI=0xffff MISO=0x0000 rx_data=0x0000 SS_n=1 OK
+[END] t=20240 ns word=28 resposta consumida
+
+[TX]  t=20255 ns word=29 TX=0x0000 RX_esperado=0xffff last=1
+[BIT] t=20285 ns word=29 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=20325 ns word=29 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=20365 ns word=29 bit[13] MOSI=0 MISO=1 | TX=000xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=20405 ns word=29 bit[12] MOSI=0 MISO=1 | TX=0000xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=20445 ns word=29 bit[11] MOSI=0 MISO=1 | TX=00000xxxxxxxxxxx RX=11111xxxxxxxxxxx
+[BIT] t=20485 ns word=29 bit[10] MOSI=0 MISO=1 | TX=000000xxxxxxxxxx RX=111111xxxxxxxxxx
+[BIT] t=20525 ns word=29 bit[9] MOSI=0 MISO=1 | TX=0000000xxxxxxxxx RX=1111111xxxxxxxxx
+[BIT] t=20565 ns word=29 bit[8] MOSI=0 MISO=1 | TX=00000000xxxxxxxx RX=11111111xxxxxxxx
+[BIT] t=20605 ns word=29 bit[7] MOSI=0 MISO=1 | TX=000000000xxxxxxx RX=111111111xxxxxxx
+[BIT] t=20645 ns word=29 bit[6] MOSI=0 MISO=1 | TX=0000000000xxxxxx RX=1111111111xxxxxx
+[BIT] t=20685 ns word=29 bit[5] MOSI=0 MISO=1 | TX=00000000000xxxxx RX=11111111111xxxxx
+[BIT] t=20725 ns word=29 bit[4] MOSI=0 MISO=1 | TX=000000000000xxxx RX=111111111111xxxx
+[BIT] t=20765 ns word=29 bit[3] MOSI=0 MISO=1 | TX=0000000000000xxx RX=1111111111111xxx
+[BIT] t=20805 ns word=29 bit[2] MOSI=0 MISO=1 | TX=00000000000000xx RX=11111111111111xx
+[BIT] t=20845 ns word=29 bit[1] MOSI=0 MISO=1 | TX=000000000000000x RX=111111111111111x
+[BIT] t=20885 ns word=29 bit[0] MOSI=0 MISO=1 | TX=0000000000000000 RX=1111111111111111
+[RX]  t=20926 ns word=29 MOSI=0x0000 MISO=0xffff rx_data=0xffff SS_n=1 OK
+[END] t=20960 ns word=29 resposta consumida
+
+--- Desabilitacao com SS mantido ---
+[TX]  t=20975 ns word=30 TX=0x5555 RX_esperado=0xaaaa last=0
+[BIT] t=21005 ns word=30 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=21045 ns word=30 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=21085 ns word=30 bit[13] MOSI=0 MISO=1 | TX=010xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=21125 ns word=30 bit[12] MOSI=1 MISO=0 | TX=0101xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=21165 ns word=30 bit[11] MOSI=0 MISO=1 | TX=01010xxxxxxxxxxx RX=10101xxxxxxxxxxx
+[BIT] t=21205 ns word=30 bit[10] MOSI=1 MISO=0 | TX=010101xxxxxxxxxx RX=101010xxxxxxxxxx
+[BIT] t=21245 ns word=30 bit[9] MOSI=0 MISO=1 | TX=0101010xxxxxxxxx RX=1010101xxxxxxxxx
+[BIT] t=21285 ns word=30 bit[8] MOSI=1 MISO=0 | TX=01010101xxxxxxxx RX=10101010xxxxxxxx
+[BIT] t=21325 ns word=30 bit[7] MOSI=0 MISO=1 | TX=010101010xxxxxxx RX=101010101xxxxxxx
+[BIT] t=21365 ns word=30 bit[6] MOSI=1 MISO=0 | TX=0101010101xxxxxx RX=1010101010xxxxxx
+[BIT] t=21405 ns word=30 bit[5] MOSI=0 MISO=1 | TX=01010101010xxxxx RX=10101010101xxxxx
+[BIT] t=21445 ns word=30 bit[4] MOSI=1 MISO=0 | TX=010101010101xxxx RX=101010101010xxxx
+[BIT] t=21485 ns word=30 bit[3] MOSI=0 MISO=1 | TX=0101010101010xxx RX=1010101010101xxx
+[BIT] t=21525 ns word=30 bit[2] MOSI=1 MISO=0 | TX=01010101010101xx RX=10101010101010xx
+[BIT] t=21565 ns word=30 bit[1] MOSI=0 MISO=1 | TX=010101010101010x RX=101010101010101x
+[BIT] t=21605 ns word=30 bit[0] MOSI=1 MISO=0 | TX=0101010101010101 RX=1010101010101010
+[RX]  t=21646 ns word=30 MOSI=0x5555 MISO=0xaaaa rx_data=0xaaaa SS_n=0 OK
+[END] t=21660 ns word=30 resposta consumida
+
+--- Teste manual: aborto durante palavra (sem trace de bits) ---
+--- Teste manual: reset com resposta pendente (sem trace de bits) ---
+--- Transferencia apos recuperacao ---
+[TX]  t=22665 ns word=31 TX=0xc3a5 RX_esperado=0x8137 last=1
+[BIT] t=22695 ns word=31 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=22735 ns word=31 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=22775 ns word=31 bit[13] MOSI=0 MISO=0 | TX=110xxxxxxxxxxxxx RX=100xxxxxxxxxxxxx
+[BIT] t=22815 ns word=31 bit[12] MOSI=0 MISO=0 | TX=1100xxxxxxxxxxxx RX=1000xxxxxxxxxxxx
+[BIT] t=22855 ns word=31 bit[11] MOSI=0 MISO=0 | TX=11000xxxxxxxxxxx RX=10000xxxxxxxxxxx
+[BIT] t=22895 ns word=31 bit[10] MOSI=0 MISO=0 | TX=110000xxxxxxxxxx RX=100000xxxxxxxxxx
+[BIT] t=22935 ns word=31 bit[9] MOSI=1 MISO=0 | TX=1100001xxxxxxxxx RX=1000000xxxxxxxxx
+[BIT] t=22975 ns word=31 bit[8] MOSI=1 MISO=1 | TX=11000011xxxxxxxx RX=10000001xxxxxxxx
+[BIT] t=23015 ns word=31 bit[7] MOSI=1 MISO=0 | TX=110000111xxxxxxx RX=100000010xxxxxxx
+[BIT] t=23055 ns word=31 bit[6] MOSI=0 MISO=0 | TX=1100001110xxxxxx RX=1000000100xxxxxx
+[BIT] t=23095 ns word=31 bit[5] MOSI=1 MISO=1 | TX=11000011101xxxxx RX=10000001001xxxxx
+[BIT] t=23135 ns word=31 bit[4] MOSI=0 MISO=1 | TX=110000111010xxxx RX=100000010011xxxx
+[BIT] t=23175 ns word=31 bit[3] MOSI=0 MISO=0 | TX=1100001110100xxx RX=1000000100110xxx
+[BIT] t=23215 ns word=31 bit[2] MOSI=1 MISO=1 | TX=11000011101001xx RX=10000001001101xx
+[BIT] t=23255 ns word=31 bit[1] MOSI=0 MISO=1 | TX=110000111010010x RX=100000010011011x
+[BIT] t=23295 ns word=31 bit[0] MOSI=1 MISO=1 | TX=1100001110100101 RX=1000000100110111
+[RX]  t=23336 ns word=31 MOSI=0xc3a5 MISO=0x8137 rx_data=0x8137 SS_n=1 OK
+[END] t=23360 ns word=31 resposta consumida
+
+PASS: A121 single-slave SPI half=2 startup=5 words=31
+C:\Users\joao9\GitHub\Projeto_Interface_A121\SPI_MODULE\systemverilog\tb\a121_spi_master_tb.sv:248: $finish called at 23360000 (1ps)
+SPI modo 0, MSB first, 16 bits; half=4 startup=7
+[BIT]: subida de SCK; X = bit ainda nao observado; MISO sintetico do TB.
+
+VCD info: dumpfile a121_spi_master.vcd opened for output.
+--- Leitura de ID sintetica: tres palavras com SS continuo ---
+[TX]  t=225 ns word=1 TX=0x3000 RX_esperado=0x0000 last=0
+[BIT] t=275 ns word=1 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=355 ns word=1 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=435 ns word=1 bit[13] MOSI=1 MISO=0 | TX=001xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=515 ns word=1 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=0000xxxxxxxxxxxx
+[BIT] t=595 ns word=1 bit[11] MOSI=0 MISO=0 | TX=00110xxxxxxxxxxx RX=00000xxxxxxxxxxx
+[BIT] t=675 ns word=1 bit[10] MOSI=0 MISO=0 | TX=001100xxxxxxxxxx RX=000000xxxxxxxxxx
+[BIT] t=755 ns word=1 bit[9] MOSI=0 MISO=0 | TX=0011000xxxxxxxxx RX=0000000xxxxxxxxx
+[BIT] t=835 ns word=1 bit[8] MOSI=0 MISO=0 | TX=00110000xxxxxxxx RX=00000000xxxxxxxx
+[BIT] t=915 ns word=1 bit[7] MOSI=0 MISO=0 | TX=001100000xxxxxxx RX=000000000xxxxxxx
+[BIT] t=995 ns word=1 bit[6] MOSI=0 MISO=0 | TX=0011000000xxxxxx RX=0000000000xxxxxx
+[BIT] t=1075 ns word=1 bit[5] MOSI=0 MISO=0 | TX=00110000000xxxxx RX=00000000000xxxxx
+[BIT] t=1155 ns word=1 bit[4] MOSI=0 MISO=0 | TX=001100000000xxxx RX=000000000000xxxx
+[BIT] t=1235 ns word=1 bit[3] MOSI=0 MISO=0 | TX=0011000000000xxx RX=0000000000000xxx
+[BIT] t=1315 ns word=1 bit[2] MOSI=0 MISO=0 | TX=00110000000000xx RX=00000000000000xx
+[BIT] t=1395 ns word=1 bit[1] MOSI=0 MISO=0 | TX=001100000000000x RX=000000000000000x
+[BIT] t=1475 ns word=1 bit[0] MOSI=0 MISO=0 | TX=0011000000000000 RX=0000000000000000
+[RX]  t=1556 ns word=1 MOSI=0x3000 MISO=0x0000 rx_data=0x0000 SS_n=0 OK
+[END] t=1600 ns word=1 resposta consumida
+
+[TX]  t=1615 ns word=2 TX=0x0000 RX_esperado=0x0000 last=0
+[BIT] t=1665 ns word=2 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=1745 ns word=2 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=1825 ns word=2 bit[13] MOSI=0 MISO=0 | TX=000xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=1905 ns word=2 bit[12] MOSI=0 MISO=0 | TX=0000xxxxxxxxxxxx RX=0000xxxxxxxxxxxx
+[BIT] t=1985 ns word=2 bit[11] MOSI=0 MISO=0 | TX=00000xxxxxxxxxxx RX=00000xxxxxxxxxxx
+[BIT] t=2065 ns word=2 bit[10] MOSI=0 MISO=0 | TX=000000xxxxxxxxxx RX=000000xxxxxxxxxx
+[BIT] t=2145 ns word=2 bit[9] MOSI=0 MISO=0 | TX=0000000xxxxxxxxx RX=0000000xxxxxxxxx
+[BIT] t=2225 ns word=2 bit[8] MOSI=0 MISO=0 | TX=00000000xxxxxxxx RX=00000000xxxxxxxx
+[BIT] t=2305 ns word=2 bit[7] MOSI=0 MISO=0 | TX=000000000xxxxxxx RX=000000000xxxxxxx
+[BIT] t=2385 ns word=2 bit[6] MOSI=0 MISO=0 | TX=0000000000xxxxxx RX=0000000000xxxxxx
+[BIT] t=2465 ns word=2 bit[5] MOSI=0 MISO=0 | TX=00000000000xxxxx RX=00000000000xxxxx
+[BIT] t=2545 ns word=2 bit[4] MOSI=0 MISO=0 | TX=000000000000xxxx RX=000000000000xxxx
+[BIT] t=2625 ns word=2 bit[3] MOSI=0 MISO=0 | TX=0000000000000xxx RX=0000000000000xxx
+[BIT] t=2705 ns word=2 bit[2] MOSI=0 MISO=0 | TX=00000000000000xx RX=00000000000000xx
+[BIT] t=2785 ns word=2 bit[1] MOSI=0 MISO=0 | TX=000000000000000x RX=000000000000000x
+[BIT] t=2865 ns word=2 bit[0] MOSI=0 MISO=0 | TX=0000000000000000 RX=0000000000000000
+[RX]  t=2946 ns word=2 MOSI=0x0000 MISO=0x0000 rx_data=0x0000 SS_n=0 OK
+[END] t=3000 ns word=2 resposta consumida
+
+[TX]  t=3015 ns word=3 TX=0x0000 RX_esperado=0x1210 last=1
+[BIT] t=3065 ns word=3 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=3145 ns word=3 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=3225 ns word=3 bit[13] MOSI=0 MISO=0 | TX=000xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=3305 ns word=3 bit[12] MOSI=0 MISO=1 | TX=0000xxxxxxxxxxxx RX=0001xxxxxxxxxxxx
+[BIT] t=3385 ns word=3 bit[11] MOSI=0 MISO=0 | TX=00000xxxxxxxxxxx RX=00010xxxxxxxxxxx
+[BIT] t=3465 ns word=3 bit[10] MOSI=0 MISO=0 | TX=000000xxxxxxxxxx RX=000100xxxxxxxxxx
+[BIT] t=3545 ns word=3 bit[9] MOSI=0 MISO=1 | TX=0000000xxxxxxxxx RX=0001001xxxxxxxxx
+[BIT] t=3625 ns word=3 bit[8] MOSI=0 MISO=0 | TX=00000000xxxxxxxx RX=00010010xxxxxxxx
+[BIT] t=3705 ns word=3 bit[7] MOSI=0 MISO=0 | TX=000000000xxxxxxx RX=000100100xxxxxxx
+[BIT] t=3785 ns word=3 bit[6] MOSI=0 MISO=0 | TX=0000000000xxxxxx RX=0001001000xxxxxx
+[BIT] t=3865 ns word=3 bit[5] MOSI=0 MISO=0 | TX=00000000000xxxxx RX=00010010000xxxxx
+[BIT] t=3945 ns word=3 bit[4] MOSI=0 MISO=1 | TX=000000000000xxxx RX=000100100001xxxx
+[BIT] t=4025 ns word=3 bit[3] MOSI=0 MISO=0 | TX=0000000000000xxx RX=0001001000010xxx
+[BIT] t=4105 ns word=3 bit[2] MOSI=0 MISO=0 | TX=00000000000000xx RX=00010010000100xx
+[BIT] t=4185 ns word=3 bit[1] MOSI=0 MISO=0 | TX=000000000000000x RX=000100100001000x
+[BIT] t=4265 ns word=3 bit[0] MOSI=0 MISO=0 | TX=0000000000000000 RX=0001001000010000
+[RX]  t=4346 ns word=3 MOSI=0x0000 MISO=0x1210 rx_data=0x1210 SS_n=1 OK
+[END] t=4380 ns word=3 resposta consumida
+
+--- 24 palavras pseudoaleatorias ---
+[TX]  t=4395 ns word=4 TX=0x5ac8 RX_esperado=0x92c0 last=1
+[BIT] t=4445 ns word=4 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=4525 ns word=4 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=4605 ns word=4 bit[13] MOSI=0 MISO=0 | TX=010xxxxxxxxxxxxx RX=100xxxxxxxxxxxxx
+[BIT] t=4685 ns word=4 bit[12] MOSI=1 MISO=1 | TX=0101xxxxxxxxxxxx RX=1001xxxxxxxxxxxx
+[BIT] t=4765 ns word=4 bit[11] MOSI=1 MISO=0 | TX=01011xxxxxxxxxxx RX=10010xxxxxxxxxxx
+[BIT] t=4845 ns word=4 bit[10] MOSI=0 MISO=0 | TX=010110xxxxxxxxxx RX=100100xxxxxxxxxx
+[BIT] t=4925 ns word=4 bit[9] MOSI=1 MISO=1 | TX=0101101xxxxxxxxx RX=1001001xxxxxxxxx
+[BIT] t=5005 ns word=4 bit[8] MOSI=0 MISO=0 | TX=01011010xxxxxxxx RX=10010010xxxxxxxx
+[BIT] t=5085 ns word=4 bit[7] MOSI=1 MISO=1 | TX=010110101xxxxxxx RX=100100101xxxxxxx
+[BIT] t=5165 ns word=4 bit[6] MOSI=1 MISO=1 | TX=0101101011xxxxxx RX=1001001011xxxxxx
+[BIT] t=5245 ns word=4 bit[5] MOSI=0 MISO=0 | TX=01011010110xxxxx RX=10010010110xxxxx
+[BIT] t=5325 ns word=4 bit[4] MOSI=0 MISO=0 | TX=010110101100xxxx RX=100100101100xxxx
+[BIT] t=5405 ns word=4 bit[3] MOSI=1 MISO=0 | TX=0101101011001xxx RX=1001001011000xxx
+[BIT] t=5485 ns word=4 bit[2] MOSI=0 MISO=0 | TX=01011010110010xx RX=10010010110000xx
+[BIT] t=5565 ns word=4 bit[1] MOSI=0 MISO=0 | TX=010110101100100x RX=100100101100000x
+[BIT] t=5645 ns word=4 bit[0] MOSI=0 MISO=0 | TX=0101101011001000 RX=1001001011000000
+[RX]  t=5726 ns word=4 MOSI=0x5ac8 MISO=0x92c0 rx_data=0x92c0 SS_n=1 OK
+[END] t=5740 ns word=4 resposta consumida
+
+[TX]  t=5755 ns word=5 TX=0x3f87 RX_esperado=0x31e7 last=1
+[BIT] t=5805 ns word=5 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=5885 ns word=5 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=5965 ns word=5 bit[13] MOSI=1 MISO=1 | TX=001xxxxxxxxxxxxx RX=001xxxxxxxxxxxxx
+[BIT] t=6045 ns word=5 bit[12] MOSI=1 MISO=1 | TX=0011xxxxxxxxxxxx RX=0011xxxxxxxxxxxx
+[BIT] t=6125 ns word=5 bit[11] MOSI=1 MISO=0 | TX=00111xxxxxxxxxxx RX=00110xxxxxxxxxxx
+[BIT] t=6205 ns word=5 bit[10] MOSI=1 MISO=0 | TX=001111xxxxxxxxxx RX=001100xxxxxxxxxx
+[BIT] t=6285 ns word=5 bit[9] MOSI=1 MISO=0 | TX=0011111xxxxxxxxx RX=0011000xxxxxxxxx
+[BIT] t=6365 ns word=5 bit[8] MOSI=1 MISO=1 | TX=00111111xxxxxxxx RX=00110001xxxxxxxx
+[BIT] t=6445 ns word=5 bit[7] MOSI=1 MISO=1 | TX=001111111xxxxxxx RX=001100011xxxxxxx
+[BIT] t=6525 ns word=5 bit[6] MOSI=0 MISO=1 | TX=0011111110xxxxxx RX=0011000111xxxxxx
+[BIT] t=6605 ns word=5 bit[5] MOSI=0 MISO=1 | TX=00111111100xxxxx RX=00110001111xxxxx
+[BIT] t=6685 ns word=5 bit[4] MOSI=0 MISO=0 | TX=001111111000xxxx RX=001100011110xxxx
+[BIT] t=6765 ns word=5 bit[3] MOSI=0 MISO=0 | TX=0011111110000xxx RX=0011000111100xxx
+[BIT] t=6845 ns word=5 bit[2] MOSI=1 MISO=1 | TX=00111111100001xx RX=00110001111001xx
+[BIT] t=6925 ns word=5 bit[1] MOSI=1 MISO=1 | TX=001111111000011x RX=001100011110011x
+[BIT] t=7005 ns word=5 bit[0] MOSI=1 MISO=1 | TX=0011111110000111 RX=0011000111100111
+[RX]  t=7086 ns word=5 MOSI=0x3f87 MISO=0x31e7 rx_data=0x31e7 SS_n=1 OK
+[END] t=7110 ns word=5 resposta consumida
+
+[TX]  t=7125 ns word=6 TX=0xf73a RX_esperado=0x1cab last=1
+[BIT] t=7175 ns word=6 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=7255 ns word=6 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=7335 ns word=6 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=7415 ns word=6 bit[12] MOSI=1 MISO=1 | TX=1111xxxxxxxxxxxx RX=0001xxxxxxxxxxxx
+[BIT] t=7495 ns word=6 bit[11] MOSI=0 MISO=1 | TX=11110xxxxxxxxxxx RX=00011xxxxxxxxxxx
+[BIT] t=7575 ns word=6 bit[10] MOSI=1 MISO=1 | TX=111101xxxxxxxxxx RX=000111xxxxxxxxxx
+[BIT] t=7655 ns word=6 bit[9] MOSI=1 MISO=0 | TX=1111011xxxxxxxxx RX=0001110xxxxxxxxx
+[BIT] t=7735 ns word=6 bit[8] MOSI=1 MISO=0 | TX=11110111xxxxxxxx RX=00011100xxxxxxxx
+[BIT] t=7815 ns word=6 bit[7] MOSI=0 MISO=1 | TX=111101110xxxxxxx RX=000111001xxxxxxx
+[BIT] t=7895 ns word=6 bit[6] MOSI=0 MISO=0 | TX=1111011100xxxxxx RX=0001110010xxxxxx
+[BIT] t=7975 ns word=6 bit[5] MOSI=1 MISO=1 | TX=11110111001xxxxx RX=00011100101xxxxx
+[BIT] t=8055 ns word=6 bit[4] MOSI=1 MISO=0 | TX=111101110011xxxx RX=000111001010xxxx
+[BIT] t=8135 ns word=6 bit[3] MOSI=1 MISO=1 | TX=1111011100111xxx RX=0001110010101xxx
+[BIT] t=8215 ns word=6 bit[2] MOSI=0 MISO=0 | TX=11110111001110xx RX=00011100101010xx
+[BIT] t=8295 ns word=6 bit[1] MOSI=1 MISO=1 | TX=111101110011101x RX=000111001010101x
+[BIT] t=8375 ns word=6 bit[0] MOSI=0 MISO=1 | TX=1111011100111010 RX=0001110010101011
+[RX]  t=8456 ns word=6 MOSI=0xf73a MISO=0x1cab rx_data=0x1cab SS_n=1 OK
+[END] t=8490 ns word=6 resposta consumida
+
+[TX]  t=8505 ns word=7 TX=0x9d51 RX_esperado=0x5a55 last=1
+[BIT] t=8555 ns word=7 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=8635 ns word=7 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=8715 ns word=7 bit[13] MOSI=0 MISO=0 | TX=100xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=8795 ns word=7 bit[12] MOSI=1 MISO=1 | TX=1001xxxxxxxxxxxx RX=0101xxxxxxxxxxxx
+[BIT] t=8875 ns word=7 bit[11] MOSI=1 MISO=1 | TX=10011xxxxxxxxxxx RX=01011xxxxxxxxxxx
+[BIT] t=8955 ns word=7 bit[10] MOSI=1 MISO=0 | TX=100111xxxxxxxxxx RX=010110xxxxxxxxxx
+[BIT] t=9035 ns word=7 bit[9] MOSI=0 MISO=1 | TX=1001110xxxxxxxxx RX=0101101xxxxxxxxx
+[BIT] t=9115 ns word=7 bit[8] MOSI=1 MISO=0 | TX=10011101xxxxxxxx RX=01011010xxxxxxxx
+[BIT] t=9195 ns word=7 bit[7] MOSI=0 MISO=0 | TX=100111010xxxxxxx RX=010110100xxxxxxx
+[BIT] t=9275 ns word=7 bit[6] MOSI=1 MISO=1 | TX=1001110101xxxxxx RX=0101101001xxxxxx
+[BIT] t=9355 ns word=7 bit[5] MOSI=0 MISO=0 | TX=10011101010xxxxx RX=01011010010xxxxx
+[BIT] t=9435 ns word=7 bit[4] MOSI=1 MISO=1 | TX=100111010101xxxx RX=010110100101xxxx
+[BIT] t=9515 ns word=7 bit[3] MOSI=0 MISO=0 | TX=1001110101010xxx RX=0101101001010xxx
+[BIT] t=9595 ns word=7 bit[2] MOSI=0 MISO=1 | TX=10011101010100xx RX=01011010010101xx
+[BIT] t=9675 ns word=7 bit[1] MOSI=0 MISO=0 | TX=100111010101000x RX=010110100101010x
+[BIT] t=9755 ns word=7 bit[0] MOSI=1 MISO=1 | TX=1001110101010001 RX=0101101001010101
+[RX]  t=9836 ns word=7 MOSI=0x9d51 MISO=0x5a55 rx_data=0x5a55 SS_n=1 OK
+[END] t=9880 ns word=7 resposta consumida
+
+[TX]  t=9895 ns word=8 TX=0x367c RX_esperado=0x4c5f last=1
+[BIT] t=9945 ns word=8 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=10025 ns word=8 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=10105 ns word=8 bit[13] MOSI=1 MISO=0 | TX=001xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=10185 ns word=8 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=0100xxxxxxxxxxxx
+[BIT] t=10265 ns word=8 bit[11] MOSI=0 MISO=1 | TX=00110xxxxxxxxxxx RX=01001xxxxxxxxxxx
+[BIT] t=10345 ns word=8 bit[10] MOSI=1 MISO=1 | TX=001101xxxxxxxxxx RX=010011xxxxxxxxxx
+[BIT] t=10425 ns word=8 bit[9] MOSI=1 MISO=0 | TX=0011011xxxxxxxxx RX=0100110xxxxxxxxx
+[BIT] t=10505 ns word=8 bit[8] MOSI=0 MISO=0 | TX=00110110xxxxxxxx RX=01001100xxxxxxxx
+[BIT] t=10585 ns word=8 bit[7] MOSI=0 MISO=0 | TX=001101100xxxxxxx RX=010011000xxxxxxx
+[BIT] t=10665 ns word=8 bit[6] MOSI=1 MISO=1 | TX=0011011001xxxxxx RX=0100110001xxxxxx
+[BIT] t=10745 ns word=8 bit[5] MOSI=1 MISO=0 | TX=00110110011xxxxx RX=01001100010xxxxx
+[BIT] t=10825 ns word=8 bit[4] MOSI=1 MISO=1 | TX=001101100111xxxx RX=010011000101xxxx
+[BIT] t=10905 ns word=8 bit[3] MOSI=1 MISO=1 | TX=0011011001111xxx RX=0100110001011xxx
+[BIT] t=10985 ns word=8 bit[2] MOSI=1 MISO=1 | TX=00110110011111xx RX=01001100010111xx
+[BIT] t=11065 ns word=8 bit[1] MOSI=0 MISO=1 | TX=001101100111110x RX=010011000101111x
+[BIT] t=11145 ns word=8 bit[0] MOSI=0 MISO=1 | TX=0011011001111100 RX=0100110001011111
+[RX]  t=11226 ns word=8 MOSI=0x367c MISO=0x4c5f rx_data=0x4c5f SS_n=1 OK
+[END] t=11240 ns word=8 resposta consumida
+
+[TX]  t=11255 ns word=9 TX=0x1fab RX_esperado=0x5f16 last=1
+[BIT] t=11305 ns word=9 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=11385 ns word=9 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=11465 ns word=9 bit[13] MOSI=0 MISO=0 | TX=000xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=11545 ns word=9 bit[12] MOSI=1 MISO=1 | TX=0001xxxxxxxxxxxx RX=0101xxxxxxxxxxxx
+[BIT] t=11625 ns word=9 bit[11] MOSI=1 MISO=1 | TX=00011xxxxxxxxxxx RX=01011xxxxxxxxxxx
+[BIT] t=11705 ns word=9 bit[10] MOSI=1 MISO=1 | TX=000111xxxxxxxxxx RX=010111xxxxxxxxxx
+[BIT] t=11785 ns word=9 bit[9] MOSI=1 MISO=1 | TX=0001111xxxxxxxxx RX=0101111xxxxxxxxx
+[BIT] t=11865 ns word=9 bit[8] MOSI=1 MISO=1 | TX=00011111xxxxxxxx RX=01011111xxxxxxxx
+[BIT] t=11945 ns word=9 bit[7] MOSI=1 MISO=0 | TX=000111111xxxxxxx RX=010111110xxxxxxx
+[BIT] t=12025 ns word=9 bit[6] MOSI=0 MISO=0 | TX=0001111110xxxxxx RX=0101111100xxxxxx
+[BIT] t=12105 ns word=9 bit[5] MOSI=1 MISO=0 | TX=00011111101xxxxx RX=01011111000xxxxx
+[BIT] t=12185 ns word=9 bit[4] MOSI=0 MISO=1 | TX=000111111010xxxx RX=010111110001xxxx
+[BIT] t=12265 ns word=9 bit[3] MOSI=1 MISO=0 | TX=0001111110101xxx RX=0101111100010xxx
+[BIT] t=12345 ns word=9 bit[2] MOSI=0 MISO=1 | TX=00011111101010xx RX=01011111000101xx
+[BIT] t=12425 ns word=9 bit[1] MOSI=1 MISO=1 | TX=000111111010101x RX=010111110001011x
+[BIT] t=12505 ns word=9 bit[0] MOSI=1 MISO=0 | TX=0001111110101011 RX=0101111100010110
+[RX]  t=12586 ns word=9 MOSI=0x1fab MISO=0x5f16 rx_data=0x5f16 SS_n=1 OK
+[END] t=12610 ns word=9 resposta consumida
+
+[TX]  t=12625 ns word=10 TX=0xb10e RX_esperado=0xf8df last=1
+[BIT] t=12675 ns word=10 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=12755 ns word=10 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=12835 ns word=10 bit[13] MOSI=1 MISO=1 | TX=101xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=12915 ns word=10 bit[12] MOSI=1 MISO=1 | TX=1011xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=12995 ns word=10 bit[11] MOSI=0 MISO=1 | TX=10110xxxxxxxxxxx RX=11111xxxxxxxxxxx
+[BIT] t=13075 ns word=10 bit[10] MOSI=0 MISO=0 | TX=101100xxxxxxxxxx RX=111110xxxxxxxxxx
+[BIT] t=13155 ns word=10 bit[9] MOSI=0 MISO=0 | TX=1011000xxxxxxxxx RX=1111100xxxxxxxxx
+[BIT] t=13235 ns word=10 bit[8] MOSI=1 MISO=0 | TX=10110001xxxxxxxx RX=11111000xxxxxxxx
+[BIT] t=13315 ns word=10 bit[7] MOSI=0 MISO=1 | TX=101100010xxxxxxx RX=111110001xxxxxxx
+[BIT] t=13395 ns word=10 bit[6] MOSI=0 MISO=1 | TX=1011000100xxxxxx RX=1111100011xxxxxx
+[BIT] t=13475 ns word=10 bit[5] MOSI=0 MISO=0 | TX=10110001000xxxxx RX=11111000110xxxxx
+[BIT] t=13555 ns word=10 bit[4] MOSI=0 MISO=1 | TX=101100010000xxxx RX=111110001101xxxx
+[BIT] t=13635 ns word=10 bit[3] MOSI=1 MISO=1 | TX=1011000100001xxx RX=1111100011011xxx
+[BIT] t=13715 ns word=10 bit[2] MOSI=1 MISO=1 | TX=10110001000011xx RX=11111000110111xx
+[BIT] t=13795 ns word=10 bit[1] MOSI=1 MISO=1 | TX=101100010000111x RX=111110001101111x
+[BIT] t=13875 ns word=10 bit[0] MOSI=0 MISO=1 | TX=1011000100001110 RX=1111100011011111
+[RX]  t=13956 ns word=10 MOSI=0xb10e MISO=0xf8df rx_data=0xf8df SS_n=1 OK
+[END] t=13990 ns word=10 resposta consumida
+
+[TX]  t=14005 ns word=11 TX=0x8515 RX_esperado=0x4ab4 last=1
+[BIT] t=14055 ns word=11 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=14135 ns word=11 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=14215 ns word=11 bit[13] MOSI=0 MISO=0 | TX=100xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=14295 ns word=11 bit[12] MOSI=0 MISO=0 | TX=1000xxxxxxxxxxxx RX=0100xxxxxxxxxxxx
+[BIT] t=14375 ns word=11 bit[11] MOSI=0 MISO=1 | TX=10000xxxxxxxxxxx RX=01001xxxxxxxxxxx
+[BIT] t=14455 ns word=11 bit[10] MOSI=1 MISO=0 | TX=100001xxxxxxxxxx RX=010010xxxxxxxxxx
+[BIT] t=14535 ns word=11 bit[9] MOSI=0 MISO=1 | TX=1000010xxxxxxxxx RX=0100101xxxxxxxxx
+[BIT] t=14615 ns word=11 bit[8] MOSI=1 MISO=0 | TX=10000101xxxxxxxx RX=01001010xxxxxxxx
+[BIT] t=14695 ns word=11 bit[7] MOSI=0 MISO=1 | TX=100001010xxxxxxx RX=010010101xxxxxxx
+[BIT] t=14775 ns word=11 bit[6] MOSI=0 MISO=0 | TX=1000010100xxxxxx RX=0100101010xxxxxx
+[BIT] t=14855 ns word=11 bit[5] MOSI=0 MISO=1 | TX=10000101000xxxxx RX=01001010101xxxxx
+[BIT] t=14935 ns word=11 bit[4] MOSI=1 MISO=1 | TX=100001010001xxxx RX=010010101011xxxx
+[BIT] t=15015 ns word=11 bit[3] MOSI=0 MISO=0 | TX=1000010100010xxx RX=0100101010110xxx
+[BIT] t=15095 ns word=11 bit[2] MOSI=1 MISO=1 | TX=10000101000101xx RX=01001010101101xx
+[BIT] t=15175 ns word=11 bit[1] MOSI=0 MISO=0 | TX=100001010001010x RX=010010101011010x
+[BIT] t=15255 ns word=11 bit[0] MOSI=1 MISO=0 | TX=1000010100010101 RX=0100101010110100
+[RX]  t=15336 ns word=11 MOSI=0x8515 MISO=0x4ab4 rx_data=0x4ab4 SS_n=1 OK
+[END] t=15380 ns word=11 resposta consumida
+
+[TX]  t=15395 ns word=12 TX=0x1370 RX_esperado=0xf3ad last=1
+[BIT] t=15445 ns word=12 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=15525 ns word=12 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=15605 ns word=12 bit[13] MOSI=0 MISO=1 | TX=000xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=15685 ns word=12 bit[12] MOSI=1 MISO=1 | TX=0001xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=15765 ns word=12 bit[11] MOSI=0 MISO=0 | TX=00010xxxxxxxxxxx RX=11110xxxxxxxxxxx
+[BIT] t=15845 ns word=12 bit[10] MOSI=0 MISO=0 | TX=000100xxxxxxxxxx RX=111100xxxxxxxxxx
+[BIT] t=15925 ns word=12 bit[9] MOSI=1 MISO=1 | TX=0001001xxxxxxxxx RX=1111001xxxxxxxxx
+[BIT] t=16005 ns word=12 bit[8] MOSI=1 MISO=1 | TX=00010011xxxxxxxx RX=11110011xxxxxxxx
+[BIT] t=16085 ns word=12 bit[7] MOSI=0 MISO=1 | TX=000100110xxxxxxx RX=111100111xxxxxxx
+[BIT] t=16165 ns word=12 bit[6] MOSI=1 MISO=0 | TX=0001001101xxxxxx RX=1111001110xxxxxx
+[BIT] t=16245 ns word=12 bit[5] MOSI=1 MISO=1 | TX=00010011011xxxxx RX=11110011101xxxxx
+[BIT] t=16325 ns word=12 bit[4] MOSI=1 MISO=0 | TX=000100110111xxxx RX=111100111010xxxx
+[BIT] t=16405 ns word=12 bit[3] MOSI=0 MISO=1 | TX=0001001101110xxx RX=1111001110101xxx
+[BIT] t=16485 ns word=12 bit[2] MOSI=0 MISO=1 | TX=00010011011100xx RX=11110011101011xx
+[BIT] t=16565 ns word=12 bit[1] MOSI=0 MISO=0 | TX=000100110111000x RX=111100111010110x
+[BIT] t=16645 ns word=12 bit[0] MOSI=0 MISO=1 | TX=0001001101110000 RX=1111001110101101
+[RX]  t=16726 ns word=12 MOSI=0x1370 MISO=0xf3ad rx_data=0xf3ad SS_n=1 OK
+[END] t=16740 ns word=12 resposta consumida
+
+[TX]  t=16755 ns word=13 TX=0x900f RX_esperado=0x77e7 last=1
+[BIT] t=16805 ns word=13 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=16885 ns word=13 bit[14] MOSI=0 MISO=1 | TX=10xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=16965 ns word=13 bit[13] MOSI=0 MISO=1 | TX=100xxxxxxxxxxxxx RX=011xxxxxxxxxxxxx
+[BIT] t=17045 ns word=13 bit[12] MOSI=1 MISO=1 | TX=1001xxxxxxxxxxxx RX=0111xxxxxxxxxxxx
+[BIT] t=17125 ns word=13 bit[11] MOSI=0 MISO=0 | TX=10010xxxxxxxxxxx RX=01110xxxxxxxxxxx
+[BIT] t=17205 ns word=13 bit[10] MOSI=0 MISO=1 | TX=100100xxxxxxxxxx RX=011101xxxxxxxxxx
+[BIT] t=17285 ns word=13 bit[9] MOSI=0 MISO=1 | TX=1001000xxxxxxxxx RX=0111011xxxxxxxxx
+[BIT] t=17365 ns word=13 bit[8] MOSI=0 MISO=1 | TX=10010000xxxxxxxx RX=01110111xxxxxxxx
+[BIT] t=17445 ns word=13 bit[7] MOSI=0 MISO=1 | TX=100100000xxxxxxx RX=011101111xxxxxxx
+[BIT] t=17525 ns word=13 bit[6] MOSI=0 MISO=1 | TX=1001000000xxxxxx RX=0111011111xxxxxx
+[BIT] t=17605 ns word=13 bit[5] MOSI=0 MISO=1 | TX=10010000000xxxxx RX=01110111111xxxxx
+[BIT] t=17685 ns word=13 bit[4] MOSI=0 MISO=0 | TX=100100000000xxxx RX=011101111110xxxx
+[BIT] t=17765 ns word=13 bit[3] MOSI=1 MISO=0 | TX=1001000000001xxx RX=0111011111100xxx
+[BIT] t=17845 ns word=13 bit[2] MOSI=1 MISO=1 | TX=10010000000011xx RX=01110111111001xx
+[BIT] t=17925 ns word=13 bit[1] MOSI=1 MISO=1 | TX=100100000000111x RX=011101111110011x
+[BIT] t=18005 ns word=13 bit[0] MOSI=1 MISO=1 | TX=1001000000001111 RX=0111011111100111
+[RX]  t=18086 ns word=13 MOSI=0x900f MISO=0x77e7 rx_data=0x77e7 SS_n=1 OK
+[END] t=18110 ns word=13 resposta consumida
+
+[TX]  t=18125 ns word=14 TX=0x3e22 RX_esperado=0xa80e last=1
+[BIT] t=18175 ns word=14 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=18255 ns word=14 bit[14] MOSI=0 MISO=0 | TX=00xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=18335 ns word=14 bit[13] MOSI=1 MISO=1 | TX=001xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=18415 ns word=14 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=18495 ns word=14 bit[11] MOSI=1 MISO=1 | TX=00111xxxxxxxxxxx RX=10101xxxxxxxxxxx
+[BIT] t=18575 ns word=14 bit[10] MOSI=1 MISO=0 | TX=001111xxxxxxxxxx RX=101010xxxxxxxxxx
+[BIT] t=18655 ns word=14 bit[9] MOSI=1 MISO=0 | TX=0011111xxxxxxxxx RX=1010100xxxxxxxxx
+[BIT] t=18735 ns word=14 bit[8] MOSI=0 MISO=0 | TX=00111110xxxxxxxx RX=10101000xxxxxxxx
+[BIT] t=18815 ns word=14 bit[7] MOSI=0 MISO=0 | TX=001111100xxxxxxx RX=101010000xxxxxxx
+[BIT] t=18895 ns word=14 bit[6] MOSI=0 MISO=0 | TX=0011111000xxxxxx RX=1010100000xxxxxx
+[BIT] t=18975 ns word=14 bit[5] MOSI=1 MISO=0 | TX=00111110001xxxxx RX=10101000000xxxxx
+[BIT] t=19055 ns word=14 bit[4] MOSI=0 MISO=0 | TX=001111100010xxxx RX=101010000000xxxx
+[BIT] t=19135 ns word=14 bit[3] MOSI=0 MISO=1 | TX=0011111000100xxx RX=1010100000001xxx
+[BIT] t=19215 ns word=14 bit[2] MOSI=0 MISO=1 | TX=00111110001000xx RX=10101000000011xx
+[BIT] t=19295 ns word=14 bit[1] MOSI=1 MISO=1 | TX=001111100010001x RX=101010000000111x
+[BIT] t=19375 ns word=14 bit[0] MOSI=0 MISO=0 | TX=0011111000100010 RX=1010100000001110
+[RX]  t=19456 ns word=14 MOSI=0x3e22 MISO=0xa80e rx_data=0xa80e SS_n=1 OK
+[END] t=19490 ns word=14 resposta consumida
+
+[TX]  t=19505 ns word=15 TX=0xa719 RX_esperado=0x833b last=1
+[BIT] t=19555 ns word=15 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=19635 ns word=15 bit[14] MOSI=0 MISO=0 | TX=10xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=19715 ns word=15 bit[13] MOSI=1 MISO=0 | TX=101xxxxxxxxxxxxx RX=100xxxxxxxxxxxxx
+[BIT] t=19795 ns word=15 bit[12] MOSI=0 MISO=0 | TX=1010xxxxxxxxxxxx RX=1000xxxxxxxxxxxx
+[BIT] t=19875 ns word=15 bit[11] MOSI=0 MISO=0 | TX=10100xxxxxxxxxxx RX=10000xxxxxxxxxxx
+[BIT] t=19955 ns word=15 bit[10] MOSI=1 MISO=0 | TX=101001xxxxxxxxxx RX=100000xxxxxxxxxx
+[BIT] t=20035 ns word=15 bit[9] MOSI=1 MISO=1 | TX=1010011xxxxxxxxx RX=1000001xxxxxxxxx
+[BIT] t=20115 ns word=15 bit[8] MOSI=1 MISO=1 | TX=10100111xxxxxxxx RX=10000011xxxxxxxx
+[BIT] t=20195 ns word=15 bit[7] MOSI=0 MISO=0 | TX=101001110xxxxxxx RX=100000110xxxxxxx
+[BIT] t=20275 ns word=15 bit[6] MOSI=0 MISO=0 | TX=1010011100xxxxxx RX=1000001100xxxxxx
+[BIT] t=20355 ns word=15 bit[5] MOSI=0 MISO=1 | TX=10100111000xxxxx RX=10000011001xxxxx
+[BIT] t=20435 ns word=15 bit[4] MOSI=1 MISO=1 | TX=101001110001xxxx RX=100000110011xxxx
+[BIT] t=20515 ns word=15 bit[3] MOSI=1 MISO=1 | TX=1010011100011xxx RX=1000001100111xxx
+[BIT] t=20595 ns word=15 bit[2] MOSI=0 MISO=0 | TX=10100111000110xx RX=10000011001110xx
+[BIT] t=20675 ns word=15 bit[1] MOSI=0 MISO=1 | TX=101001110001100x RX=100000110011101x
+[BIT] t=20755 ns word=15 bit[0] MOSI=1 MISO=1 | TX=1010011100011001 RX=1000001100111011
+[RX]  t=20836 ns word=15 MOSI=0xa719 MISO=0x833b rx_data=0x833b SS_n=1 OK
+[END] t=20880 ns word=15 resposta consumida
+
+[TX]  t=20895 ns word=16 TX=0x65a4 RX_esperado=0xfc7b last=1
+[BIT] t=20945 ns word=16 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=21025 ns word=16 bit[14] MOSI=1 MISO=1 | TX=01xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=21105 ns word=16 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=21185 ns word=16 bit[12] MOSI=0 MISO=1 | TX=0110xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=21265 ns word=16 bit[11] MOSI=0 MISO=1 | TX=01100xxxxxxxxxxx RX=11111xxxxxxxxxxx
+[BIT] t=21345 ns word=16 bit[10] MOSI=1 MISO=1 | TX=011001xxxxxxxxxx RX=111111xxxxxxxxxx
+[BIT] t=21425 ns word=16 bit[9] MOSI=0 MISO=0 | TX=0110010xxxxxxxxx RX=1111110xxxxxxxxx
+[BIT] t=21505 ns word=16 bit[8] MOSI=1 MISO=0 | TX=01100101xxxxxxxx RX=11111100xxxxxxxx
+[BIT] t=21585 ns word=16 bit[7] MOSI=1 MISO=0 | TX=011001011xxxxxxx RX=111111000xxxxxxx
+[BIT] t=21665 ns word=16 bit[6] MOSI=0 MISO=1 | TX=0110010110xxxxxx RX=1111110001xxxxxx
+[BIT] t=21745 ns word=16 bit[5] MOSI=1 MISO=1 | TX=01100101101xxxxx RX=11111100011xxxxx
+[BIT] t=21825 ns word=16 bit[4] MOSI=0 MISO=1 | TX=011001011010xxxx RX=111111000111xxxx
+[BIT] t=21905 ns word=16 bit[3] MOSI=0 MISO=1 | TX=0110010110100xxx RX=1111110001111xxx
+[BIT] t=21985 ns word=16 bit[2] MOSI=1 MISO=0 | TX=01100101101001xx RX=11111100011110xx
+[BIT] t=22065 ns word=16 bit[1] MOSI=0 MISO=1 | TX=011001011010010x RX=111111000111101x
+[BIT] t=22145 ns word=16 bit[0] MOSI=0 MISO=1 | TX=0110010110100100 RX=1111110001111011
+[RX]  t=22226 ns word=16 MOSI=0x65a4 MISO=0xfc7b rx_data=0xfc7b SS_n=1 OK
+[END] t=22240 ns word=16 resposta consumida
+
+[TX]  t=22255 ns word=17 TX=0x74b3 RX_esperado=0x2636 last=1
+[BIT] t=22305 ns word=17 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=22385 ns word=17 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=22465 ns word=17 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=001xxxxxxxxxxxxx
+[BIT] t=22545 ns word=17 bit[12] MOSI=1 MISO=0 | TX=0111xxxxxxxxxxxx RX=0010xxxxxxxxxxxx
+[BIT] t=22625 ns word=17 bit[11] MOSI=0 MISO=0 | TX=01110xxxxxxxxxxx RX=00100xxxxxxxxxxx
+[BIT] t=22705 ns word=17 bit[10] MOSI=1 MISO=1 | TX=011101xxxxxxxxxx RX=001001xxxxxxxxxx
+[BIT] t=22785 ns word=17 bit[9] MOSI=0 MISO=1 | TX=0111010xxxxxxxxx RX=0010011xxxxxxxxx
+[BIT] t=22865 ns word=17 bit[8] MOSI=0 MISO=0 | TX=01110100xxxxxxxx RX=00100110xxxxxxxx
+[BIT] t=22945 ns word=17 bit[7] MOSI=1 MISO=0 | TX=011101001xxxxxxx RX=001001100xxxxxxx
+[BIT] t=23025 ns word=17 bit[6] MOSI=0 MISO=0 | TX=0111010010xxxxxx RX=0010011000xxxxxx
+[BIT] t=23105 ns word=17 bit[5] MOSI=1 MISO=1 | TX=01110100101xxxxx RX=00100110001xxxxx
+[BIT] t=23185 ns word=17 bit[4] MOSI=1 MISO=1 | TX=011101001011xxxx RX=001001100011xxxx
+[BIT] t=23265 ns word=17 bit[3] MOSI=0 MISO=0 | TX=0111010010110xxx RX=0010011000110xxx
+[BIT] t=23345 ns word=17 bit[2] MOSI=0 MISO=1 | TX=01110100101100xx RX=00100110001101xx
+[BIT] t=23425 ns word=17 bit[1] MOSI=1 MISO=1 | TX=011101001011001x RX=001001100011011x
+[BIT] t=23505 ns word=17 bit[0] MOSI=1 MISO=0 | TX=0111010010110011 RX=0010011000110110
+[RX]  t=23586 ns word=17 MOSI=0x74b3 MISO=0x2636 rx_data=0x2636 SS_n=1 OK
+[END] t=23610 ns word=17 resposta consumida
+
+[TX]  t=23625 ns word=18 TX=0x3276 RX_esperado=0x452d last=1
+[BIT] t=23675 ns word=18 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=23755 ns word=18 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=23835 ns word=18 bit[13] MOSI=1 MISO=0 | TX=001xxxxxxxxxxxxx RX=010xxxxxxxxxxxxx
+[BIT] t=23915 ns word=18 bit[12] MOSI=1 MISO=0 | TX=0011xxxxxxxxxxxx RX=0100xxxxxxxxxxxx
+[BIT] t=23995 ns word=18 bit[11] MOSI=0 MISO=0 | TX=00110xxxxxxxxxxx RX=01000xxxxxxxxxxx
+[BIT] t=24075 ns word=18 bit[10] MOSI=0 MISO=1 | TX=001100xxxxxxxxxx RX=010001xxxxxxxxxx
+[BIT] t=24155 ns word=18 bit[9] MOSI=1 MISO=0 | TX=0011001xxxxxxxxx RX=0100010xxxxxxxxx
+[BIT] t=24235 ns word=18 bit[8] MOSI=0 MISO=1 | TX=00110010xxxxxxxx RX=01000101xxxxxxxx
+[BIT] t=24315 ns word=18 bit[7] MOSI=0 MISO=0 | TX=001100100xxxxxxx RX=010001010xxxxxxx
+[BIT] t=24395 ns word=18 bit[6] MOSI=1 MISO=0 | TX=0011001001xxxxxx RX=0100010100xxxxxx
+[BIT] t=24475 ns word=18 bit[5] MOSI=1 MISO=1 | TX=00110010011xxxxx RX=01000101001xxxxx
+[BIT] t=24555 ns word=18 bit[4] MOSI=1 MISO=0 | TX=001100100111xxxx RX=010001010010xxxx
+[BIT] t=24635 ns word=18 bit[3] MOSI=0 MISO=1 | TX=0011001001110xxx RX=0100010100101xxx
+[BIT] t=24715 ns word=18 bit[2] MOSI=1 MISO=1 | TX=00110010011101xx RX=01000101001011xx
+[BIT] t=24795 ns word=18 bit[1] MOSI=1 MISO=0 | TX=001100100111011x RX=010001010010110x
+[BIT] t=24875 ns word=18 bit[0] MOSI=0 MISO=1 | TX=0011001001110110 RX=0100010100101101
+[RX]  t=24956 ns word=18 MOSI=0x3276 MISO=0x452d rx_data=0x452d SS_n=1 OK
+[END] t=24990 ns word=18 resposta consumida
+
+[TX]  t=25005 ns word=19 TX=0x875d RX_esperado=0xaf5b last=1
+[BIT] t=25055 ns word=19 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=25135 ns word=19 bit[14] MOSI=0 MISO=0 | TX=10xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=25215 ns word=19 bit[13] MOSI=0 MISO=1 | TX=100xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=25295 ns word=19 bit[12] MOSI=0 MISO=0 | TX=1000xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=25375 ns word=19 bit[11] MOSI=0 MISO=1 | TX=10000xxxxxxxxxxx RX=10101xxxxxxxxxxx
+[BIT] t=25455 ns word=19 bit[10] MOSI=1 MISO=1 | TX=100001xxxxxxxxxx RX=101011xxxxxxxxxx
+[BIT] t=25535 ns word=19 bit[9] MOSI=1 MISO=1 | TX=1000011xxxxxxxxx RX=1010111xxxxxxxxx
+[BIT] t=25615 ns word=19 bit[8] MOSI=1 MISO=1 | TX=10000111xxxxxxxx RX=10101111xxxxxxxx
+[BIT] t=25695 ns word=19 bit[7] MOSI=0 MISO=0 | TX=100001110xxxxxxx RX=101011110xxxxxxx
+[BIT] t=25775 ns word=19 bit[6] MOSI=1 MISO=1 | TX=1000011101xxxxxx RX=1010111101xxxxxx
+[BIT] t=25855 ns word=19 bit[5] MOSI=0 MISO=0 | TX=10000111010xxxxx RX=10101111010xxxxx
+[BIT] t=25935 ns word=19 bit[4] MOSI=1 MISO=1 | TX=100001110101xxxx RX=101011110101xxxx
+[BIT] t=26015 ns word=19 bit[3] MOSI=1 MISO=1 | TX=1000011101011xxx RX=1010111101011xxx
+[BIT] t=26095 ns word=19 bit[2] MOSI=1 MISO=0 | TX=10000111010111xx RX=10101111010110xx
+[BIT] t=26175 ns word=19 bit[1] MOSI=0 MISO=1 | TX=100001110101110x RX=101011110101101x
+[BIT] t=26255 ns word=19 bit[0] MOSI=1 MISO=1 | TX=1000011101011101 RX=1010111101011011
+[RX]  t=26336 ns word=19 MOSI=0x875d MISO=0xaf5b rx_data=0xaf5b SS_n=1 OK
+[END] t=26380 ns word=19 resposta consumida
+
+[TX]  t=26395 ns word=20 TX=0xe118 RX_esperado=0xd418 last=1
+[BIT] t=26445 ns word=20 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=26525 ns word=20 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=26605 ns word=20 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=110xxxxxxxxxxxxx
+[BIT] t=26685 ns word=20 bit[12] MOSI=0 MISO=1 | TX=1110xxxxxxxxxxxx RX=1101xxxxxxxxxxxx
+[BIT] t=26765 ns word=20 bit[11] MOSI=0 MISO=0 | TX=11100xxxxxxxxxxx RX=11010xxxxxxxxxxx
+[BIT] t=26845 ns word=20 bit[10] MOSI=0 MISO=1 | TX=111000xxxxxxxxxx RX=110101xxxxxxxxxx
+[BIT] t=26925 ns word=20 bit[9] MOSI=0 MISO=0 | TX=1110000xxxxxxxxx RX=1101010xxxxxxxxx
+[BIT] t=27005 ns word=20 bit[8] MOSI=1 MISO=0 | TX=11100001xxxxxxxx RX=11010100xxxxxxxx
+[BIT] t=27085 ns word=20 bit[7] MOSI=0 MISO=0 | TX=111000010xxxxxxx RX=110101000xxxxxxx
+[BIT] t=27165 ns word=20 bit[6] MOSI=0 MISO=0 | TX=1110000100xxxxxx RX=1101010000xxxxxx
+[BIT] t=27245 ns word=20 bit[5] MOSI=0 MISO=0 | TX=11100001000xxxxx RX=11010100000xxxxx
+[BIT] t=27325 ns word=20 bit[4] MOSI=1 MISO=1 | TX=111000010001xxxx RX=110101000001xxxx
+[BIT] t=27405 ns word=20 bit[3] MOSI=1 MISO=1 | TX=1110000100011xxx RX=1101010000011xxx
+[BIT] t=27485 ns word=20 bit[2] MOSI=0 MISO=0 | TX=11100001000110xx RX=11010100000110xx
+[BIT] t=27565 ns word=20 bit[1] MOSI=0 MISO=0 | TX=111000010001100x RX=110101000001100x
+[BIT] t=27645 ns word=20 bit[0] MOSI=0 MISO=0 | TX=1110000100011000 RX=1101010000011000
+[RX]  t=27726 ns word=20 MOSI=0xe118 MISO=0xd418 rx_data=0xd418 SS_n=1 OK
+[END] t=27740 ns word=20 resposta consumida
+
+[TX]  t=27755 ns word=21 TX=0xf197 RX_esperado=0xe6b9 last=1
+[BIT] t=27805 ns word=21 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=27885 ns word=21 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=27965 ns word=21 bit[13] MOSI=1 MISO=1 | TX=111xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=28045 ns word=21 bit[12] MOSI=1 MISO=0 | TX=1111xxxxxxxxxxxx RX=1110xxxxxxxxxxxx
+[BIT] t=28125 ns word=21 bit[11] MOSI=0 MISO=0 | TX=11110xxxxxxxxxxx RX=11100xxxxxxxxxxx
+[BIT] t=28205 ns word=21 bit[10] MOSI=0 MISO=1 | TX=111100xxxxxxxxxx RX=111001xxxxxxxxxx
+[BIT] t=28285 ns word=21 bit[9] MOSI=0 MISO=1 | TX=1111000xxxxxxxxx RX=1110011xxxxxxxxx
+[BIT] t=28365 ns word=21 bit[8] MOSI=1 MISO=0 | TX=11110001xxxxxxxx RX=11100110xxxxxxxx
+[BIT] t=28445 ns word=21 bit[7] MOSI=1 MISO=1 | TX=111100011xxxxxxx RX=111001101xxxxxxx
+[BIT] t=28525 ns word=21 bit[6] MOSI=0 MISO=0 | TX=1111000110xxxxxx RX=1110011010xxxxxx
+[BIT] t=28605 ns word=21 bit[5] MOSI=0 MISO=1 | TX=11110001100xxxxx RX=11100110101xxxxx
+[BIT] t=28685 ns word=21 bit[4] MOSI=1 MISO=1 | TX=111100011001xxxx RX=111001101011xxxx
+[BIT] t=28765 ns word=21 bit[3] MOSI=0 MISO=1 | TX=1111000110010xxx RX=1110011010111xxx
+[BIT] t=28845 ns word=21 bit[2] MOSI=1 MISO=0 | TX=11110001100101xx RX=11100110101110xx
+[BIT] t=28925 ns word=21 bit[1] MOSI=1 MISO=0 | TX=111100011001011x RX=111001101011100x
+[BIT] t=29005 ns word=21 bit[0] MOSI=1 MISO=1 | TX=1111000110010111 RX=1110011010111001
+[RX]  t=29086 ns word=21 MOSI=0xf197 MISO=0xe6b9 rx_data=0xe6b9 SS_n=1 OK
+[END] t=29110 ns word=21 resposta consumida
+
+[TX]  t=29125 ns word=22 TX=0x620a RX_esperado=0xa1e1 last=1
+[BIT] t=29175 ns word=22 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=29255 ns word=22 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=29335 ns word=22 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=29415 ns word=22 bit[12] MOSI=0 MISO=0 | TX=0110xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=29495 ns word=22 bit[11] MOSI=0 MISO=0 | TX=01100xxxxxxxxxxx RX=10100xxxxxxxxxxx
+[BIT] t=29575 ns word=22 bit[10] MOSI=0 MISO=0 | TX=011000xxxxxxxxxx RX=101000xxxxxxxxxx
+[BIT] t=29655 ns word=22 bit[9] MOSI=1 MISO=0 | TX=0110001xxxxxxxxx RX=1010000xxxxxxxxx
+[BIT] t=29735 ns word=22 bit[8] MOSI=0 MISO=1 | TX=01100010xxxxxxxx RX=10100001xxxxxxxx
+[BIT] t=29815 ns word=22 bit[7] MOSI=0 MISO=1 | TX=011000100xxxxxxx RX=101000011xxxxxxx
+[BIT] t=29895 ns word=22 bit[6] MOSI=0 MISO=1 | TX=0110001000xxxxxx RX=1010000111xxxxxx
+[BIT] t=29975 ns word=22 bit[5] MOSI=0 MISO=1 | TX=01100010000xxxxx RX=10100001111xxxxx
+[BIT] t=30055 ns word=22 bit[4] MOSI=0 MISO=0 | TX=011000100000xxxx RX=101000011110xxxx
+[BIT] t=30135 ns word=22 bit[3] MOSI=1 MISO=0 | TX=0110001000001xxx RX=1010000111100xxx
+[BIT] t=30215 ns word=22 bit[2] MOSI=0 MISO=0 | TX=01100010000010xx RX=10100001111000xx
+[BIT] t=30295 ns word=22 bit[1] MOSI=1 MISO=0 | TX=011000100000101x RX=101000011110000x
+[BIT] t=30375 ns word=22 bit[0] MOSI=0 MISO=1 | TX=0110001000001010 RX=1010000111100001
+[RX]  t=30456 ns word=22 MOSI=0x620a MISO=0xa1e1 rx_data=0xa1e1 SS_n=1 OK
+[END] t=30490 ns word=22 resposta consumida
+
+[TX]  t=30505 ns word=23 TX=0xe9e1 RX_esperado=0xd4ea last=1
+[BIT] t=30555 ns word=23 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=30635 ns word=23 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=30715 ns word=23 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=110xxxxxxxxxxxxx
+[BIT] t=30795 ns word=23 bit[12] MOSI=0 MISO=1 | TX=1110xxxxxxxxxxxx RX=1101xxxxxxxxxxxx
+[BIT] t=30875 ns word=23 bit[11] MOSI=1 MISO=0 | TX=11101xxxxxxxxxxx RX=11010xxxxxxxxxxx
+[BIT] t=30955 ns word=23 bit[10] MOSI=0 MISO=1 | TX=111010xxxxxxxxxx RX=110101xxxxxxxxxx
+[BIT] t=31035 ns word=23 bit[9] MOSI=0 MISO=0 | TX=1110100xxxxxxxxx RX=1101010xxxxxxxxx
+[BIT] t=31115 ns word=23 bit[8] MOSI=1 MISO=0 | TX=11101001xxxxxxxx RX=11010100xxxxxxxx
+[BIT] t=31195 ns word=23 bit[7] MOSI=1 MISO=1 | TX=111010011xxxxxxx RX=110101001xxxxxxx
+[BIT] t=31275 ns word=23 bit[6] MOSI=1 MISO=1 | TX=1110100111xxxxxx RX=1101010011xxxxxx
+[BIT] t=31355 ns word=23 bit[5] MOSI=1 MISO=1 | TX=11101001111xxxxx RX=11010100111xxxxx
+[BIT] t=31435 ns word=23 bit[4] MOSI=0 MISO=0 | TX=111010011110xxxx RX=110101001110xxxx
+[BIT] t=31515 ns word=23 bit[3] MOSI=0 MISO=1 | TX=1110100111100xxx RX=1101010011101xxx
+[BIT] t=31595 ns word=23 bit[2] MOSI=0 MISO=0 | TX=11101001111000xx RX=11010100111010xx
+[BIT] t=31675 ns word=23 bit[1] MOSI=0 MISO=1 | TX=111010011110000x RX=110101001110101x
+[BIT] t=31755 ns word=23 bit[0] MOSI=1 MISO=0 | TX=1110100111100001 RX=1101010011101010
+[RX]  t=31836 ns word=23 MOSI=0xe9e1 MISO=0xd4ea rx_data=0xd4ea SS_n=1 OK
+[END] t=31880 ns word=23 resposta consumida
+
+[TX]  t=31895 ns word=24 TX=0x79cc RX_esperado=0x7c85 last=1
+[BIT] t=31945 ns word=24 bit[15] MOSI=0 MISO=0 | TX=0xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=32025 ns word=24 bit[14] MOSI=1 MISO=1 | TX=01xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=32105 ns word=24 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=011xxxxxxxxxxxxx
+[BIT] t=32185 ns word=24 bit[12] MOSI=1 MISO=1 | TX=0111xxxxxxxxxxxx RX=0111xxxxxxxxxxxx
+[BIT] t=32265 ns word=24 bit[11] MOSI=1 MISO=1 | TX=01111xxxxxxxxxxx RX=01111xxxxxxxxxxx
+[BIT] t=32345 ns word=24 bit[10] MOSI=0 MISO=1 | TX=011110xxxxxxxxxx RX=011111xxxxxxxxxx
+[BIT] t=32425 ns word=24 bit[9] MOSI=0 MISO=0 | TX=0111100xxxxxxxxx RX=0111110xxxxxxxxx
+[BIT] t=32505 ns word=24 bit[8] MOSI=1 MISO=0 | TX=01111001xxxxxxxx RX=01111100xxxxxxxx
+[BIT] t=32585 ns word=24 bit[7] MOSI=1 MISO=1 | TX=011110011xxxxxxx RX=011111001xxxxxxx
+[BIT] t=32665 ns word=24 bit[6] MOSI=1 MISO=0 | TX=0111100111xxxxxx RX=0111110010xxxxxx
+[BIT] t=32745 ns word=24 bit[5] MOSI=0 MISO=0 | TX=01111001110xxxxx RX=01111100100xxxxx
+[BIT] t=32825 ns word=24 bit[4] MOSI=0 MISO=0 | TX=011110011100xxxx RX=011111001000xxxx
+[BIT] t=32905 ns word=24 bit[3] MOSI=1 MISO=0 | TX=0111100111001xxx RX=0111110010000xxx
+[BIT] t=32985 ns word=24 bit[2] MOSI=1 MISO=1 | TX=01111001110011xx RX=01111100100001xx
+[BIT] t=33065 ns word=24 bit[1] MOSI=0 MISO=0 | TX=011110011100110x RX=011111001000010x
+[BIT] t=33145 ns word=24 bit[0] MOSI=0 MISO=1 | TX=0111100111001100 RX=0111110010000101
+[RX]  t=33226 ns word=24 MOSI=0x79cc MISO=0x7c85 rx_data=0x7c85 SS_n=1 OK
+[END] t=33240 ns word=24 resposta consumida
+
+[TX]  t=33255 ns word=25 TX=0x6abb RX_esperado=0xa2a9 last=1
+[BIT] t=33305 ns word=25 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=33385 ns word=25 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=33465 ns word=25 bit[13] MOSI=1 MISO=1 | TX=011xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=33545 ns word=25 bit[12] MOSI=0 MISO=0 | TX=0110xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=33625 ns word=25 bit[11] MOSI=1 MISO=0 | TX=01101xxxxxxxxxxx RX=10100xxxxxxxxxxx
+[BIT] t=33705 ns word=25 bit[10] MOSI=0 MISO=0 | TX=011010xxxxxxxxxx RX=101000xxxxxxxxxx
+[BIT] t=33785 ns word=25 bit[9] MOSI=1 MISO=1 | TX=0110101xxxxxxxxx RX=1010001xxxxxxxxx
+[BIT] t=33865 ns word=25 bit[8] MOSI=0 MISO=0 | TX=01101010xxxxxxxx RX=10100010xxxxxxxx
+[BIT] t=33945 ns word=25 bit[7] MOSI=1 MISO=1 | TX=011010101xxxxxxx RX=101000101xxxxxxx
+[BIT] t=34025 ns word=25 bit[6] MOSI=0 MISO=0 | TX=0110101010xxxxxx RX=1010001010xxxxxx
+[BIT] t=34105 ns word=25 bit[5] MOSI=1 MISO=1 | TX=01101010101xxxxx RX=10100010101xxxxx
+[BIT] t=34185 ns word=25 bit[4] MOSI=1 MISO=0 | TX=011010101011xxxx RX=101000101010xxxx
+[BIT] t=34265 ns word=25 bit[3] MOSI=1 MISO=1 | TX=0110101010111xxx RX=1010001010101xxx
+[BIT] t=34345 ns word=25 bit[2] MOSI=0 MISO=0 | TX=01101010101110xx RX=10100010101010xx
+[BIT] t=34425 ns word=25 bit[1] MOSI=1 MISO=0 | TX=011010101011101x RX=101000101010100x
+[BIT] t=34505 ns word=25 bit[0] MOSI=1 MISO=1 | TX=0110101010111011 RX=1010001010101001
+[RX]  t=34586 ns word=25 MOSI=0x6abb MISO=0xa2a9 rx_data=0xa2a9 SS_n=1 OK
+[END] t=34610 ns word=25 resposta consumida
+
+[TX]  t=34625 ns word=26 TX=0xe0de RX_esperado=0x6bd2 last=1
+[BIT] t=34675 ns word=26 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=34755 ns word=26 bit[14] MOSI=1 MISO=1 | TX=11xxxxxxxxxxxxxx RX=01xxxxxxxxxxxxxx
+[BIT] t=34835 ns word=26 bit[13] MOSI=1 MISO=1 | TX=111xxxxxxxxxxxxx RX=011xxxxxxxxxxxxx
+[BIT] t=34915 ns word=26 bit[12] MOSI=0 MISO=0 | TX=1110xxxxxxxxxxxx RX=0110xxxxxxxxxxxx
+[BIT] t=34995 ns word=26 bit[11] MOSI=0 MISO=1 | TX=11100xxxxxxxxxxx RX=01101xxxxxxxxxxx
+[BIT] t=35075 ns word=26 bit[10] MOSI=0 MISO=0 | TX=111000xxxxxxxxxx RX=011010xxxxxxxxxx
+[BIT] t=35155 ns word=26 bit[9] MOSI=0 MISO=1 | TX=1110000xxxxxxxxx RX=0110101xxxxxxxxx
+[BIT] t=35235 ns word=26 bit[8] MOSI=0 MISO=1 | TX=11100000xxxxxxxx RX=01101011xxxxxxxx
+[BIT] t=35315 ns word=26 bit[7] MOSI=1 MISO=1 | TX=111000001xxxxxxx RX=011010111xxxxxxx
+[BIT] t=35395 ns word=26 bit[6] MOSI=1 MISO=1 | TX=1110000011xxxxxx RX=0110101111xxxxxx
+[BIT] t=35475 ns word=26 bit[5] MOSI=0 MISO=0 | TX=11100000110xxxxx RX=01101011110xxxxx
+[BIT] t=35555 ns word=26 bit[4] MOSI=1 MISO=1 | TX=111000001101xxxx RX=011010111101xxxx
+[BIT] t=35635 ns word=26 bit[3] MOSI=1 MISO=0 | TX=1110000011011xxx RX=0110101111010xxx
+[BIT] t=35715 ns word=26 bit[2] MOSI=1 MISO=0 | TX=11100000110111xx RX=01101011110100xx
+[BIT] t=35795 ns word=26 bit[1] MOSI=1 MISO=1 | TX=111000001101111x RX=011010111101001x
+[BIT] t=35875 ns word=26 bit[0] MOSI=0 MISO=0 | TX=1110000011011110 RX=0110101111010010
+[RX]  t=35956 ns word=26 MOSI=0xe0de MISO=0x6bd2 rx_data=0x6bd2 SS_n=1 OK
+[END] t=35990 ns word=26 resposta consumida
+
+[TX]  t=36005 ns word=27 TX=0xd2a5 RX_esperado=0xb16a last=1
+[BIT] t=36055 ns word=27 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=36135 ns word=27 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=36215 ns word=27 bit[13] MOSI=0 MISO=1 | TX=110xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=36295 ns word=27 bit[12] MOSI=1 MISO=1 | TX=1101xxxxxxxxxxxx RX=1011xxxxxxxxxxxx
+[BIT] t=36375 ns word=27 bit[11] MOSI=0 MISO=0 | TX=11010xxxxxxxxxxx RX=10110xxxxxxxxxxx
+[BIT] t=36455 ns word=27 bit[10] MOSI=0 MISO=0 | TX=110100xxxxxxxxxx RX=101100xxxxxxxxxx
+[BIT] t=36535 ns word=27 bit[9] MOSI=1 MISO=0 | TX=1101001xxxxxxxxx RX=1011000xxxxxxxxx
+[BIT] t=36615 ns word=27 bit[8] MOSI=0 MISO=1 | TX=11010010xxxxxxxx RX=10110001xxxxxxxx
+[BIT] t=36695 ns word=27 bit[7] MOSI=1 MISO=0 | TX=110100101xxxxxxx RX=101100010xxxxxxx
+[BIT] t=36775 ns word=27 bit[6] MOSI=0 MISO=1 | TX=1101001010xxxxxx RX=1011000101xxxxxx
+[BIT] t=36855 ns word=27 bit[5] MOSI=1 MISO=1 | TX=11010010101xxxxx RX=10110001011xxxxx
+[BIT] t=36935 ns word=27 bit[4] MOSI=0 MISO=0 | TX=110100101010xxxx RX=101100010110xxxx
+[BIT] t=37015 ns word=27 bit[3] MOSI=0 MISO=1 | TX=1101001010100xxx RX=1011000101101xxx
+[BIT] t=37095 ns word=27 bit[2] MOSI=1 MISO=0 | TX=11010010101001xx RX=10110001011010xx
+[BIT] t=37175 ns word=27 bit[1] MOSI=0 MISO=1 | TX=110100101010010x RX=101100010110101x
+[BIT] t=37255 ns word=27 bit[0] MOSI=1 MISO=0 | TX=1101001010100101 RX=1011000101101010
+[RX]  t=37336 ns word=27 MOSI=0xd2a5 MISO=0xb16a rx_data=0xb16a SS_n=1 OK
+[END] t=37380 ns word=27 resposta consumida
+
+--- Padroes extremos e consumidor pronto antecipadamente ---
+[TX]  t=37395 ns word=28 TX=0xffff RX_esperado=0x0000 last=1
+[BIT] t=37445 ns word=28 bit[15] MOSI=1 MISO=0 | TX=1xxxxxxxxxxxxxxx RX=0xxxxxxxxxxxxxxx
+[BIT] t=37525 ns word=28 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=00xxxxxxxxxxxxxx
+[BIT] t=37605 ns word=28 bit[13] MOSI=1 MISO=0 | TX=111xxxxxxxxxxxxx RX=000xxxxxxxxxxxxx
+[BIT] t=37685 ns word=28 bit[12] MOSI=1 MISO=0 | TX=1111xxxxxxxxxxxx RX=0000xxxxxxxxxxxx
+[BIT] t=37765 ns word=28 bit[11] MOSI=1 MISO=0 | TX=11111xxxxxxxxxxx RX=00000xxxxxxxxxxx
+[BIT] t=37845 ns word=28 bit[10] MOSI=1 MISO=0 | TX=111111xxxxxxxxxx RX=000000xxxxxxxxxx
+[BIT] t=37925 ns word=28 bit[9] MOSI=1 MISO=0 | TX=1111111xxxxxxxxx RX=0000000xxxxxxxxx
+[BIT] t=38005 ns word=28 bit[8] MOSI=1 MISO=0 | TX=11111111xxxxxxxx RX=00000000xxxxxxxx
+[BIT] t=38085 ns word=28 bit[7] MOSI=1 MISO=0 | TX=111111111xxxxxxx RX=000000000xxxxxxx
+[BIT] t=38165 ns word=28 bit[6] MOSI=1 MISO=0 | TX=1111111111xxxxxx RX=0000000000xxxxxx
+[BIT] t=38245 ns word=28 bit[5] MOSI=1 MISO=0 | TX=11111111111xxxxx RX=00000000000xxxxx
+[BIT] t=38325 ns word=28 bit[4] MOSI=1 MISO=0 | TX=111111111111xxxx RX=000000000000xxxx
+[BIT] t=38405 ns word=28 bit[3] MOSI=1 MISO=0 | TX=1111111111111xxx RX=0000000000000xxx
+[BIT] t=38485 ns word=28 bit[2] MOSI=1 MISO=0 | TX=11111111111111xx RX=00000000000000xx
+[BIT] t=38565 ns word=28 bit[1] MOSI=1 MISO=0 | TX=111111111111111x RX=000000000000000x
+[BIT] t=38645 ns word=28 bit[0] MOSI=1 MISO=0 | TX=1111111111111111 RX=0000000000000000
+[RX]  t=38726 ns word=28 MOSI=0xffff MISO=0x0000 rx_data=0x0000 SS_n=1 OK
+[END] t=38740 ns word=28 resposta consumida
+
+[TX]  t=38755 ns word=29 TX=0x0000 RX_esperado=0xffff last=1
+[BIT] t=38805 ns word=29 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=38885 ns word=29 bit[14] MOSI=0 MISO=1 | TX=00xxxxxxxxxxxxxx RX=11xxxxxxxxxxxxxx
+[BIT] t=38965 ns word=29 bit[13] MOSI=0 MISO=1 | TX=000xxxxxxxxxxxxx RX=111xxxxxxxxxxxxx
+[BIT] t=39045 ns word=29 bit[12] MOSI=0 MISO=1 | TX=0000xxxxxxxxxxxx RX=1111xxxxxxxxxxxx
+[BIT] t=39125 ns word=29 bit[11] MOSI=0 MISO=1 | TX=00000xxxxxxxxxxx RX=11111xxxxxxxxxxx
+[BIT] t=39205 ns word=29 bit[10] MOSI=0 MISO=1 | TX=000000xxxxxxxxxx RX=111111xxxxxxxxxx
+[BIT] t=39285 ns word=29 bit[9] MOSI=0 MISO=1 | TX=0000000xxxxxxxxx RX=1111111xxxxxxxxx
+[BIT] t=39365 ns word=29 bit[8] MOSI=0 MISO=1 | TX=00000000xxxxxxxx RX=11111111xxxxxxxx
+[BIT] t=39445 ns word=29 bit[7] MOSI=0 MISO=1 | TX=000000000xxxxxxx RX=111111111xxxxxxx
+[BIT] t=39525 ns word=29 bit[6] MOSI=0 MISO=1 | TX=0000000000xxxxxx RX=1111111111xxxxxx
+[BIT] t=39605 ns word=29 bit[5] MOSI=0 MISO=1 | TX=00000000000xxxxx RX=11111111111xxxxx
+[BIT] t=39685 ns word=29 bit[4] MOSI=0 MISO=1 | TX=000000000000xxxx RX=111111111111xxxx
+[BIT] t=39765 ns word=29 bit[3] MOSI=0 MISO=1 | TX=0000000000000xxx RX=1111111111111xxx
+[BIT] t=39845 ns word=29 bit[2] MOSI=0 MISO=1 | TX=00000000000000xx RX=11111111111111xx
+[BIT] t=39925 ns word=29 bit[1] MOSI=0 MISO=1 | TX=000000000000000x RX=111111111111111x
+[BIT] t=40005 ns word=29 bit[0] MOSI=0 MISO=1 | TX=0000000000000000 RX=1111111111111111
+[RX]  t=40086 ns word=29 MOSI=0x0000 MISO=0xffff rx_data=0xffff SS_n=1 OK
+[END] t=40120 ns word=29 resposta consumida
+
+--- Desabilitacao com SS mantido ---
+[TX]  t=40135 ns word=30 TX=0x5555 RX_esperado=0xaaaa last=0
+[BIT] t=40185 ns word=30 bit[15] MOSI=0 MISO=1 | TX=0xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=40265 ns word=30 bit[14] MOSI=1 MISO=0 | TX=01xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=40345 ns word=30 bit[13] MOSI=0 MISO=1 | TX=010xxxxxxxxxxxxx RX=101xxxxxxxxxxxxx
+[BIT] t=40425 ns word=30 bit[12] MOSI=1 MISO=0 | TX=0101xxxxxxxxxxxx RX=1010xxxxxxxxxxxx
+[BIT] t=40505 ns word=30 bit[11] MOSI=0 MISO=1 | TX=01010xxxxxxxxxxx RX=10101xxxxxxxxxxx
+[BIT] t=40585 ns word=30 bit[10] MOSI=1 MISO=0 | TX=010101xxxxxxxxxx RX=101010xxxxxxxxxx
+[BIT] t=40665 ns word=30 bit[9] MOSI=0 MISO=1 | TX=0101010xxxxxxxxx RX=1010101xxxxxxxxx
+[BIT] t=40745 ns word=30 bit[8] MOSI=1 MISO=0 | TX=01010101xxxxxxxx RX=10101010xxxxxxxx
+[BIT] t=40825 ns word=30 bit[7] MOSI=0 MISO=1 | TX=010101010xxxxxxx RX=101010101xxxxxxx
+[BIT] t=40905 ns word=30 bit[6] MOSI=1 MISO=0 | TX=0101010101xxxxxx RX=1010101010xxxxxx
+[BIT] t=40985 ns word=30 bit[5] MOSI=0 MISO=1 | TX=01010101010xxxxx RX=10101010101xxxxx
+[BIT] t=41065 ns word=30 bit[4] MOSI=1 MISO=0 | TX=010101010101xxxx RX=101010101010xxxx
+[BIT] t=41145 ns word=30 bit[3] MOSI=0 MISO=1 | TX=0101010101010xxx RX=1010101010101xxx
+[BIT] t=41225 ns word=30 bit[2] MOSI=1 MISO=0 | TX=01010101010101xx RX=10101010101010xx
+[BIT] t=41305 ns word=30 bit[1] MOSI=0 MISO=1 | TX=010101010101010x RX=101010101010101x
+[BIT] t=41385 ns word=30 bit[0] MOSI=1 MISO=0 | TX=0101010101010101 RX=1010101010101010
+[RX]  t=41466 ns word=30 MOSI=0x5555 MISO=0xaaaa rx_data=0xaaaa SS_n=0 OK
+[END] t=41480 ns word=30 resposta consumida
+
+--- Teste manual: aborto durante palavra (sem trace de bits) ---
+--- Teste manual: reset com resposta pendente (sem trace de bits) ---
+--- Transferencia apos recuperacao ---
+[TX]  t=43225 ns word=31 TX=0xc3a5 RX_esperado=0x8137 last=1
+[BIT] t=43275 ns word=31 bit[15] MOSI=1 MISO=1 | TX=1xxxxxxxxxxxxxxx RX=1xxxxxxxxxxxxxxx
+[BIT] t=43355 ns word=31 bit[14] MOSI=1 MISO=0 | TX=11xxxxxxxxxxxxxx RX=10xxxxxxxxxxxxxx
+[BIT] t=43435 ns word=31 bit[13] MOSI=0 MISO=0 | TX=110xxxxxxxxxxxxx RX=100xxxxxxxxxxxxx
+[BIT] t=43515 ns word=31 bit[12] MOSI=0 MISO=0 | TX=1100xxxxxxxxxxxx RX=1000xxxxxxxxxxxx
+[BIT] t=43595 ns word=31 bit[11] MOSI=0 MISO=0 | TX=11000xxxxxxxxxxx RX=10000xxxxxxxxxxx
+[BIT] t=43675 ns word=31 bit[10] MOSI=0 MISO=0 | TX=110000xxxxxxxxxx RX=100000xxxxxxxxxx
+[BIT] t=43755 ns word=31 bit[9] MOSI=1 MISO=0 | TX=1100001xxxxxxxxx RX=1000000xxxxxxxxx
+[BIT] t=43835 ns word=31 bit[8] MOSI=1 MISO=1 | TX=11000011xxxxxxxx RX=10000001xxxxxxxx
+[BIT] t=43915 ns word=31 bit[7] MOSI=1 MISO=0 | TX=110000111xxxxxxx RX=100000010xxxxxxx
+[BIT] t=43995 ns word=31 bit[6] MOSI=0 MISO=0 | TX=1100001110xxxxxx RX=1000000100xxxxxx
+[BIT] t=44075 ns word=31 bit[5] MOSI=1 MISO=1 | TX=11000011101xxxxx RX=10000001001xxxxx
+[BIT] t=44155 ns word=31 bit[4] MOSI=0 MISO=1 | TX=110000111010xxxx RX=100000010011xxxx
+[BIT] t=44235 ns word=31 bit[3] MOSI=0 MISO=0 | TX=1100001110100xxx RX=1000000100110xxx
+[BIT] t=44315 ns word=31 bit[2] MOSI=1 MISO=1 | TX=11000011101001xx RX=10000001001101xx
+[BIT] t=44395 ns word=31 bit[1] MOSI=0 MISO=1 | TX=110000111010010x RX=100000010011011x
+[BIT] t=44475 ns word=31 bit[0] MOSI=1 MISO=1 | TX=1100001110100101 RX=1000000100110111
+[RX]  t=44556 ns word=31 MOSI=0xc3a5 MISO=0x8137 rx_data=0x8137 SS_n=1 OK
+[END] t=44580 ns word=31 resposta consumida
+
+PASS: A121 single-slave SPI half=4 startup=7 words=31
+C:\Users\joao9\GitHub\Projeto_Interface_A121\SPI_MODULE\systemverilog\tb\a121_spi_master_tb.sv:248: $finish called at 44580000 (1ps)
