@@ -72,6 +72,22 @@ comparar área e potência.
 
 ## Exportação de SDF e biblioteca basicCells
 
+### Abrir a netlist sintetizada no Genus
+
+Para visualizar o resultado existente de slow_p1_t0, execute na raiz do
+repositorio, em uma sessao grafica com o ambiente Cadence carregado:
+
+~~~bash
+genus -files SPI_MODULE/systemverilog/sintese/open_slow_p1_t0.tcl
+~~~
+
+O script carrega a Liberty registrada no manifest, a netlist mapeada e a SDC
+exportada, e abre a GUI com gui_show. Selecione o modulo na hierarquia e abra
+a visualizacao de esquematico. Nao refaz a sintese. Se o PDK mudou de pasta,
+defina A121_LIB_FILE com o caminho da mesma biblioteca slow antes de executar.
+Essa leitura permite inspecionar as celulas e conexoes exportadas; nao restaura
+o banco completo da sessao original de sintese.
+
 O script exporta o SDF depois de syn_map e, quando habilitado, syn_opt,
 na mesma pasta da netlist de cada combinação:
 

@@ -1,0 +1,157 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[20:41:10.360257] Configured Lic search path (22.01-s003): 5280@192.168.2.250
+
+Version: 22.16-s078_1, built Mon Jun 10 10:32:57 PDT 2024
+Options: -files SPI_MODULE/systemverilog/sintese/open_slow_p1_t0.tcl 
+Date:    Thu Nov 05 20:41:10 2026
+Host:    saitama (x86_64 w/Linux 4.18.0-553.el8_10.x86_64) (16cores*16cpus*1physical cpu*Common KVM processor 16384KB) (263594796KB)
+PID:     1910880
+OS:      Rocky Linux release 8.10 (Green Obsidian)
+
+Checking out license: Genus_Synthesis
+[20:41:10.437777] Periodic Lic check successful
+[20:41:10.437786] Feature usage summary:
+[20:41:10.437787] Genus_Synthesis
+
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (1 second elapsed).
+
+Loading tool scripts...
+Finished loading tool scripts (11 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source SPI_MODULE/systemverilog/sintese/open_slow_p1_t0.tcl
+#@ Begin verbose source ./SPI_MODULE/systemverilog/sintese/open_slow_p1_t0.tcl
+@file(open_slow_p1_t0.tcl) 3: set script_dir [file dirname [file normalize [info script]]]
+@file(open_slow_p1_t0.tcl) 4: set case_dir [file join $script_dir resultados slow_p1_t0_clk20p0_h4_s100000]
+@file(open_slow_p1_t0.tcl) 5: set manifest_file [file join $case_dir manifest.txt]
+@file(open_slow_p1_t0.tcl) 6: set netlist_file [file join $case_dir a121_spi_master_mapped.v]
+@file(open_slow_p1_t0.tcl) 7: set mapped_sdc [file join $case_dir a121_spi_master_mapped.sdc]
+@file(open_slow_p1_t0.tcl) 9: foreach path [list $manifest_file $netlist_file $mapped_sdc] {
+    if {![file isfile $path] || [file size $path] == 0} {
+        error "Resultado ausente ou vazio: $path"
+    }
+}
+@file(open_slow_p1_t0.tcl) 16: set channel [open $manifest_file r]
+@file(open_slow_p1_t0.tcl) 17: set manifest_text [read $channel]
+@file(open_slow_p1_t0.tcl) 18: close $channel
+@file(open_slow_p1_t0.tcl) 19: if {![regexp -line {^A121_LIB_FILE=(.+)$} $manifest_text -> lib_file]} {
+    error "A121_LIB_FILE nao encontrado em $manifest_file"
+}
+@file(open_slow_p1_t0.tcl) 23: if {[info exists ::env(A121_LIB_FILE)] && $::env(A121_LIB_FILE) ne ""} {
+    set lib_file $::env(A121_LIB_FILE)
+}
+@file(open_slow_p1_t0.tcl) 26: if {![file isfile $lib_file]} {
+    error "Liberty nao encontrada: $lib_file. Defina A121_LIB_FILE com o caminho da biblioteca slow usada na sintese."
+}
+@file(open_slow_p1_t0.tcl) 30: set_db library [list $lib_file]
+
+  Message Summary for Library slow_vdd1v0_basicCells.lib:
+  *******************************************************
+  Missing a function attribute in the output pin definition. [LBR-518]: 1
+  *******************************************************
+ 
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 0.900000, 125.000000) in library 'slow_vdd1v0_basicCells.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA' must have an output pin.
+        : Add the missing output pin(s), then reload the library. Else the library cell will be marked as timing model i.e. unusable. Timing_model means that the cell does not have any defined function. If there is no output pin, Genus will mark library cell as unusable i.e. the attribute 'usable' will be marked to 'false' on the libcell. Therefore, the cell is not used for mapping and it will not be picked up from the library for synthesis. If you query the attribute 'unusable_reason' on the libcell; result will be: 'Library cell has no output pins.'Note: The message LBR-9 is only for the logical pins and not for the power_ground pins. Genus will depend upon the output function defined in the pin group (output pin) of the cell, to use it for mapping. The pg_pin will not have any function defined.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP10' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP10' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP3' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP3' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP4' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP4' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP5' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP5' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP6' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP6' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP7' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP7' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP8' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP8' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP9' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP9' must have an output pin.
+  Setting attribute of root '/': 'library' = /pdk/gpdk045/gsclib045_svt_v4.7/gsclib045/timing/slow_vdd1v0_basicCells.lib
+@file(open_slow_p1_t0.tcl) 31: read_netlist $netlist_file
+  Library has 324 usable logic and 128 usable sequential lib-cells.
+  Done reading and elaborating the structural design 'a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000'.
+Checking for analog nets...
+Check completed for analog nets.
+Checking for source RTL...
+Check completed for source RTL.
+@file(open_slow_p1_t0.tcl) 32: read_sdc $mapped_sdc
+Statistics for commands executed by read_sdc:
+ "create_clock"             - successful      1 , failed      0 (runtime  0.01)
+ "current_design"           - successful      1 , failed      0 (runtime  0.01)
+ "get_clocks"               - successful     95 , failed      0 (runtime  0.00)
+ "get_ports"                - successful     94 , failed      0 (runtime  0.01)
+ "set_clock_gating_check"   - successful      1 , failed      0 (runtime  0.00)
+ "set_clock_transition"     - successful      1 , failed      0 (runtime  0.00)
+ "set_clock_uncertainty"    - successful      2 , failed      0 (runtime  0.00)
+ "set_false_path"           - successful      1 , failed      0 (runtime  0.00)
+ "set_input_delay"          - successful     44 , failed      0 (runtime  0.01)
+ "set_output_delay"         - successful     48 , failed      0 (runtime  0.00)
+ "set_units"                - successful      2 , failed      0 (runtime  0.00)
+ "set_wire_load_mode"       - successful      1 , failed      0 (runtime  0.01)
+read_sdc completed in 00:00:00 (hh:mm:ss)
+@file(open_slow_p1_t0.tcl) 33: check_design -unresolved
+
+
+ 	 Check Design Report (c)
+	 ------------------- 
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000'
+
+No empty modules in design 'a121_spi_master_HALF_PERIOD_CYCLES4_STARTUP_CYCLES100000'
+
+  Done Checking the design.
+@file(open_slow_p1_t0.tcl) 34: puts "A121: netlist carregada de $case_dir"
+A121: netlist carregada de /prj/ci/workarea/aluno3/ProjetosCarneiro/Projeto_Interface_A121/SPI_MODULE/systemverilog/sintese/resultados/slow_p1_t0_clk20p0_h4_s100000
+@file(open_slow_p1_t0.tcl) 35: puts "A121: selecione o modulo na hierarquia da GUI e abra a visualizacao de esquematico."
+A121: selecione o modulo na hierarquia da GUI e abra a visualizacao de esquematico.
+@file(open_slow_p1_t0.tcl) 36: gui_show
+#@ End verbose source ./SPI_MODULE/systemverilog/sintese/open_slow_p1_t0.tcl
+WARNING: This version of the tool is 878 days old.
+
+Lic Summary:
+[20:59:40.282490] Cdslmd servers: licserver
+[20:59:40.282497] Feature usage summary:
+[20:59:40.282498] Genus_Synthesis
+
+Normal exit.

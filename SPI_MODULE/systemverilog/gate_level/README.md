@@ -36,6 +36,18 @@ As saídas principais são:
 - sdf_annotation.log: anotação de atrasos e checks do SDF;
 - gate_level.vcd: formas de onda para SimVision ou outro visualizador.
 
+Para abrir as ondas existentes no SimVision, a partir da raiz do repositorio:
+
+~~~bash
+bash SPI_MODULE/systemverilog/gate_level/open_waves.sh &
+~~~
+
+O script funciona a partir de qualquer diretorio e aceita um caminho VCD
+opcional. Ele requer o ambiente Cadence/Xcelium no PATH e uma sessao grafica.
+Nao executa novamente o teste. No fluxo direto, as execucoes funcional e com
+SDF escrevem o mesmo gate_level.vcd; o arquivo corresponde a ultima execucao
+com +waves. Para analisar atrasos, execute primeiro o comando com SDF acima.
+
 GLS_PASS indica que as 26 palavras do TB terminaram corretamente. Para aprovar
 a execução com atrasos, confira também as estatísticas de caminhos/checks
 anotados e a ausência de violações temporais. SDF_REQUEST indica somente que a
