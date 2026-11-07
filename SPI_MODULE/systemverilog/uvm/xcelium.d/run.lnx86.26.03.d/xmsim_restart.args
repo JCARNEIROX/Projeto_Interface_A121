@@ -15,9 +15,9 @@
 -SV_LIB
 /tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d/additions/sv/lib/libuvmdpi.so
 +EMGRLOG
-xrun.log
+uvm_results.log
 -XLSTIME
-1792188232
+1793916417
 -XLKEEP
 -XLMODE
 ./xcelium.d/run.lnx86.26.03.d
@@ -31,4 +31,4 @@ xrun
 -XLVERSION
 "TOOL:	xrun	26.03-s005"
 -XLNAME
-./xcelium.d/run.lnx86.26.03.d/saitama_558600
+./xcelium.d/run.lnx86.26.03.d/saitama_1891248

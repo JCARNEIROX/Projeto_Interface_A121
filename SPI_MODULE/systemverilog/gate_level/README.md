@@ -10,6 +10,7 @@ Simulação da netlist do caso `slow_p1_t0_clk20p0_h4_s100000`, com clock de 20 
 | [a121_gate_level_tb.sv](a121_gate_level_tb.sv) | Estímulos e monitor SPI adaptados à simulação com atrasos |
 | [slow_p1_t0.f](slow_p1_t0.f) | Modelos de células, netlist e TB para compilação |
 | [config/slow_p1_t0/gate_level_config.svh](config/slow_p1_t0/gate_level_config.svh) | Nome do módulo, clock, parâmetros e caminho do SDF |
+| [open_waves.sh](open_waves.sh) | Abre um VCD existente no SimVision |
 | [run_gate_level.py](run_gate_level.py) | Preparação e execução automatizada de um caso sintetizado |
 
 Requisitos: Xcelium com licença e os seguintes arquivos da síntese:
@@ -65,6 +66,16 @@ de ondas e de anotação; arquivar esses arquivos por execução quando necessá
 ```bash
 simvision gate_level.vcd &
 ```
+
+Também é possível abrir as ondas a partir da raiz do repositório:
+
+```bash
+bash SPI_MODULE/systemverilog/gate_level/open_waves.sh &
+```
+
+O script localiza o VCD desta pasta e aceita um caminho de arquivo opcional.
+Requer SimVision no PATH e uma sessão gráfica; não executa novamente o teste.
+
 
 O TB cobre reset, partida, IRQ, transação sintética de ID com SS contínuo,
 padrões conhecidos, palavras pseudoaleatórias e retenção/consumo da resposta.

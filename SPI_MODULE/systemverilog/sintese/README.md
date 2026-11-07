@@ -9,6 +9,7 @@ com uma execução Genus por combinação de biblioteca e esforço de otimizaç�
 |---|---|
 | [config_a121.tcl](config_a121.tcl) | Caminhos das bibliotecas Liberty |
 | [run_matrix.tcl](run_matrix.tcl) | Seleção dos casos, execução e resumo da matriz |
+| [open_slow_p1_t0.tcl](open_slow_p1_t0.tcl) | Carrega a netlist existente na interface gráfica do Genus |
 | [setup_a121_spi_master.tcl](setup_a121_spi_master.tcl) | Leitura, elaboração, síntese, relatórios e exportação |
 | [../rtl/a121_spi_master.sdc](../rtl/a121_spi_master.sdc) | Clock e restrições de entrada/saída |
 | `resultados/` | Artefatos de cada configuração e modelos de células disponíveis |
@@ -94,6 +95,19 @@ Os cantos slow e fast usam tensões distintas; comparações dos esforços devem
 considerar a mesma biblioteca.
 
 ## Visualizar a netlist slow_p1_t0
+
+A partir da raiz do repositório, em uma sessão gráfica com o ambiente Cadence:
+
+```bash
+genus -files SPI_MODULE/systemverilog/sintese/open_slow_p1_t0.tcl
+```
+
+O script lê a Liberty registrada no manifest, a netlist e a SDC e abre a GUI.
+Para localizar a mesma biblioteca em outra instalação, definir `A121_LIB_FILE`.
+A leitura permite inspecionar células e conexões exportadas, sem restaurar o
+banco completo da sessão original nem refazer a síntese.
+
+### Carregamento manual
 
 A partir da raiz, no servidor com ambiente Cadence e interface gráfica:
 

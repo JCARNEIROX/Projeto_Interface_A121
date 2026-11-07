@@ -11,3 +11,5 @@ a121_uvm_top
 -coverage
 A
 +UVM_VERBOSITY=UVM_LOW
+-l
+uvm_results.log
