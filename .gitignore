@@ -28,6 +28,3 @@ Thumbs.db
 # Editor
 .vscode/
 .idea/
-
-# Documents
-*.pdf
